@@ -559,6 +559,11 @@
           "handles": [
             "@Bg2Pod"
           ]
+        },
+        {
+          "type": "youtube_search",
+          "query": "BG2 Brad Gerstner Bill Gurley",
+          "must_contain": "BG2"
         }
       ]
     },
