@@ -1,0 +1,15 @@
+{
+  "name": "世界的认知 · 每日学习",
+  "short_name": "世界的认知",
+  "description": "科技未来、中美经济、人工智能、资本市场：关键人物最新观点的中文总结",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "zh-CN",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

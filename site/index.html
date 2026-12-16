@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>世界的认知 · 每日学习</title>
+<meta name="theme-color" content="#0f172a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="世界的认知">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>世界的认知</h1>
+    <span id="updated" class="muted"></span>
+  </div>
+  <div id="chips" class="chips"></div>
+</header>
+
+<main id="view"></main>
+
+<nav class="tabs">
+  <button data-tab="feed" class="active"><span>📰</span>今日</button>
+  <button data-tab="people"><span>👤</span>人物</button>
+  <button data-tab="saved"><span>⭐</span>收藏</button>
+</nav>
+
+<div id="sheet" class="sheet hidden" role="dialog" aria-modal="true">
+  <div class="sheet-body" id="sheet-body"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
