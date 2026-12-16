@@ -29,8 +29,7 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
 .hidden { display: none !important; }
 
 /* 顶部 */
-.top { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 88%, transparent);
-  backdrop-filter: saturate(180%) blur(16px); -webkit-backdrop-filter: saturate(180%) blur(16px);
+.top { position: sticky; top: 0; z-index: 5; background: var(--bg);
   padding: calc(env(safe-area-inset-top) + 12px) 16px 6px; border-bottom: 1px solid transparent; transition: border-color .2s; }
 .top.scrolled { border-bottom-color: var(--line); }
 .top-row { display: flex; align-items: flex-end; justify-content: space-between; max-width: 720px; margin: 0 auto; }
@@ -121,7 +120,7 @@ main { padding: 6px 16px calc(env(safe-area-inset-bottom) + 92px); max-width: 72
 
 /* 底部导航 */
 .tabs { position: fixed; bottom: 0; left: 0; right: 0; display: flex; z-index: 6;
-  background: color-mix(in srgb, var(--surface) 88%, transparent); backdrop-filter: saturate(180%) blur(16px); -webkit-backdrop-filter: saturate(180%) blur(16px);
+  background: var(--surface);
   border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
 .tabs button { flex: 1; border: 0; background: none; color: var(--muted); padding: 8px 0 6px; font-size: 11px; font-weight: 600;
   display: flex; flex-direction: column; align-items: center; gap: 2px; }
@@ -178,3 +177,7 @@ audio { width: 100%; margin-top: 12px; }
 .seg button { border: 0; background: none; padding: 5px 12px; border-radius: 8px; font-size: 13px; color: var(--text-2); }
 .seg button.on { background: var(--surface); color: var(--text); box-shadow: var(--shadow); font-weight: 600; }
 .set-note { font-size: 12px; color: var(--muted); margin-top: 14px; line-height: 1.6; }
+
+/* iPhone 状态栏/安全区：固定纯色遮挡，滚动或回弹时内容不会从顶部透出 */
+body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: env(safe-area-inset-top); background: var(--bg); z-index: 20; }
+html { overscroll-behavior-y: none; }
