@@ -4,34 +4,70 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>世界的认知 · 每日学习</title>
-<meta name="theme-color" content="#0f172a">
+<meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="世界的认知">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="style.css">
+<script>
+  // 尽早应用主题与字号，避免闪烁
+  (function () {
+    try {
+      var t = JSON.parse(localStorage.getItem("theme")) || "auto";
+      var f = JSON.parse(localStorage.getItem("fontScale")) || 1;
+      if (t !== "auto") document.documentElement.dataset.theme = t;
+      document.documentElement.style.setProperty("--fs", f);
+    } catch (e) {}
+  })();
+</script>
 </head>
 <body>
-<header class="top">
-  <div class="brand">
-    <h1>世界的认知</h1>
-    <span id="updated" class="muted"></span>
+<header class="top" id="top">
+  <div class="top-row">
+    <div class="brand">
+      <div class="date" id="today"></div>
+      <h1 id="page-title">世界的认知</h1>
+    </div>
+    <div class="top-actions">
+      <button class="icon-btn" id="btn-search" aria-label="搜索">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <button class="icon-btn" id="btn-settings" aria-label="设置">
+        <svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+      </button>
+    </div>
   </div>
-  <div id="chips" class="chips"></div>
+  <div class="search-row hidden" id="search-row">
+    <input id="search" type="search" placeholder="搜索标题、观点、人物…" autocomplete="off">
+  </div>
+  <div id="filters"></div>
 </header>
 
 <main id="view"></main>
 
-<nav class="tabs">
-  <button data-tab="feed" class="active"><span>📰</span>今日</button>
-  <button data-tab="people"><span>👤</span>人物</button>
-  <button data-tab="saved"><span>⭐</span>收藏</button>
+<nav class="tabs" id="tabs">
+  <button data-tab="feed" class="active">
+    <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span>今日</span>
+  </button>
+  <button data-tab="people">
+    <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.3c2.3-.3 4.3 1.2 5 4.2"/></svg><span>人物</span>
+  </button>
+  <button data-tab="saved">
+    <svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-3.5L7 20z"/></svg><span>收藏</span>
+  </button>
 </nav>
 
 <div id="sheet" class="sheet hidden" role="dialog" aria-modal="true">
   <div class="sheet-body" id="sheet-body"></div>
+</div>
+
+<div id="settings" class="sheet hidden" role="dialog" aria-modal="true">
+  <div class="sheet-body small" id="settings-body"></div>
 </div>
 
 <script src="app.js"></script>
