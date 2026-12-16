@@ -184,6 +184,10 @@
       "sources": [
         {
           "type": "x_user",
+          "username": "theallinpod"
+        },
+        {
+          "type": "x_user",
           "username": "friedberg"
         },
         {
@@ -416,6 +420,10 @@
       "why": "巴菲特都必读的投资备忘录作者，讲周期、风险与市场情绪，是价值投资的经典声音。",
       "sources": [
         {
+          "type": "x_user",
+          "username": "hmarksofficial"
+        },
+        {
           "type": "podcast_search",
           "term": "The Memo by Howard Marks",
           "must_contain": "Memo"
@@ -440,6 +448,10 @@
       "why": "全球最权威的科技商业战略分析，讲清科技巨头的商业模式与竞争格局。",
       "sources": [
         {
+          "type": "x_user",
+          "username": "benthompson"
+        },
+        {
           "type": "rss",
           "url": "https://stratechery.com/feed/",
           "kind": "article"
@@ -456,6 +468,10 @@
       ],
       "why": "用经济学视角写中美竞争、产业政策与技术进步，数据扎实、立场平衡。",
       "sources": [
+        {
+          "type": "x_user",
+          "username": "Noahpinion"
+        },
         {
           "type": "rss",
           "url": "https://www.noahpinion.blog/feed",
@@ -474,6 +490,10 @@
       "why": "深度拆解前沿科技公司与赛道（能源、机器人、AI），是科技乐观派的长文代表。",
       "sources": [
         {
+          "type": "x_user",
+          "username": "packyM"
+        },
+        {
           "type": "rss",
           "url": "https://www.notboring.co/feed",
           "kind": "article"
@@ -490,6 +510,10 @@
       ],
       "why": "全球最大的科技长访谈播客之一，嘉宾覆盖 AI 领袖、科学家与国家元首。",
       "sources": [
+        {
+          "type": "x_user",
+          "username": "lexfridman"
+        },
         {
           "type": "youtube_channel",
           "handles": [
@@ -508,6 +532,10 @@
       ],
       "why": "把一家伟大公司（英伟达、台积电、可口可乐）从头讲透的商业史播客，适合学企业战略。",
       "sources": [
+        {
+          "type": "x_user",
+          "username": "AcquiredFM"
+        },
         {
           "type": "youtube_channel",
           "handles": [
@@ -532,6 +560,10 @@
       "why": "顶级投资人与创始人深谈投资逻辑与商业判断，是了解一级/二级市场思维的窗口。",
       "sources": [
         {
+          "type": "x_user",
+          "username": "patrick_oshag"
+        },
+        {
           "type": "podcast_search",
           "term": "Invest Like the Best",
           "must_contain": "Invest Like the Best"
@@ -554,6 +586,14 @@
       ],
       "why": "两位顶级投资人每周聊 AI 资本开支、科技股估值与政策，对判断 AI 泡沫很有用。",
       "sources": [
+        {
+          "type": "x_user",
+          "username": "altcap"
+        },
+        {
+          "type": "x_user",
+          "username": "bgurley"
+        },
         {
           "type": "youtube_channel",
           "handles": [
@@ -700,6 +740,22 @@
           "type": "youtube_search",
           "query": "42章经",
           "must_contain": "42章经"
+        }
+      ]
+    },
+    {
+      "id": "trump",
+      "name": "Donald Trump",
+      "title": "美国总统",
+      "topics": [
+        "中美经济",
+        "资本市场"
+      ],
+      "why": "关税、对华政策、美联储和加密货币等表态会直接影响市场，直接看原话比看二手解读更快。",
+      "sources": [
+        {
+          "type": "x_user",
+          "username": "realDonaldTrump"
         }
       ]
     }
