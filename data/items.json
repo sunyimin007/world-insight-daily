@@ -1,18 +1,37 @@
 {
- "updated": "2026-12-16T01:38:35Z",
+ "updated": "2026-12-16T01:42:49Z",
  "status": {
-  "wangyuquan": 5,
-  "fupeng": 3,
-  "zhangxiaojun": 0,
+  "wangyuquan": 3,
+  "fupeng": 5,
+  "zhangxiaojun": 1,
   "sv101": 10,
-  "raydalio": 0,
+  "raydalio": 4,
   "zeihan": 12,
   "dwarkesh": 2,
   "allin": 2,
   "cathiewood": 3,
-  "samaltman": 0
+  "samaltman": 3
  },
  "items": [
+  {
+   "url": "https://www.youtube.com/watch?v=2DR0k8wG3zA",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "【谁先被抬出去？】付鹏——蒸桑拿论拆解美联储：高利率的真正风险不是加息，是高温的时间。2026 /12 /15直播回放 。",
+   "author": "大师说The Master Said",
+   "published": "2026-12-16T01:42:51Z",
+   "published_approx": true,
+   "original": "【付鹏】蒸桑拿论拆解美联储：高利率的真正风险不是加息，是高温的时间。2026 /12 /15直播回放。#财经#宏观分析#美股#美联储 ...",
+   "thumb": "https://i.ytimg.com/vi/2DR0k8wG3zA/hqdefault.jpg",
+   "video_id": "2DR0k8wG3zA",
+   "metrics": {
+    "views": 6
+   },
+   "id": "588f7130b53f",
+   "person": "fupeng",
+   "fetched": "2026-12-16T01:42:49Z",
+   "metrics_updated": "2026-12-16T01:42:49Z"
+  },
   {
    "url": "https://www.youtube.com/watch?v=T0uyV4AcS5o",
    "platform": "youtube",
@@ -24,13 +43,51 @@
    "thumb": "https://i.ytimg.com/vi/T0uyV4AcS5o/hqdefault.jpg",
    "video_id": "T0uyV4AcS5o",
    "metrics": {
-    "views": 5107,
+    "views": 5212,
     "likes": 62
    },
    "id": "ff89ad29142f",
    "person": "fupeng",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=kzIORqNmbUo",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "【12.15付鹏最新分享】美股可能出大事！加息已经不是重点，明年二季度才是真正的坎！",
+   "author": "Tom財經視角",
+   "published": "2026-12-15T15:42:51Z",
+   "published_approx": true,
+   "original": "",
+   "thumb": "https://i.ytimg.com/vi/kzIORqNmbUo/hqdefault.jpg",
+   "video_id": "kzIORqNmbUo",
+   "metrics": {
+    "views": 2664
+   },
+   "id": "e42159750224",
+   "person": "fupeng",
+   "fetched": "2026-12-16T01:42:49Z",
+   "metrics_updated": "2026-12-16T01:42:49Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=DN3GdWs-Mik",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "【2026.12.15】付鹏直播间：比喻狂魔在线：聊聊美联储的”蒸桑拿“，AI界的”牛夫人“与”小甜甜 #美联储政策 #投资策略 #股票市場",
+   "author": "钱途情报站",
+   "published": "2026-12-15T15:42:51Z",
+   "published_approx": true,
+   "original": "想让钱途更明亮？欢迎来到「钱途情报站」 🕵️ 带你直击投行会议、独家大佬访谈与市场风向，为你的投资点亮小小灯光。",
+   "thumb": "https://i.ytimg.com/vi/DN3GdWs-Mik/hqdefault.jpg",
+   "video_id": "DN3GdWs-Mik",
+   "metrics": {
+    "views": 487
+   },
+   "id": "47f1f52f7c39",
+   "person": "fupeng",
+   "fetched": "2026-12-16T01:42:49Z",
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=0J6QGjVvklc",
@@ -43,13 +100,13 @@
    "thumb": "https://i.ytimg.com/vi/0J6QGjVvklc/hqdefault.jpg",
    "video_id": "0J6QGjVvklc",
    "metrics": {
-    "views": 98069,
-    "likes": 2165
+    "views": 98171,
+    "likes": 2171
    },
    "id": "42d8376d6259",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ZrRArL1cVE0",
@@ -62,13 +119,32 @@
    "thumb": "https://i.ytimg.com/vi/ZrRArL1cVE0/hqdefault.jpg",
    "video_id": "ZrRArL1cVE0",
    "metrics": {
-    "views": 401051,
-    "likes": 7872
+    "views": 401424,
+    "likes": 7882
    },
    "id": "3ecaabac52a7",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=aetrQ5pzCHQ",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "Stanley Druckenmiller And Ray Dalio Just Bet $108M On The Same Stock",
+   "author": "Zack Bakos",
+   "published": "2026-12-14T01:43:01Z",
+   "published_approx": true,
+   "original": "Stanley Druckenmiller and Ray Dalio's fund just bet $108 million on AppLovin, while it was on its way to becoming the worst ...",
+   "thumb": "https://i.ytimg.com/vi/aetrQ5pzCHQ/hqdefault.jpg",
+   "video_id": "aetrQ5pzCHQ",
+   "metrics": {
+    "views": 26128
+   },
+   "id": "7553b0df5c72",
+   "person": "raydalio",
+   "fetched": "2026-12-16T01:42:49Z",
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0",
@@ -87,7 +163,7 @@
    "id": "218c3885d5ce",
    "person": "allin",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ziueVYeSZwM",
@@ -100,13 +176,13 @@
    "thumb": "https://i.ytimg.com/vi/ziueVYeSZwM/hqdefault.jpg",
    "video_id": "ziueVYeSZwM",
    "metrics": {
-    "views": 227119,
+    "views": 227139,
     "likes": 3941
    },
    "id": "053615d0f547",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=i3PtRIiYGCE",
@@ -119,13 +195,13 @@
    "thumb": "https://i.ytimg.com/vi/i3PtRIiYGCE/hqdefault.jpg",
    "video_id": "i3PtRIiYGCE",
    "metrics": {
-    "views": 187318,
+    "views": 187330,
     "likes": 3857
    },
    "id": "3cafa8bfba24",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=cekwygfQHCE",
@@ -144,7 +220,7 @@
    "id": "496d94bc727e",
    "person": "cathiewood",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=sjuXt_l1qr8",
@@ -157,13 +233,32 @@
    "thumb": "https://i.ytimg.com/vi/sjuXt_l1qr8/hqdefault.jpg",
    "video_id": "sjuXt_l1qr8",
    "metrics": {
-    "views": 454023,
+    "views": 454077,
     "likes": 6662
    },
    "id": "30a65ce2a279",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=2e2T9os6Cl8",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "付鹏42分钟演讲：旧时代周期已落幕，如何理解新时代周期经济与资产配置逻辑       #中國 #中國經濟 #投資 #宏觀經濟 #股票",
+   "author": "Alex的财经观察",
+   "published": "2026-12-09T01:42:51Z",
+   "published_approx": true,
+   "original": "不要忘记订阅并打开通知，以免错过任何视频！   本频道单纯分享，无商业目的！| 关注中国经济金融投资主流策略方法论，熟悉 ...",
+   "thumb": "https://i.ytimg.com/vi/2e2T9os6Cl8/hqdefault.jpg",
+   "video_id": "2e2T9os6Cl8",
+   "metrics": {
+    "views": 132
+   },
+   "id": "ee1ff93599b5",
+   "person": "fupeng",
+   "fetched": "2026-12-16T01:42:49Z",
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=CzFFCSy1aro",
@@ -182,7 +277,7 @@
    "id": "b37a92899aa5",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=yOIcPAn4iF0",
@@ -195,13 +290,13 @@
    "thumb": "https://i.ytimg.com/vi/yOIcPAn4iF0/hqdefault.jpg",
    "video_id": "yOIcPAn4iF0",
    "metrics": {
-    "views": 285162,
+    "views": 285170,
     "likes": 5530
    },
    "id": "bbfaa81bdeb5",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://sv101.fireside.fm/278",
@@ -218,7 +313,7 @@
    "id": "6fb46d08b451",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=jlxQlZbDxGE",
@@ -237,7 +332,7 @@
    "id": "eca678019d55",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=VmIfa22BqY8",
@@ -269,13 +364,13 @@
    "thumb": "https://i.ytimg.com/vi/6qamBMfMLTA/hqdefault.jpg",
    "video_id": "6qamBMfMLTA",
    "metrics": {
-    "views": 200128,
+    "views": 200122,
     "likes": 2436
    },
    "id": "8588c87ff850",
    "person": "cathiewood",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=JxMjFeuXS3w",
@@ -294,7 +389,7 @@
    "id": "19aca35904e5",
    "person": "allin",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=y2IXZ1wqoPA",
@@ -307,13 +402,13 @@
    "thumb": "https://i.ytimg.com/vi/y2IXZ1wqoPA/hqdefault.jpg",
    "video_id": "y2IXZ1wqoPA",
    "metrics": {
-    "views": 190775,
+    "views": 190777,
     "likes": 3644
    },
    "id": "f5645b00b7f6",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=M9jLT8Q0dXM",
@@ -332,7 +427,7 @@
    "id": "0ee4aa11a364",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=wI0fYAkj698",
@@ -351,7 +446,7 @@
    "id": "7faeed4dce12",
    "person": "cathiewood",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=tra9r3Wsqzc",
@@ -364,13 +459,13 @@
    "thumb": "https://i.ytimg.com/vi/tra9r3Wsqzc/hqdefault.jpg",
    "video_id": "tra9r3Wsqzc",
    "metrics": {
-    "views": 364978,
+    "views": 364991,
     "likes": 5787
    },
    "id": "cbe8299f6eb1",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=YRm4UuK-_tY",
@@ -389,7 +484,7 @@
    "id": "620535ce2d9b",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
@@ -410,7 +505,7 @@
    "id": "de23576704ff",
    "person": "dwarkesh",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=-ifUIGk7pv4",
@@ -429,7 +524,7 @@
    "id": "8dbf994b0189",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=h7ZKR6F6FF4",
@@ -443,12 +538,12 @@
    "thumb": "https://i.ytimg.com/vi/h7ZKR6F6FF4/hqdefault.jpg",
    "video_id": "h7ZKR6F6FF4",
    "metrics": {
-    "views": 818
+    "views": 817
    },
    "id": "1fe7c4af2864",
    "person": "wangyuquan",
    "fetched": "2026-12-16T01:38:35Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://sv101.fireside.fm/277",
@@ -465,7 +560,7 @@
    "id": "d9755726b2f7",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=wSgAQdWnWsw",
@@ -484,7 +579,7 @@
    "id": "51862c68035e",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=idTbTp5I-_c",
@@ -497,13 +592,13 @@
    "thumb": "https://i.ytimg.com/vi/idTbTp5I-_c/hqdefault.jpg",
    "video_id": "idTbTp5I-_c",
    "metrics": {
-    "views": 262902,
+    "views": 262901,
     "likes": 5065
    },
    "id": "3423cba4671b",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=rXnfPGhvcy4",
@@ -522,7 +617,7 @@
    "id": "71ba4eeb4bcd",
    "person": "wangyuquan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ptwS_o3JcRg",
@@ -541,7 +636,7 @@
    "id": "f25570462b28",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://sv101.fireside.fm/276",
@@ -558,7 +653,7 @@
    "id": "708e3c1fc12e",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=1Ogy04Rv7Wg",
@@ -577,7 +672,7 @@
    "id": "c43981ff6ef9",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
@@ -598,7 +693,7 @@
    "id": "ee98a806290f",
    "person": "dwarkesh",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://sv101.fireside.fm/275",
@@ -615,7 +710,7 @@
    "id": "cfc69e956e44",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=TYo20zW3MCo",
@@ -628,13 +723,70 @@
    "thumb": "https://i.ytimg.com/vi/TYo20zW3MCo/hqdefault.jpg",
    "video_id": "TYo20zW3MCo",
    "metrics": {
-    "views": 225949,
+    "views": 225909,
     "likes": 2892
    },
    "id": "2e2cfd646ef8",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:38:35Z"
+   "metrics_updated": "2026-12-16T01:42:49Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=J5EA7QeBm8k",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "Why Sam Altman and Greg Brockman Say Humans Must Stay in Control of AI",
+   "author": "The New York Times",
+   "published": "2026-11-25T01:43:09Z",
+   "published_approx": true,
+   "original": "Follow live commentary here: https://www.nytimes.com/live/2026/11/18/business/dealbook-summit-news Discover the journalism ...",
+   "thumb": "https://i.ytimg.com/vi/J5EA7QeBm8k/hqdefault.jpg",
+   "video_id": "J5EA7QeBm8k",
+   "metrics": {
+    "views": 321293
+   },
+   "id": "abd7196d66a9",
+   "person": "samaltman",
+   "fetched": "2026-12-16T01:42:49Z",
+   "metrics_updated": "2026-12-16T01:42:49Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=X5FuYnLtB6k",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "I Finally Interview Ray Dalio",
+   "author": "Sourcery with Molly O'Shea",
+   "published": "2026-11-25T01:43:01Z",
+   "published_approx": true,
+   "original": "Ray Dalio has been on my top 100 dream guest list since I started Sourcery. I finally had the opportunity to sit down with him for a ...",
+   "thumb": "https://i.ytimg.com/vi/X5FuYnLtB6k/hqdefault.jpg",
+   "video_id": "X5FuYnLtB6k",
+   "metrics": {
+    "views": 121947
+   },
+   "id": "f94c68f82649",
+   "person": "raydalio",
+   "fetched": "2026-12-16T01:42:49Z",
+   "metrics_updated": "2026-12-16T01:42:49Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=A0_96AM9_xM",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "Ray Dalio Warns of an Economic Heart Attack",
+   "author": "Money Rehab with Nicole Lapin",
+   "published": "2026-11-25T01:43:01Z",
+   "published_approx": true,
+   "original": "Ray Dalio has been a global macro investor for 50 years, and he says the U.S. is showing the warning signs of an economic heart ...",
+   "thumb": "https://i.ytimg.com/vi/A0_96AM9_xM/hqdefault.jpg",
+   "video_id": "A0_96AM9_xM",
+   "metrics": {
+    "views": 118088
+   },
+   "id": "20da64ad6bc3",
+   "person": "raydalio",
+   "fetched": "2026-12-16T01:42:49Z",
+   "metrics_updated": "2026-12-16T01:42:49Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=5VId1hm6vFc",
@@ -654,6 +806,63 @@
    "person": "fupeng",
    "fetched": "2026-12-16T01:33:47Z",
    "metrics_updated": "2026-12-16T01:38:35Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=iMsUcCYNKqY",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "Why Sam Altman is against a single superintelligence",
+   "author": "Cheeky Pint和Stripe",
+   "published": "2026-11-16T01:43:09Z",
+   "published_approx": true,
+   "original": "Sam Altman, CEO of OpenAI, joins John to break down how models uncovered critical PHP vulnerabilities, why test-time compute ...",
+   "thumb": "https://i.ytimg.com/vi/iMsUcCYNKqY/hqdefault.jpg",
+   "video_id": "iMsUcCYNKqY",
+   "metrics": {
+    "views": 467561
+   },
+   "id": "85315ae83029",
+   "person": "samaltman",
+   "fetched": "2026-12-16T01:42:49Z",
+   "metrics_updated": "2026-12-16T01:42:49Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=TjPPIf-M6KE",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "Sam Altman On AI Revolution, Superintelligence & Future Of Humanity | FO583 Raj Shamani",
+   "author": "Raj Shamani",
+   "published": "2026-11-16T01:43:09Z",
+   "published_approx": true,
+   "original": "To know more about our Styling Partner Levi's, Checkout:- ...",
+   "thumb": "https://i.ytimg.com/vi/TjPPIf-M6KE/hqdefault.jpg",
+   "video_id": "TjPPIf-M6KE",
+   "metrics": {
+    "views": 5122262
+   },
+   "id": "566acb7821ee",
+   "person": "samaltman",
+   "fetched": "2026-12-16T01:42:49Z",
+   "metrics_updated": "2026-12-16T01:42:49Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yz7eYQ3bd-U",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "张小珺商业访谈|对华为半导体首席科学家廖恒的5小时访谈：一部昇腾史、18层宝塔与全球芯片恢弘30年史诗｜ B站 x WAIC AI会客厅",
+   "author": "Narsil",
+   "published": "2026-08-18T01:42:58Z",
+   "published_approx": true,
+   "original": "今天的嘉宾是华为Fellow、半导体首席科学家廖恒博士，这应该是华为第一次对外聊，华为在经历2020年的磨难之后，昇腾芯片从 ...",
+   "thumb": "https://i.ytimg.com/vi/yz7eYQ3bd-U/hqdefault.jpg",
+   "video_id": "yz7eYQ3bd-U",
+   "metrics": {
+    "views": 5071
+   },
+   "id": "0e921d09a155",
+   "person": "zhangxiaojun",
+   "fetched": "2026-12-16T01:42:49Z",
+   "metrics_updated": "2026-12-16T01:42:49Z"
   }
  ]
 }
