@@ -1,40 +1,610 @@
 {
- "updated": "2026-12-16T15:50:13Z",
+ "updated": "2026-12-16T21:52:48Z",
  "status": {
-  "wangyuquan": 4,
+  "wangyuquan": 5,
   "fupeng": 3,
   "zhangxiaojun": 3,
   "sv101": 11,
-  "raydalio": 9,
-  "zeihan": 17,
-  "dwarkesh": 7,
-  "allin": 19,
-  "cathiewood": 8,
-  "samaltman": 9,
+  "raydalio": 5,
+  "zeihan": 12,
+  "dwarkesh": 6,
+  "allin": 6,
+  "cathiewood": 3,
+  "samaltman": 2,
   "elonmusk": 5,
-  "karpathy": 3,
+  "karpathy": 1,
   "andreessen": 1,
-  "naval": 3,
-  "balaji": 5,
-  "ackman": 6,
-  "howardmarks": 8,
-  "stratechery": 9,
-  "noahpinion": 11,
-  "notboring": 11,
-  "lexfridman": 4,
-  "acquired": 8,
-  "iltb": 10,
-  "bg2": 10,
+  "naval": 1,
+  "balaji": 4,
+  "ackman": 5,
+  "howardmarks": 4,
+  "stratechery": 6,
+  "noahpinion": 18,
+  "notboring": 8,
+  "lexfridman": 2,
+  "acquired": 6,
+  "iltb": 6,
+  "bg2": 0,
   "lilu": 1,
   "guanqingyou": 2,
   "danbin": 2,
   "liurun": 1,
-  "gaoshanwen": 1,
+  "gaoshanwen": 2,
   "latepost": 2,
   "42zhangjing": 2,
   "trump": 0
  },
  "items": [
+  {
+   "url": "https://x.com/Noahpinion/status/2133315943350911411",
+   "platform": "x",
+   "kind": "post",
+   "title": "Turn off auto-translate please https://twitter.com/marilynomics/status/2133109003844755468",
+   "author": "@Noahpinion",
+   "published": "2026-12-16T21:38:50Z",
+   "original": "Turn off auto-translate please https://twitter.com/marilynomics/status/2133109003844755468",
+   "metrics": {
+    "views": 1875,
+    "likes": 7,
+    "comments": 1,
+    "shares": 0
+   },
+   "id": "b3ebff9f254e",
+   "person": "noahpinion",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/BillAckman/status/2133314592168190354",
+   "platform": "x",
+   "kind": "post",
+   "title": "Yes https://twitter.com/m0xt_/status/2133265277332992111",
+   "author": "@BillAckman",
+   "published": "2026-12-16T21:33:28Z",
+   "original": "Yes https://twitter.com/m0xt_/status/2133265277332992111",
+   "metrics": {
+    "views": 25421,
+    "likes": 171,
+    "comments": 55,
+    "shares": 11
+   },
+   "id": "c3d20d23f2c9",
+   "person": "ackman",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=x76YDSGtDhk",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "The C-Suite Vs. The Employees | The Brainstorm 162",
+   "author": "ARK Invest",
+   "published": "2026-12-16T21:30:24Z",
+   "original": "In this episode of The Brainstorm, Sam, Nick, and Brett dig into a packed week in AI: Anthropic’s risk report on its unreleased Model Seven, OpenAI’s release of Astra 6.3, and Ramp data that Nick says shows enterprise AI spend falling month over month for the first time. Brett argues the report points to another capability breakthrough, with Model Seven scoring almost three times higher than Mythos on reasoning without thinking tokens. Nick questions how fast enterprises can absorb it, asking how ten years of technological breakthrough fits into one business cycle. Brett counters that, in his view, the models are still underpowered relative to their potential, and that staying within six months of the frontier could cost the leading open-weight provider roughly $70 billion in research and development. They close on Dario Amodei being named TIME’s Person of the Year, and why Brett believes heavy regulation could amplify the very risks it is meant to contain.\n\nKey Topics From This Episode:\n00:00:00 Model Advances\n00:04:12 Enterprise Adoption\n00:12:51 AI Economics\n00:19:45 Future Demand\n00:22:17 Market Winners\n00:27:03 AI Regulation\n\nIf you know ARK, you know we focus on long-term innovation. But that doesn’t mean we ignore breaking news. Every day, we debate the latest developments in tech and markets. Now, we’re bringing those conversations to you in “The Brainstorm,” a co-production from ARK, WOLF, and Public. Tune in weekly for our quick takes on what’s shaping innovation right now.\n\nLearn more about WOLF: https://wolf.financial\nLearn more about Public: https://public.com/\n\nTo learn more about ARK: https://arkinv.st/ARKInvest\n \nFor more updates, follow us on: \nX: https://arkinv.st/3corDiY \nLinkedIn: https://arkinv.st/1f7AiVX \nFacebook: https://arkinv.st/3r4EDOU \nInstagram: https://arkinv.st/39td8bO\nTikTok: https://www.tiktok.com/@ark_invest\nSubStack: https://arkinvestmentmanagement.substack.com/\n\nDisclosure: https://arkinv.st/39rzF94f",
+   "thumb": "https://i.ytimg.com/vi/x76YDSGtDhk/hqdefault.jpg",
+   "video_id": "x76YDSGtDhk",
+   "metrics": {
+    "views": 95,
+    "likes": 5
+   },
+   "id": "8505b28823bc",
+   "person": "cathiewood",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/BillAckman/status/2133304419655819456",
+   "platform": "x",
+   "kind": "post",
+   "title": "All the stocks I know are really cheap. Stupid cheap.",
+   "author": "@BillAckman",
+   "published": "2026-12-16T20:53:03Z",
+   "original": "All the stocks I know are really cheap. Stupid cheap.",
+   "metrics": {
+    "views": 246475,
+    "likes": 5323,
+    "comments": 519,
+    "shares": 463
+   },
+   "id": "162310a3605d",
+   "person": "ackman",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/theallinpod/status/2133303741080285294",
+   "platform": "x",
+   "kind": "post",
+   "title": "@friedberg @ajassy https://x.com/theallinpod/status/2133245774284697638",
+   "author": "@theallinpod",
+   "published": "2026-12-16T20:50:21Z",
+   "original": "@friedberg @ajassy https://x.com/theallinpod/status/2133245774284697638",
+   "metrics": {
+    "views": 4466,
+    "likes": 8,
+    "comments": 1,
+    "shares": 0
+   },
+   "id": "461b39fe690d",
+   "person": "allin",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/theallinpod/status/2133303684247261646",
+   "platform": "x",
+   "kind": "post",
+   "title": "All-In Interview with Amazon CEO Andy Jassy!",
+   "author": "@theallinpod",
+   "published": "2026-12-16T20:50:07Z",
+   "original": "All-In Interview with Amazon CEO Andy Jassy!\n\n$AMZN https://x.com/theallinpod/status/2133303684247261646/video/1",
+   "metrics": {
+    "views": 13619,
+    "likes": 128,
+    "comments": 3,
+    "shares": 11
+   },
+   "id": "70250aee1a7a",
+   "person": "allin",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133290771356983372",
+   "platform": "x",
+   "kind": "post",
+   "title": "America's rightward drift has about 5 to 6 years left in it, I predict. A leftward drift w…",
+   "author": "@Noahpinion",
+   "published": "2026-12-16T19:58:49Z",
+   "original": "America's rightward drift has about 5 to 6 years left in it, I predict. A leftward drift will begin five years after that.",
+   "metrics": {
+    "views": 8630,
+    "likes": 63,
+    "comments": 25,
+    "shares": 1
+   },
+   "id": "0d067c3d0786",
+   "person": "noahpinion",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/AcquiredFM/status/2133283988387316028",
+   "platform": "x",
+   "kind": "post",
+   "title": "Breakdown*",
+   "author": "@AcquiredFM",
+   "published": "2026-12-16T19:31:51Z",
+   "original": "Breakdown*\n\nHigh-resolution version: https://x.com/AcquiredFM/status/2133283988387316028/photo/1",
+   "metrics": {
+    "views": 1133,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "id": "5cc19d10d38a",
+   "person": "acquired",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/packyM/status/2133282526923989206",
+   "platform": "x",
+   "kind": "post",
+   "title": "🍌🍌🍌 https://twitter.com/thepeelpod/status/2133282162543673679",
+   "author": "@packyM",
+   "published": "2026-12-16T19:26:03Z",
+   "original": "🍌🍌🍌 https://twitter.com/thepeelpod/status/2133282162543673679",
+   "metrics": {
+    "views": 3212,
+    "likes": 17,
+    "comments": 1,
+    "shares": 0
+   },
+   "id": "31962bc2f31e",
+   "person": "notboring",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/AcquiredFM/status/2133282053814882311",
+   "platform": "x",
+   "kind": "post",
+   "title": "LEGO's brekdown of first-party IP vs. partner brands over the years: https://x.com/Acquire…",
+   "author": "@AcquiredFM",
+   "published": "2026-12-16T19:24:10Z",
+   "original": "LEGO's brekdown of first-party IP vs. partner brands over the years: https://x.com/AcquiredFM/status/2133282053814882311/photo/1",
+   "metrics": {
+    "views": 3502,
+    "likes": 33,
+    "comments": 3,
+    "shares": 3
+   },
+   "id": "8f6aa562abc0",
+   "person": "acquired",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133277838921138482",
+   "platform": "x",
+   "kind": "post",
+   "title": "Progressives' fundamental problem is that they see America as divided into a set of balkan…",
+   "author": "@Noahpinion",
+   "published": "2026-12-16T19:07:25Z",
+   "original": "Progressives' fundamental problem is that they see America as divided into a set of balkanized racial \"communities\", as if the whole country was 1920s Chicago. \n\nSo they naturally see these \"API\" nonprofits as representatives of the Asian \"community\", when they are no such thing. https://twitter.com/morganfmckay/status/2133010301477871757",
+   "metrics": {
+    "views": 14473,
+    "likes": 418,
+    "comments": 8,
+    "shares": 29
+   },
+   "id": "d162b8855ab5",
+   "person": "noahpinion",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133275201077170314",
+   "platform": "x",
+   "kind": "post",
+   "title": "It's gonna be Vance https://twitter.com/AaronBlake/status/2133182672851587560",
+   "author": "@Noahpinion",
+   "published": "2026-12-16T18:56:56Z",
+   "original": "It's gonna be Vance https://twitter.com/AaronBlake/status/2133182672851587560",
+   "metrics": {
+    "views": 8910,
+    "likes": 67,
+    "comments": 26,
+    "shares": 4
+   },
+   "id": "33612504be9a",
+   "person": "noahpinion",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133273349564592198",
+   "platform": "x",
+   "kind": "post",
+   "title": "Tucker Carlson is just Jackson Hinkle now https://twitter.com/RichardHanania/status/213319…",
+   "author": "@Noahpinion",
+   "published": "2026-12-16T18:49:35Z",
+   "original": "Tucker Carlson is just Jackson Hinkle now https://twitter.com/RichardHanania/status/2133194699108422095",
+   "metrics": {
+    "views": 8464,
+    "likes": 234,
+    "comments": 14,
+    "shares": 16
+   },
+   "id": "8fbc05aef5e5",
+   "person": "noahpinion",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133272585869910466",
+   "platform": "x",
+   "kind": "post",
+   "title": "In April 2025 I predicted that the 21st century would be the Chinese Century.",
+   "author": "@Noahpinion",
+   "published": "2026-12-16T18:46:33Z",
+   "original": "In April 2025 I predicted that the 21st century would be the Chinese Century.\n\nThat prediction is looking worse and worse. I now think this may be one of those posts I point to in the future as evidence that I'm stupid.\n\nhttps://www.noahpinion.blog/p/will-this-be-the-chinese-century",
+   "metrics": {
+    "views": 21177,
+    "likes": 551,
+    "comments": 39,
+    "shares": 29
+   },
+   "id": "36667028a9ae",
+   "person": "noahpinion",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133270734021791909",
+   "platform": "x",
+   "kind": "post",
+   "title": "The one EA friend I have who checks all the boxes, and she doesn't even work for Anthropic…",
+   "author": "@Noahpinion",
+   "published": "2026-12-16T18:39:11Z",
+   "original": "The one EA friend I have who checks all the boxes, and she doesn't even work for Anthropic or METR 😅 https://twitter.com/booritney/status/2133086627664933050",
+   "metrics": {
+    "views": 6588,
+    "likes": 9,
+    "comments": 1,
+    "shares": 0
+   },
+   "id": "896cf684c8c3",
+   "person": "noahpinion",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133267319052980525",
+   "platform": "x",
+   "kind": "post",
+   "title": "I guess \"pay companies to compete each other's profits to zero\" wasn't as sustainable a st…",
+   "author": "@Noahpinion",
+   "published": "2026-12-16T18:25:37Z",
+   "original": "I guess \"pay companies to compete each other's profits to zero\" wasn't as sustainable a strategy as Xi Jinping had hoped https://twitter.com/scottlincicome/status/2132956869258043760",
+   "metrics": {
+    "views": 8375,
+    "likes": 202,
+    "comments": 6,
+    "shares": 13
+   },
+   "id": "ef33353db910",
+   "person": "noahpinion",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133267009953829307",
+   "platform": "x",
+   "kind": "post",
+   "title": "FARE ENFORCEMENT PREVENTS CRIME ON THE TRAIN https://twitter.com/jimmybot/status/213291643…",
+   "author": "@Noahpinion",
+   "published": "2026-12-16T18:24:24Z",
+   "original": "FARE ENFORCEMENT PREVENTS CRIME ON THE TRAIN https://twitter.com/jimmybot/status/2132916434011595142",
+   "metrics": {
+    "views": 11587,
+    "likes": 453,
+    "comments": 3,
+    "shares": 44
+   },
+   "id": "a826eb322915",
+   "person": "noahpinion",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133266602254832033",
+   "platform": "x",
+   "kind": "post",
+   "title": "For the life of me, I don't know why economists haven't seized on the obvious possibility …",
+   "author": "@Noahpinion",
+   "published": "2026-12-16T18:22:46Z",
+   "original": "For the life of me, I don't know why economists haven't seized on the obvious possibility that UNCERTAINTY about job roles has been a much bigger deal than actual AI replacement. https://twitter.com/joseazar/status/2133252826054709691",
+   "metrics": {
+    "views": 12132,
+    "likes": 159,
+    "comments": 8,
+    "shares": 21
+   },
+   "id": "896d565f2331",
+   "person": "noahpinion",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133262345879343220",
+   "platform": "x",
+   "kind": "post",
+   "title": "The age of the machine gods is here https://twitter.com/deedydas/status/213309423216460197…",
+   "author": "@Noahpinion",
+   "published": "2026-12-16T18:05:52Z",
+   "original": "The age of the machine gods is here https://twitter.com/deedydas/status/2133094232164601977",
+   "metrics": {
+    "views": 25279,
+    "likes": 183,
+    "comments": 1,
+    "shares": 5
+   },
+   "id": "120688861e65",
+   "person": "noahpinion",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/packyM/status/2133259555769614784",
+   "platform": "x",
+   "kind": "post",
+   "title": "ramp grows so fast that my meme dealer had to retire from exhaustion.",
+   "author": "@packyM",
+   "published": "2026-12-16T17:54:46Z",
+   "original": "ramp grows so fast that my meme dealer had to retire from exhaustion.\n\nluckily, i have a million meme geniuses in a data center now. https://x.com/packyM/status/2133259555769614784/video/1 https://twitter.com/eglyman/status/2133205388413558896",
+   "metrics": {
+    "views": 4031,
+    "likes": 40,
+    "comments": 5,
+    "shares": 3
+   },
+   "id": "c6df648ebff9",
+   "person": "notboring",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133256393096605781",
+   "platform": "x",
+   "kind": "post",
+   "title": "Yes. All the biologists telling you that AI won't be able to one-shot superviruses are ina…",
+   "author": "@Noahpinion",
+   "published": "2026-12-16T17:42:12Z",
+   "original": "Yes. All the biologists telling you that AI won't be able to one-shot superviruses are inadvertently trying to get you killed... https://twitter.com/dwarkesh_sp/status/2133241293480542492",
+   "metrics": {
+    "views": 13118,
+    "likes": 125,
+    "comments": 16,
+    "shares": 8
+   },
+   "id": "bf7c6f1791cf",
+   "person": "noahpinion",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=cvQpGNXe4kw",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+   "author": "All-In Podcast",
+   "published": "2026-12-16T17:00:35Z",
+   "original": "(0:00) Amazon CEO Andy Jassy joins Friedberg!\n(1:25) Building AWS and Who Wins Enterprise AI\n(8:54) How AI Is Rewriting Software Engineering\n(13:17) Amazon's AI Stack and the $220B Infrastructure Bet\n(22:28) Power Limits, Data Center Backlash, and the China Race\n(33:15) AI's Near-Term Risk: Cybersecurity and Quantum\n(40:53) Open vs. Closed Models: Who Controls AI?\n(47:16) NYC vs Amazon\n(57:44) How Amazon Picks Big Bets and Knows When to Quit\n\nThanks to our partners for making this possible:\n\nAs wealth grows, complexity compounds. Between investments, tax strategy and estate planning, coordinating it all can feel like a full-time job. Creative Planning can help with the heavy lifting. Learn more at CreativePlanning.com/AllIn\n\nZcash is encrypted Bitcoin. In an age of AI-powered surveillance, financial privacy is freedom. Protect your wealth from prying eyes. Download Vizor Wallet and start using Zcash today. Learn more at https://vizor.cash \n\nFollow Andy:\nhttps://x.com/ajassy \n\nFollow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linkedin.com/company/allinpod\n\nIntro Music Credit:\nhttps://rb.gy/tppkzl\nhttps://x.com/yung_spielburg\n\nIntro Video Credit:\nhttps://x.com/TheZachEffect\n\n#allin #tech #news",
+   "thumb": "https://i.ytimg.com/vi/cvQpGNXe4kw/hqdefault.jpg",
+   "video_id": "cvQpGNXe4kw",
+   "metrics": {
+    "views": 66815,
+    "likes": 1205
+   },
+   "id": "129d3f4b5dab",
+   "person": "allin",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/theallinpod/status/2133245774284697638",
+   "platform": "x",
+   "kind": "post",
+   "title": "The All-In Interview: Amazon CEO, Andy Jassy",
+   "author": "@theallinpod",
+   "published": "2026-12-16T17:00:01Z",
+   "original": "The All-In Interview: Amazon CEO, Andy Jassy\n\nThanks to our partners @CPIWealth @vizorwallet\n\n-- The Path to a $1 Trillion AWS\n\n-- Backing Both Anthropic and OpenAI\n\n-- Why Open Source Matters to Enterprises\n\n-- Smaller Engineering Teams Building Bigger, Faster\n\n-- NYC Delivery Drivers vs Amazon\n\n-- Water, Power Prices, and Who Pays?\n\n-- The Near-Term AI Risk Is Cyber\n\n-- Why Amazon Killed Phones, Kept Marketplace \n\n++ much more!\n\n(0:00) $AMZN CEO @ajassy joins @friedberg \n\n(1:25) Building AWS and Who Wins Enterprise AI\n\n(8:54) How AI Is Rewriting Software Engineering\n\n(13:17) Amazon's AI Stack and the $220B Infrastructure Bet\n\n(22:28) Power Limits, Data Center Backlash, and the China Race\n\n(33:15) AI's Near-Term Risk: Cybersecurity and Quantum\n\n(40:53) Open vs. Closed Models: Who Controls AI?\n\n(47:16) NYC vs Amazon\n\n(57:44) How Amazon Picks Big Bets and Knows When to Quit\n\n-----------------------------------------\n\nThanks to our partners for making this possible!\n\nAs wealth grows, complexity compounds. Between investments, tax strategy and estate planning, coordinating it all can feel like a full-time job. Creative Planning can help with the heavy lifting. Learn more at https://t.co/vCp73Qq7I0\n\nZcash is encrypted Bitcoin. In an age of AI-powered surveillance, financial privacy is freedom. Protect your wealth from prying eyes. Download Vizor Wallet and start using Zcash today. Learn more at https://t.co/q9ZftrRKBI",
+   "metrics": {
+    "views": 62114,
+    "likes": 533,
+    "comments": 10,
+    "shares": 65
+   },
+   "id": "f8f301be04db",
+   "person": "allin",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/dwarkesh_sp/status/2133245071764103468",
+   "platform": "x",
+   "kind": "post",
+   "title": "Not to mention AI researchers and lab executives themselves.",
+   "author": "@dwarkesh_sp",
+   "published": "2026-12-16T16:57:13Z",
+   "original": "Not to mention AI researchers and lab executives themselves.\n\nI don't think you should expect them to be especially thoughtful about recursive self-improvement and superintelligence unless they have specifically thought about it a lot. \n\nWe shouldn't expect the day-in, day-out work of building environments and debugging loss spikes to make someone good at modelling how having vastly faster, smarter, and more automated researchers building future generations of themselves might rapidly bring about extreme superintelligence.\n\nI think that is just a separate forecasting exercise.",
+   "metrics": {
+    "views": 28573,
+    "likes": 359,
+    "comments": 25,
+    "shares": 20
+   },
+   "id": "0d33fb9c746d",
+   "person": "dwarkesh",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/RayDalio/status/2133244323990823034",
+   "platform": "x",
+   "kind": "post",
+   "title": "It’s important to distinguish wealth from money. You can’t spend wealth. You have to sell …",
+   "author": "@RayDalio",
+   "published": "2026-12-16T16:54:15Z",
+   "original": "It’s important to distinguish wealth from money. You can’t spend wealth. You have to sell wealth and convert it into money in order to spend it.\n\nTypically, bubbles burst when those who hold wealth need to sell it to get money, often because they borrowed to create that wealth in the first place.\n\nWe always have to ask: Where does the money come from?",
+   "metrics": {
+    "views": 47048,
+    "likes": 430,
+    "comments": 21,
+    "shares": 75
+   },
+   "id": "1ebcb5ba1471",
+   "person": "raydalio",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/dwarkesh_sp/status/2133242201203425767",
+   "platform": "x",
+   "kind": "post",
+   "title": "Full post: https://ai-frontiers.org/articles/agi-will-set-off-an-industrial-explosion",
+   "author": "@dwarkesh_sp",
+   "published": "2026-12-16T16:45:49Z",
+   "original": "Full post: https://ai-frontiers.org/articles/agi-will-set-off-an-industrial-explosion",
+   "metrics": {
+    "views": 6403,
+    "likes": 20,
+    "comments": 2,
+    "shares": 1
+   },
+   "id": "c5f0ac2f62be",
+   "person": "dwarkesh",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/dwarkesh_sp/status/2133241964183306327",
+   "platform": "x",
+   "kind": "post",
+   "title": "\"US Admiral William D. Leahy assured President Truman that the atomic bomb 'will never go …",
+   "author": "@dwarkesh_sp",
+   "published": "2026-12-16T16:44:52Z",
+   "original": "\"US Admiral William D. Leahy assured President Truman that the atomic bomb 'will never go off, and I speak as an expert in explosives.'\n\nBut the viability of a nuclear chain reaction was a question for physicists, not admirals, and the consequences of that physics were no less real for being counterintuitive. \n\nSo it is with AGI.\"\n\n@damonjbinder",
+   "metrics": {
+    "views": 25240,
+    "likes": 300,
+    "comments": 19,
+    "shares": 16
+   },
+   "id": "752791c134e5",
+   "person": "dwarkesh",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/dwarkesh_sp/status/2133241293480542492",
+   "platform": "x",
+   "kind": "post",
+   "title": "A phenomenon we've seen in predictions made by mathematicians over the last few years:",
+   "author": "@dwarkesh_sp",
+   "published": "2026-12-16T16:42:12Z",
+   "original": "A phenomenon we've seen in predictions made by mathematicians over the last few years:\n\nExperts in a field are often quite bad at understanding the true production function of progress in their domain, and anticipating how future AIs would fit into that production function. \n\nThey're bad at thinking about questions like, \"Even with diminishing returns, how much faster would progress in your field be if there were a million of *you* thinking 100 times faster, living on a server?\"\n\nI know that the production function of mathematics is unusually dependent on pure thought, and thus amenable to huge serial time speedups. \n\nBut this is not a point that most *mathematicians* thought was obvious a year or two ago. \n\nSo why not think there will be similar surprises in many other fields? It's likely that many other fields also have a production function that is surprisingly elastic to more automated labor, but the subject matter experts simply don't see this coming.\n\nKeep this in mind when thinking about how crazy progress over the next year or two could be in material science, biology, robotics production, surveillance, etc etc.",
+   "metrics": {
+    "views": 339613,
+    "likes": 2045,
+    "comments": 128,
+    "shares": 246
+   },
+   "id": "14f6b27f2c3b",
+   "person": "dwarkesh",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/patrick_oshag/status/2133239983972532551",
+   "platform": "x",
+   "kind": "post",
+   "title": "Age of wonders https://twitter.com/physical_int/status/2133217799464165405",
+   "author": "@patrick_oshag",
+   "published": "2026-12-16T16:37:00Z",
+   "original": "Age of wonders https://twitter.com/physical_int/status/2133217799464165405",
+   "metrics": {
+    "views": 15211,
+    "likes": 96,
+    "comments": 2,
+    "shares": 7
+   },
+   "id": "9d1737a28df0",
+   "person": "iltb",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2133234026949595541",
+   "platform": "x",
+   "kind": "post",
+   "title": "I first met Charlie Munger around 2009, when he invited me to lunch at in LA with two othe…",
+   "author": "@elonmusk",
+   "published": "2026-12-16T16:13:20Z",
+   "original": "I first met Charlie Munger around 2009, when he invited me to lunch at in LA with two other CEOs. \n\nAt the time, I really admired Charlie. He spent the whole lunch telling me that Tesla would fail and it was a dumb idea. I told him he was probably right, as we were barely surviving from one week to another. Made me very sad. \n\nHe didn’t mention then that he had already invested in BYD.",
+   "metrics": {
+    "views": 2476728,
+    "likes": 28845,
+    "comments": 1761,
+    "shares": 2512
+   },
+   "id": "dde2b0168ef2",
+   "person": "elonmusk",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
   {
    "url": "https://x.com/patrick_oshag/status/2133223692150677963",
    "platform": "x",
@@ -65,13 +635,13 @@
    "thumb": "https://i.ytimg.com/vi/q1nro25M6wI/hqdefault.jpg",
    "video_id": "q1nro25M6wI",
    "metrics": {
-    "views": 451,
-    "likes": 20
+    "views": 18004,
+    "likes": 202
    },
    "id": "3d227045fa23",
    "person": "sv101",
    "fetched": "2026-12-16T15:50:13Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/AcquiredFM/status/2133222522590286262",
@@ -164,7 +734,7 @@
    "id": "28aba226c706",
    "person": "stratechery",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ZdT_Bg9SqBk",
@@ -177,13 +747,13 @@
    "thumb": "https://i.ytimg.com/vi/ZdT_Bg9SqBk/hqdefault.jpg",
    "video_id": "ZdT_Bg9SqBk",
    "metrics": {
-    "views": 69957,
-    "likes": 2008
+    "views": 136486,
+    "likes": 2958
    },
    "id": "1e1044c0f813",
    "person": "zeihan",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2133139671651864708",
@@ -519,13 +1089,13 @@
    "thumb": "https://i.ytimg.com/vi/T0uyV4AcS5o/hqdefault.jpg",
    "video_id": "T0uyV4AcS5o",
    "metrics": {
-    "views": 17268,
+    "views": 20470,
     "likes": 62
    },
    "id": "ff89ad29142f",
    "person": "fupeng",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/chamath/status/2132889809878433913",
@@ -751,7 +1321,7 @@
    "id": "0c6313d817f4",
    "person": "iltb",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/PeterZeihan/status/2132806679511056794",
@@ -787,7 +1357,7 @@
    "id": "303f883e5974",
    "person": "stratechery",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=0J6QGjVvklc",
@@ -800,13 +1370,13 @@
    "thumb": "https://i.ytimg.com/vi/0J6QGjVvklc/hqdefault.jpg",
    "video_id": "0J6QGjVvklc",
    "metrics": {
-    "views": 114763,
-    "likes": 2396
+    "views": 117944,
+    "likes": 2430
    },
    "id": "42d8376d6259",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
@@ -820,14 +1390,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 207,
+    "likes": 214,
     "comments": 15,
     "shares": 11
    },
    "id": "6f289c67d216",
    "person": "noahpinion",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/dwarkesh_sp/status/2132646141175251241",
@@ -992,13 +1562,13 @@
    "thumb": "https://i.ytimg.com/vi/ZrRArL1cVE0/hqdefault.jpg",
    "video_id": "ZrRArL1cVE0",
    "metrics": {
-    "views": 465876,
-    "likes": 8536
+    "views": 489909,
+    "likes": 8784
    },
    "id": "3ecaabac52a7",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/hmarksofficial/status/2132570982665818227",
@@ -1259,12 +1829,12 @@
    "thumb": "https://i.ytimg.com/vi/DDNt5vKpK9Y/hqdefault.jpg",
    "video_id": "DDNt5vKpK9Y",
    "metrics": {
-    "views": 182729
+    "views": 196071
    },
    "id": "51b075ee0239",
    "person": "ackman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/PeterZeihan/status/2132444288793411944",
@@ -1300,7 +1870,7 @@
    "id": "0ba190b97bef",
    "person": "stratechery",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/theallinpod/status/2132301504358785247",
@@ -1523,14 +2093,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 76,
+    "likes": 77,
     "comments": 2,
     "shares": 3
    },
    "id": "4c214223d93b",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese",
@@ -1544,14 +2114,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 496,
-    "comments": 80,
-    "shares": 47
+    "likes": 502,
+    "comments": 81,
+    "shares": 48
    },
    "id": "c3002925be60",
    "person": "noahpinion",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/RayDalio/status/2131931093104251151",
@@ -1606,7 +2176,7 @@
    "id": "8ae9da1f3f5a",
    "person": "42zhangjing",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/theallinpod/status/2131635011602247902",
@@ -1676,13 +2246,13 @@
    "thumb": "https://i.ytimg.com/vi/6wnC6cTiHW0/hqdefault.jpg",
    "video_id": "6wnC6cTiHW0",
    "metrics": {
-    "views": 754925,
-    "likes": 9583
+    "views": 762695,
+    "likes": 9641
    },
    "id": "218c3885d5ce",
    "person": "allin",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/bgurley/status/2131458856119365740",
@@ -1756,7 +2326,7 @@
    "id": "bf28c9c56dc4",
    "person": "stratechery",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/RayDalio/status/2131410933163397548",
@@ -1789,12 +2359,12 @@
    "thumb": "https://i.ytimg.com/vi/ajecmGcnZyQ/hqdefault.jpg",
    "video_id": "ajecmGcnZyQ",
    "metrics": {
-    "views": 52525
+    "views": 53279
    },
    "id": "f045b6d6ec06",
    "person": "howardmarks",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-223",
@@ -1808,14 +2378,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 118,
+    "likes": 119,
     "comments": 0,
     "shares": 4
    },
    "id": "184cff5a9a7e",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
@@ -1832,7 +2402,7 @@
    "id": "03a7503a9c67",
    "person": "stratechery",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ziueVYeSZwM",
@@ -1845,13 +2415,13 @@
    "thumb": "https://i.ytimg.com/vi/ziueVYeSZwM/hqdefault.jpg",
    "video_id": "ziueVYeSZwM",
    "metrics": {
-    "views": 229222,
-    "likes": 3960
+    "views": 230372,
+    "likes": 3969
    },
    "id": "053615d0f547",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/benthompson/status/2131196793648255352",
@@ -1887,7 +2457,7 @@
    "id": "ac22593b86fc",
    "person": "zhangxiaojun",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/roundup-92-china-india-and-more",
@@ -1908,7 +2478,7 @@
    "id": "eae0a3ee24a4",
    "person": "noahpinion",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=IeIobjuVgbQ",
@@ -1922,12 +2492,12 @@
    "thumb": "https://i.ytimg.com/vi/IeIobjuVgbQ/hqdefault.jpg",
    "video_id": "IeIobjuVgbQ",
    "metrics": {
-    "views": 20691
+    "views": 20854
    },
    "id": "7f2841598d4f",
    "person": "ackman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://colossus.com/episode/the-efficiency-frontier/",
@@ -1944,7 +2514,7 @@
    "id": "d7d9b5efc8f0",
    "person": "iltb",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
@@ -1961,7 +2531,7 @@
    "id": "2c9793073197",
    "person": "stratechery",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=i3PtRIiYGCE",
@@ -1974,13 +2544,13 @@
    "thumb": "https://i.ytimg.com/vi/i3PtRIiYGCE/hqdefault.jpg",
    "video_id": "i3PtRIiYGCE",
    "metrics": {
-    "views": 188781,
-    "likes": 3873
+    "views": 189649,
+    "likes": 3882
    },
    "id": "3cafa8bfba24",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=cekwygfQHCE",
@@ -1993,13 +2563,13 @@
    "thumb": "https://i.ytimg.com/vi/cekwygfQHCE/hqdefault.jpg",
    "video_id": "cekwygfQHCE",
    "metrics": {
-    "views": 30434,
+    "views": 30493,
     "likes": 404
    },
    "id": "496d94bc727e",
    "person": "cathiewood",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=zHXo0s5ljc4",
@@ -2013,12 +2583,12 @@
    "thumb": "https://i.ytimg.com/vi/zHXo0s5ljc4/hqdefault.jpg",
    "video_id": "zHXo0s5ljc4",
    "metrics": {
-    "views": 50219
+    "views": 50770
    },
    "id": "048bc508af79",
    "person": "balaji",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T14:17:45Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=4bjpNytN6Tc",
@@ -2050,13 +2620,13 @@
    "thumb": "https://i.ytimg.com/vi/sjuXt_l1qr8/hqdefault.jpg",
    "video_id": "sjuXt_l1qr8",
    "metrics": {
-    "views": 459189,
-    "likes": 6688
+    "views": 461376,
+    "likes": 6698
    },
    "id": "30a65ce2a279",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/naval/status/2130563561239826925",
@@ -2108,14 +2678,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 787,
+    "likes": 788,
     "comments": 161,
     "shares": 89
    },
    "id": "4af561fdf3f5",
    "person": "noahpinion",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=CzFFCSy1aro",
@@ -2128,13 +2698,13 @@
    "thumb": "https://i.ytimg.com/vi/CzFFCSy1aro/hqdefault.jpg",
    "video_id": "CzFFCSy1aro",
    "metrics": {
-    "views": 45970,
-    "likes": 303
+    "views": 47174,
+    "likes": 307
    },
    "id": "b37a92899aa5",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=0th1zYPzZ74",
@@ -2148,12 +2718,12 @@
    "thumb": "https://i.ytimg.com/vi/0th1zYPzZ74/hqdefault.jpg",
    "video_id": "0th1zYPzZ74",
    "metrics": {
-    "views": 26198
+    "views": 27186
    },
    "id": "9fdde4969087",
    "person": "raydalio",
    "fetched": "2026-12-16T15:50:13Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=-5jIgaF5-rw",
@@ -2167,12 +2737,12 @@
    "thumb": "https://i.ytimg.com/vi/-5jIgaF5-rw/hqdefault.jpg",
    "video_id": "-5jIgaF5-rw",
    "metrics": {
-    "views": 133264
+    "views": 134291
    },
    "id": "84087b52a2d1",
    "person": "howardmarks",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.notboring.co/p/the-shape-of-cars-to-come",
@@ -2186,14 +2756,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 152,
+    "likes": 153,
     "comments": 9,
     "shares": 8
    },
    "id": "60933fef51c8",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=yOIcPAn4iF0",
@@ -2206,13 +2776,13 @@
    "thumb": "https://i.ytimg.com/vi/yOIcPAn4iF0/hqdefault.jpg",
    "video_id": "yOIcPAn4iF0",
    "metrics": {
-    "views": 286353,
-    "likes": 5538
+    "views": 286681,
+    "likes": 5539
    },
    "id": "bbfaa81bdeb5",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://sv101.fireside.fm/278",
@@ -2229,7 +2799,7 @@
    "id": "6fb46d08b451",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=JtqP8AufO64",
@@ -2243,12 +2813,12 @@
    "thumb": "https://i.ytimg.com/vi/JtqP8AufO64/hqdefault.jpg",
    "video_id": "JtqP8AufO64",
    "metrics": {
-    "views": 3979474
+    "views": 3995578
    },
    "id": "72e8d2ba4f62",
    "person": "elonmusk",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=jlxQlZbDxGE",
@@ -2261,13 +2831,13 @@
    "thumb": "https://i.ytimg.com/vi/jlxQlZbDxGE/hqdefault.jpg",
    "video_id": "jlxQlZbDxGE",
    "metrics": {
-    "views": 248592,
-    "likes": 3966
+    "views": 248702,
+    "likes": 3967
    },
    "id": "eca678019d55",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=1F9aMrQKhA0",
@@ -2280,13 +2850,13 @@
    "thumb": "https://i.ytimg.com/vi/1F9aMrQKhA0/hqdefault.jpg",
    "video_id": "1F9aMrQKhA0",
    "metrics": {
-    "views": 34219,
-    "likes": 266
+    "views": 34911,
+    "likes": 268
    },
    "id": "814b55a9dd07",
    "person": "acquired",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/friedberg/status/2129782147296981228",
@@ -2322,7 +2892,7 @@
    "id": "e08d45c80366",
    "person": "acquired",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/a-requiem-for-bitcoin",
@@ -2343,7 +2913,7 @@
    "id": "36a7861c6692",
    "person": "noahpinion",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/hmarksofficial/status/2129603843830718791",
@@ -2375,13 +2945,13 @@
    "thumb": "https://i.ytimg.com/vi/VmIfa22BqY8/hqdefault.jpg",
    "video_id": "VmIfa22BqY8",
    "metrics": {
-    "views": 563,
+    "views": 564,
     "likes": 5
    },
    "id": "d25e79bb8940",
    "person": "fupeng",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=fDcuSqbXvtM",
@@ -2414,12 +2984,12 @@
    "thumb": "https://i.ytimg.com/vi/fTAlWHI45oU/hqdefault.jpg",
    "video_id": "fTAlWHI45oU",
    "metrics": {
-    "views": 61293
+    "views": 61526
    },
    "id": "205d4f5ed460",
    "person": "balaji",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=6qamBMfMLTA",
@@ -2432,13 +3002,13 @@
    "thumb": "https://i.ytimg.com/vi/6qamBMfMLTA/hqdefault.jpg",
    "video_id": "6qamBMfMLTA",
    "metrics": {
-    "views": 200535,
-    "likes": 2441
+    "views": 200817,
+    "likes": 2445
    },
    "id": "8588c87ff850",
    "person": "cathiewood",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=JxMjFeuXS3w",
@@ -2451,13 +3021,13 @@
    "thumb": "https://i.ytimg.com/vi/JxMjFeuXS3w/hqdefault.jpg",
    "video_id": "JxMjFeuXS3w",
    "metrics": {
-    "views": 897262,
-    "likes": 9848
+    "views": 898111,
+    "likes": 9849
    },
    "id": "19aca35904e5",
    "person": "allin",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/friedberg/status/2128950639598428208",
@@ -2490,12 +3060,12 @@
    "thumb": "https://i.ytimg.com/vi/FooIE_R_SHg/hqdefault.jpg",
    "video_id": "FooIE_R_SHg",
    "metrics": {
-    "views": 314772
+    "views": 316412
    },
    "id": "81145d88cd42",
    "person": "balaji",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
@@ -2516,7 +3086,7 @@
    "id": "82546d3f9ad1",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=y2IXZ1wqoPA",
@@ -2529,13 +3099,13 @@
    "thumb": "https://i.ytimg.com/vi/y2IXZ1wqoPA/hqdefault.jpg",
    "video_id": "y2IXZ1wqoPA",
    "metrics": {
-    "views": 190906,
+    "views": 190974,
     "likes": 3647
    },
    "id": "f5645b00b7f6",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/ai-biosecurity-what-can-we-do",
@@ -2556,7 +3126,7 @@
    "id": "a8285fcce11a",
    "person": "noahpinion",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=M9jLT8Q0dXM",
@@ -2569,13 +3139,13 @@
    "thumb": "https://i.ytimg.com/vi/M9jLT8Q0dXM/hqdefault.jpg",
    "video_id": "M9jLT8Q0dXM",
    "metrics": {
-    "views": 89362,
+    "views": 89510,
     "likes": 247
    },
    "id": "0ee4aa11a364",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/hmarksofficial/status/2128515246222422412",
@@ -2630,7 +3200,7 @@
    "id": "2823125fd5d4",
    "person": "iltb",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=tra9r3Wsqzc",
@@ -2643,13 +3213,13 @@
    "thumb": "https://i.ytimg.com/vi/tra9r3Wsqzc/hqdefault.jpg",
    "video_id": "tra9r3Wsqzc",
    "metrics": {
-    "views": 365217,
-    "likes": 5791
+    "views": 365353,
+    "likes": 5792
    },
    "id": "cbe8299f6eb1",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=YRm4UuK-_tY",
@@ -2662,13 +3232,13 @@
    "thumb": "https://i.ytimg.com/vi/YRm4UuK-_tY/hqdefault.jpg",
    "video_id": "YRm4UuK-_tY",
    "metrics": {
-    "views": 28021,
+    "views": 28108,
     "likes": 177
    },
    "id": "620535ce2d9b",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://podcast.latepost.com/192",
@@ -2685,7 +3255,7 @@
    "id": "dbd3d73b8daf",
    "person": "latepost",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
@@ -2699,14 +3269,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 431,
+    "likes": 432,
     "comments": 101,
     "shares": 76
    },
    "id": "de23576704ff",
    "person": "dwarkesh",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/balajis/status/2128168902454919501",
@@ -2796,12 +3366,12 @@
    "thumb": "https://i.ytimg.com/vi/roIJnJxpKFc/hqdefault.jpg",
    "video_id": "roIJnJxpKFc",
    "metrics": {
-    "views": 3185
+    "views": 3198
    },
    "id": "47bcddabeaf0",
    "person": "liurun",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=oeSZJT2WISo",
@@ -2815,12 +3385,12 @@
    "thumb": "https://i.ytimg.com/vi/oeSZJT2WISo/hqdefault.jpg",
    "video_id": "oeSZJT2WISo",
    "metrics": {
-    "views": 77659
+    "views": 78859
    },
    "id": "0918ba9b85ee",
    "person": "ackman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=-c2zvob2TN0",
@@ -2834,12 +3404,12 @@
    "thumb": "https://i.ytimg.com/vi/-c2zvob2TN0/hqdefault.jpg",
    "video_id": "-c2zvob2TN0",
    "metrics": {
-    "views": 2478940
+    "views": 2486043
    },
    "id": "34ac9e1a0e24",
    "person": "elonmusk",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.notboring.co/p/my-essay-on-michael-levin-in-life",
@@ -2860,7 +3430,7 @@
    "id": "1c9a22c4810a",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=-ifUIGk7pv4",
@@ -2873,13 +3443,13 @@
    "thumb": "https://i.ytimg.com/vi/-ifUIGk7pv4/hqdefault.jpg",
    "video_id": "-ifUIGk7pv4",
    "metrics": {
-    "views": 135458,
+    "views": 135525,
     "likes": 2847
    },
    "id": "8dbf994b0189",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=h7ZKR6F6FF4",
@@ -2898,7 +3468,7 @@
    "id": "1fe7c4af2864",
    "person": "wangyuquan",
    "fetched": "2026-12-16T01:38:35Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://sv101.fireside.fm/277",
@@ -2915,7 +3485,7 @@
    "id": "d9755726b2f7",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/lexfridman/status/2127898763914076406",
@@ -2966,13 +3536,13 @@
    "thumb": "https://i.ytimg.com/vi/69lmLakvDdE/hqdefault.jpg",
    "video_id": "69lmLakvDdE",
    "metrics": {
-    "views": 1247058,
-    "likes": 10558
+    "views": 1254082,
+    "likes": 10609
    },
    "id": "77b0cd1f7b0c",
    "person": "lexfridman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=wSgAQdWnWsw",
@@ -2985,13 +3555,13 @@
    "thumb": "https://i.ytimg.com/vi/wSgAQdWnWsw/hqdefault.jpg",
    "video_id": "wSgAQdWnWsw",
    "metrics": {
-    "views": 187070,
+    "views": 187130,
     "likes": 4093
    },
    "id": "51862c68035e",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=idTbTp5I-_c",
@@ -3029,7 +3599,7 @@
    "id": "71ba4eeb4bcd",
    "person": "wangyuquan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://podcasts.apple.com/cn/podcast/159-%E5%AF%B9%E6%95%B0%E5%AD%A6%E5%AE%B6%E9%82%93%E7%85%9C%E7%9A%843%E5%B0%8F%E6%97%B6%E8%AE%BF%E8%B0%88-%E4%BD%A0%E4%BC%9A%E6%98%AF%E6%9C%80%E5%90%8E%E7%9A%84-%E7%BA%AF%E4%BA%BA%E7%B1%BB-%E8%8F%B2%E5%B0%94%E5%85%B9%E5%A5%96%E5%BE%97%E4%B8%BB%E5%90%97-%E6%88%91%E6%83%B3%E6%81%90%E6%80%95%E6%98%AF%E7%9A%84/id1634356920?i=1000804751542&uo=4",
@@ -3046,7 +3616,7 @@
    "id": "0c3e72e31dc2",
    "person": "zhangxiaojun",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ptwS_o3JcRg",
@@ -3059,13 +3629,13 @@
    "thumb": "https://i.ytimg.com/vi/ptwS_o3JcRg/hqdefault.jpg",
    "video_id": "ptwS_o3JcRg",
    "metrics": {
-    "views": 76680,
-    "likes": 496
+    "views": 76714,
+    "likes": 497
    },
    "id": "f25570462b28",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://sv101.fireside.fm/276",
@@ -3082,7 +3652,7 @@
    "id": "708e3c1fc12e",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://podcast.latepost.com/191",
@@ -3099,7 +3669,7 @@
    "id": "31622618f132",
    "person": "latepost",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/benthompson/status/2126809567665561909",
@@ -3150,13 +3720,13 @@
    "thumb": "https://i.ytimg.com/vi/1Ogy04Rv7Wg/hqdefault.jpg",
    "video_id": "1Ogy04Rv7Wg",
    "metrics": {
-    "views": 66177,
+    "views": 66225,
     "likes": 429
    },
    "id": "c43981ff6ef9",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://podcasts.apple.com/cn/podcast/%E4%BD%9B%E7%BB%8F%E5%80%92%E7%9D%80%E8%AF%BB-%E9%81%8D%E5%9C%B0%E6%98%AF%E9%9C%80%E6%B1%82-%E5%AF%B9%E8%B0%88-raphael-ai-%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%88%98%E5%B0%8F%E6%8E%92/id1700299886?i=1000804555596&uo=4",
@@ -3173,7 +3743,7 @@
    "id": "899d891e2168",
    "person": "42zhangjing",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
@@ -3187,14 +3757,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 190,
+    "likes": 191,
     "comments": 45,
     "shares": 16
    },
    "id": "ee98a806290f",
    "person": "dwarkesh",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-221",
@@ -3215,7 +3785,7 @@
    "id": "fed16a1b47a7",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://sv101.fireside.fm/275",
@@ -3232,7 +3802,7 @@
    "id": "cfc69e956e44",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/karpathy/status/2125779541952246039",
@@ -3273,6 +3843,25 @@
    "metrics_updated": "2026-12-16T15:50:13Z"
   },
   {
+   "url": "https://www.youtube.com/watch?v=zWeT91uH7LI",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "Elon Musk Says He’s ‘Not MAGA’",
+   "author": "The New York Times",
+   "published": "2026-11-25T21:53:10Z",
+   "published_approx": true,
+   "original": "Follow live commentary here: https://www.nytimes.com/live/2026/11/18/business/dealbook-summit-news Discover the journalism ...",
+   "thumb": "https://i.ytimg.com/vi/zWeT91uH7LI/hqdefault.jpg",
+   "video_id": "zWeT91uH7LI",
+   "metrics": {
+    "views": 832188
+   },
+   "id": "413d0a08fe04",
+   "person": "elonmusk",
+   "fetched": "2026-12-16T21:52:48Z",
+   "metrics_updated": "2026-12-16T21:52:48Z"
+  },
+  {
    "url": "https://www.youtube.com/watch?v=TYo20zW3MCo",
    "platform": "youtube",
    "kind": "video",
@@ -3283,13 +3872,13 @@
    "thumb": "https://i.ytimg.com/vi/TYo20zW3MCo/hqdefault.jpg",
    "video_id": "TYo20zW3MCo",
    "metrics": {
-    "views": 226231,
-    "likes": 2891
+    "views": 226347,
+    "likes": 2892
    },
    "id": "2e2cfd646ef8",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/balajis/status/2125469102856913176",
@@ -3322,12 +3911,12 @@
    "thumb": "https://i.ytimg.com/vi/J5EA7QeBm8k/hqdefault.jpg",
    "video_id": "J5EA7QeBm8k",
    "metrics": {
-    "views": 322100
+    "views": 322417
    },
    "id": "abd7196d66a9",
    "person": "samaltman",
    "fetched": "2026-12-16T01:42:49Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=X5FuYnLtB6k",
@@ -3341,12 +3930,12 @@
    "thumb": "https://i.ytimg.com/vi/X5FuYnLtB6k/hqdefault.jpg",
    "video_id": "X5FuYnLtB6k",
    "metrics": {
-    "views": 122296
+    "views": 122413
    },
    "id": "f94c68f82649",
    "person": "raydalio",
    "fetched": "2026-12-16T01:42:49Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=A0_96AM9_xM",
@@ -3378,13 +3967,13 @@
    "thumb": "https://i.ytimg.com/vi/5VId1hm6vFc/hqdefault.jpg",
    "video_id": "5VId1hm6vFc",
    "metrics": {
-    "views": 14601,
+    "views": 14613,
     "likes": 169
    },
    "id": "6ff05d1dc43e",
    "person": "fupeng",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
@@ -3397,13 +3986,13 @@
    "thumb": "https://i.ytimg.com/vi/v1X9Fqs5a14/hqdefault.jpg",
    "video_id": "v1X9Fqs5a14",
    "metrics": {
-    "views": 451899,
-    "likes": 3166
+    "views": 452567,
+    "likes": 3170
    },
    "id": "929bcf1b47ab",
    "person": "lexfridman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=0HMwR5raGew",
@@ -3417,12 +4006,12 @@
    "thumb": "https://i.ytimg.com/vi/0HMwR5raGew/hqdefault.jpg",
    "video_id": "0HMwR5raGew",
    "metrics": {
-    "views": 5690
+    "views": 5692
    },
    "id": "8708b0945786",
    "person": "danbin",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=wZ6MKdfyO54",
@@ -3436,12 +4025,12 @@
    "thumb": "https://i.ytimg.com/vi/wZ6MKdfyO54/hqdefault.jpg",
    "video_id": "wZ6MKdfyO54",
    "metrics": {
-    "views": 14787
+    "views": 14792
    },
    "id": "2596247958d6",
    "person": "guanqingyou",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=UzAz4gBwKRM",
@@ -3455,12 +4044,12 @@
    "thumb": "https://i.ytimg.com/vi/UzAz4gBwKRM/hqdefault.jpg",
    "video_id": "UzAz4gBwKRM",
    "metrics": {
-    "views": 9768
+    "views": 9770
    },
    "id": "695fd4a7081c",
    "person": "guanqingyou",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=-9XQMHhpypc",
@@ -3474,12 +4063,12 @@
    "thumb": "https://i.ytimg.com/vi/-9XQMHhpypc/hqdefault.jpg",
    "video_id": "-9XQMHhpypc",
    "metrics": {
-    "views": 155343
+    "views": 155422
    },
    "id": "06d4eb8b46b9",
    "person": "andreessen",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=iMsUcCYNKqY",
@@ -3534,7 +4123,7 @@
    "id": "b6cd1c493aaa",
    "person": "howardmarks",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://x.com/karpathy/status/2119114537442189652",
@@ -3567,12 +4156,12 @@
    "thumb": "https://i.ytimg.com/vi/u0orXp4i5ng/hqdefault.jpg",
    "video_id": "u0orXp4i5ng",
    "metrics": {
-    "views": 78391
+    "views": 78440
    },
    "id": "6e646c313025",
    "person": "lilu",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=7V6IYgpHtHM",
@@ -3586,12 +4175,12 @@
    "thumb": "https://i.ytimg.com/vi/7V6IYgpHtHM/hqdefault.jpg",
    "video_id": "7V6IYgpHtHM",
    "metrics": {
-    "views": 9585
+    "views": 9586
    },
    "id": "63f3a3d49949",
    "person": "danbin",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=3tiRgaVXDBA",
@@ -3605,12 +4194,12 @@
    "thumb": "https://i.ytimg.com/vi/3tiRgaVXDBA/hqdefault.jpg",
    "video_id": "3tiRgaVXDBA",
    "metrics": {
-    "views": 130373
+    "views": 130391
    },
    "id": "3f869d647bdc",
    "person": "gaoshanwen",
    "fetched": "2026-12-16T15:50:13Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=m0i8KrXzsYs",
@@ -3629,7 +4218,7 @@
    "id": "d4cba0e3d11c",
    "person": "gaoshanwen",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T14:17:45Z"
+   "metrics_updated": "2026-12-16T21:52:48Z"
   }
  ]
 }
