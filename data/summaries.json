@@ -702,5 +702,852 @@
   ],
   "source_quality": "partial",
   "model": "claude-opus-5-5"
+ },
+ "28aba226c706": {
+  "title_zh": "Stratechery：Claude Widgets 让苹果难堪",
+  "one_liner": "Skydive 没看上去那么重要，Claude Widgets 在战略上更厉害，也让苹果尴尬。",
+  "key_points": [
+   "Skydive 很惊艳但影响有限",
+   "Claude Widgets 的战略意义更大，暴露苹果在 AI 上的被动"
+  ],
+  "so_what": "AI 助手正在抢占手机入口，App 分发与获客逻辑可能被重写。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "1e1044c0f813": {
+  "title_zh": "德国极右翼迎来执政时刻",
+  "one_liner": "德国另类选择党（AfD）在萨克森-安哈尔特州上台执政，接下来要面对治理难题。",
+  "key_points": [
+   "AfD 首次在前东德州执政",
+   "从反对派转向执政，考验其治理能力"
+  ],
+  "so_what": "欧洲政治右转加速，德国与欧盟在移民、数字监管上的政策可能收紧。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "0c6313d817f4": {
+  "title_zh": "Todd Combs：跟巴菲特学投资、押注 Anthropic",
+  "one_liner": "巴菲特老搭档 Todd Combs 认为 3500 亿美元估值的 Anthropic 比 600 亿时更值得投。",
+  "key_points": [
+   "曾在伯克希尔与巴菲特共事 15 年，现掌管摩根大通战略投资组",
+   "巴菲特名言“价格就是我的尽调”",
+   "Anthropic 是他在摩根大通的第一笔投资",
+   "支持重建美国本土制造业的创始人",
+   "芒格投资比亚迪时与马斯克的交锋故事"
+  ],
+  "so_what": "顶级价值投资者也在重仓 AI 龙头，说明市场认为头部 AI 公司的确定性已足够高。",
+  "tags": [
+   "资本市场",
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "303f883e5974": {
+  "title_zh": "湖人转播权与 MLB 停摆背后的逻辑",
+  "one_liner": "湖人可能丢掉地方体育转播合约，原因与 MLB 停摆相同：免费分发改变了一切。",
+  "key_points": [
+   "地方体育电视网（RSN）商业模式崩塌",
+   "免费分发重塑体育版权的价值"
+  ],
+  "so_what": "体育内容版权价值在重估，与体育博彩相关的流量与赞助格局也会随之变化。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "6f289c67d216": {
+  "title_zh": "Noah Smith：如何养兔子",
+  "one_liner": "作者分享养兔指南，与本主题无关。",
+  "key_points": [
+   "个人生活类文章，非经济科技内容"
+  ],
+  "so_what": "可跳过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "51b075ee0239": {
+  "title_zh": "Ackman：投资者面临的最大风险变了",
+  "one_liner": "Bill Ackman 认为当下投资者面对的最大风险已经变化。",
+  "key_points": [
+   "仅有简介信息，具体观点需看原视频"
+  ],
+  "so_what": "关注他对风险来源变化的判断，用于校准资产配置。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "0ba190b97bef": {
+  "title_zh": "Ben Thompson：真正的“AI 电脑”",
+  "one_liner": "AI 的价值不在帮你下单，而在更高层次与你协作解决问题。",
+  "key_points": [
+   "新 MacBook Pro 很强，但他新买的“AI 电脑”是一台重 231 磅的工作台式设备",
+   "AI 是合作伙伴而非采购员：帮你理解问题、再生成购物车",
+   "在工作台场景用手机操作 AI 非常不便，需要新的硬件形态"
+  ],
+  "so_what": "AI 交互入口正在从聊天框走向具体场景，产品设计要围绕“协作完成任务”。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "4c214223d93b": {
+  "title_zh": "Not Boring：被嘲讽也是好事",
+  "one_liner": "Dario 当选《时代》年度人物后被网友玩梗，作者认为嘲讽有助于给 AI 领袖“降温”。",
+  "key_points": [
+   "Dario 称 AI 行业存在巨大的信任赤字",
+   "“Dario 的马”恶搞账号两天涨粉 2.5 万",
+   "互联网直觉上认为 AI 领袖需要被约束"
+  ],
+  "so_what": "公众对 AI 公司的信任度仍低，做 AI 产品要重视透明度与品牌信任。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "c3002925be60": {
+  "title_zh": "Noah Smith：禁止中国汽车的目的是什么",
+  "one_liner": "众议院通过法案拟禁中国汽车 15 年，连在美国生产的也禁，作者对此深感不安。",
+  "key_points": [
+   "法案禁止中国汽车进口、销售和在美生产 15 年，比亚迪、吉利被挡在外",
+   "福特、通用、Stellantis 的游说团体支持",
+   "支持理由：数据安全与战时风险",
+   "作者支持芯片管制和定向关税，但认为全面禁车走得太远",
+   "法案还需参议院通过，特朗普可能否决"
+  ],
+  "so_what": "中国企业出海美国的门槛正在从关税升级到全面禁入，出海优先考虑其他市场。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "8ae9da1f3f5a": {
+  "title_zh": "42章经：中国 SaaS 十年沉浮与 AI 时代",
+  "one_liner": "SaaS 在 AI 冲击下进入大贬值，但嘉宾认为 AI 时代 SaaS 反而可能更值钱。",
+  "key_points": [
+   "王慧文：“曾以为中国 SaaS 会像美国一样值钱，现在看美国 SaaS 会像中国一样不值钱”",
+   "活得好的 SaaS 公司只有两类；投资人关注错了指标",
+   "融资越少的公司反而越轻松",
+   "讨论 AI 产品按 token、订阅还是按结果收费",
+   "不易被 AI Coding 替代的 SaaS 特征"
+  ],
+  "so_what": "自家 SaaS/后台系统要尽快 AI 化，并重新设计按结果收费等商业模式。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "bf28c9c56dc4": {
+  "title_zh": "Stratechery 周报：苹果、App 与 AI",
+  "one_liner": "苹果在 Agent 时代可能错过未来；美国对华芯片管制正多维升级。",
+  "key_points": [
+   "一周聚焦 iPhone 与 App 在智能体时代的命运",
+   "黄仁勋风波后，美国可能在芯片出口、设备管制和模型蒸馏上大幅加码",
+   "作者认为这些措施对中国科技的短中期打击超出议员预期，可能引发更大不稳定",
+   "加密学警告与比特币暴跌的解读"
+  ],
+  "so_what": "中美科技脱钩在加速，依赖英伟达算力或美国技术的业务要准备替代方案。",
+  "tags": [
+   "中美经济",
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "f045b6d6ec06": {
+  "title_zh": "Howard Marks：你学到的风险定义是错的",
+  "one_liner": "波动不等于风险，华尔街最常用的风险衡量方式是错的。",
+  "key_points": [
+   "Marks 认为波动率不是风险",
+   "若高风险资产能确定带来高回报，那就不叫风险了",
+   "仅有简介，完整论证需看原视频"
+  ],
+  "so_what": "评估投资和业务风险，看永久损失的可能性，而非短期波动。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "184cff5a9a7e": {
+  "title_zh": "Not Boring 乐观周报 #223",
+  "one_liner": "Neuralink 纪录片与脑机接口进展让人对科技与人性都更乐观。",
+  "key_points": [
+   "Neuralink 纪录片《The Merge》第二部放映",
+   "早期患者用意念控制机械臂玩叠叠乐",
+   "UCSF 神经外科主任融资 2.65 亿美元推进脑机接口"
+  ],
+  "so_what": "脑机接口正从实验走向资本化，是值得长期跟踪的前沿赛道。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "03a7503a9c67": {
+  "title_zh": "Sharp Tech：苹果的 AI 困境与对华芯片管制",
+  "one_liner": "讨论苹果的 AI 难题、智能体如何改变手机、以及芯片管制与中国。",
+  "key_points": [
+   "Sharp Tech 首次推出视频版",
+   "话题：苹果 AI 困境、Agent 改变手机、芯片管制与中国担忧"
+  ],
+  "so_what": "与周报同主题，可作补充观看。",
+  "tags": [
+   "人工智能",
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "ac22593b86fc": {
+  "title_zh": "张小珺 × 齐俊元：二次创业做个人智能体",
+  "one_liner": "前 Teambition 创始人齐俊元离开字节后创立 Today，押注个人助手 Personal Agent。",
+  "key_points": [
+   "15 年前创立 Teambition 后被阿里收购，又在阿里、字节工作 6 年",
+   "2025 年底离职创立 Today",
+   "Meta 发布 Muse 后 Personal Agent 赛道全球升温",
+   "想把 Agentic 与操作系统结合，从应用侧向模型侧渗透"
+  ],
+  "so_what": "个人智能体是 2026 年最热赛道，大厂与创业者都在抢，注意入口与分发之争。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "eae0a3ee24a4": {
+  "title_zh": "Noahpinion 汇总 #92：中国、印度等",
+  "one_liner": "美国医疗成本 15 年前已见顶；中国在努力守住低端制造业。",
+  "key_points": [
+   "医疗支出占收入比例 15 年未上升，主因是议价与供给增加",
+   "习近平要求保住低端制造，与一般国家产业转移规律相反",
+   "本期汇总较多中国相关话题"
+  ],
+  "so_what": "中国坚持保留低端制造会延续全球供应链竞争压力，影响出海定价。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "7f2841598d4f": {
+  "title_zh": "花旗对话 Bill Ackman",
+  "one_liner": "Ackman 谈成为成功投资者需要什么。",
+  "key_points": [
+   "花旗 Legends Live 活动",
+   "仅有简介信息"
+  ],
+  "so_what": "可了解 Ackman 的投资方法论。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "d7d9b5efc8f0": {
+  "title_zh": "Spector 兄弟：教模型像人一样学习",
+  "one_liner": "23 人实验室押注“AI 不只是算力竞赛”，认为模型数据效率比人低几千倍。",
+  "key_points": [
+   "兄弟俩在 MIT 办的孵化器孵出了 Cursor",
+   "Flapping Airplanes 反对“历史终结论”：AI 不只拼算力",
+   "弥补数据效率差距可解锁 10 万亿美元机器人市场",
+   "用 megakernel 提升 GPU 利用率"
+  ],
+  "so_what": "AI 技术路线未定型，“大力出奇迹”之外的小团队仍可能突破。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "2c9793073197": {
+  "title_zh": "Ben Thompson 对话彭博 Mark Gurman：苹果的过去与未来",
+  "one_liner": "苹果厌恶风险，过度聚焦 App 可能让它错过智能体时代。",
+  "key_points": [
+   "Gurman 长期报道苹果",
+   "苹果的风险规避文化",
+   "John Ternus 接班面临巨大挑战"
+  ],
+  "so_what": "巨头转型慢是新入口的机会窗口，Agent 时代的分发格局尚未定型。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "048bc508af79": {
+  "title_zh": "Balaji：美国需要一次重启",
+  "one_liner": "Balaji 解释为何认为美国需要“重启”。",
+  "key_points": [
+   "仅有简介信息"
+  ],
+  "so_what": "了解硅谷“退出派”对美国治理的看法。",
+  "tags": [
+   "中美经济",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "f347d9a70bcc": {
+  "title_zh": "马斯克：未来 10 年你想象不到",
+  "one_liner": "马斯克描绘未来 10-15 年：数十亿机器人，以及他认为只有 AI 能解决的国债问题。",
+  "key_points": [
+   "数十亿台机器人",
+   "国债问题需靠 AI 带来的生产力解决",
+   "仅有简介信息"
+  ],
+  "so_what": "按马斯克路线图，劳动力成本结构将被机器人重写，长期规划需纳入。",
+  "tags": [
+   "科技未来",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "4af561fdf3f5": {
+  "title_zh": "Noah Smith：美国需要安全的地铁",
+  "one_liner": "纽约地铁华裔厨师遇害案凸显城市公共安全问题，作者主张不应将其种族化。",
+  "key_points": [
+   "感恩节纽约地铁华裔厨师 Jacky Liang 被三名少年殴打致死",
+   "纽约地铁暴力事件增加",
+   "主张自由主义应以个人对待，不以族群追责"
+  ],
+  "so_what": "美国城市治理与安全问题会影响人才流动与线下商业环境。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "84087b52a2d1": {
+  "title_zh": "Howard Marks：聪明投资者不再预测市场",
+  "one_liner": "准备应对不可预测的市场，答案不是更好的预测。",
+  "key_points": [
+   "仅有简介信息"
+  ],
+  "so_what": "把精力放在应对与仓位管理，而不是预测。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "60933fef51c8": {
+  "title_zh": "Not Boring：未来汽车的形态",
+  "one_liner": "TELO 卡车 CEO 讲为什么现在是造小型卡车的最好时机。",
+  "key_points": [
+   "从汽车设计、制造、经济史讲起",
+   "技术进步让小型电动卡车成为可能"
+  ],
+  "so_what": "新能源车细分品类仍有创新空间，中国车企出海可留意小型化需求。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "72e8d2ba4f62": {
+  "title_zh": "马斯克对话 Tim Pool：奇点与揭露欺诈",
+  "one_liner": "马斯克谈 AI 奇点、传统人类劳动终结与数十亿机器人到来。",
+  "key_points": [
+   "仅有简介信息"
+  ],
+  "so_what": "与其他马斯克访谈观点一致，可选看。",
+  "tags": [
+   "科技未来",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "814b55a9dd07": {
+  "title_zh": "Acquired：乐高，史上最伟大的玩具（音频）",
+  "one_liner": "乐高的天才在于它是一个系统平台，20 年前几乎破产，靠回归积木起死回生。",
+  "key_points": [
+   "世界最大玩具公司，核心只有一种产品",
+   "是 Star Wars、F1、Nike 等顶级 IP 的体验平台",
+   "90 年代过度扩张陷入危机",
+   "专利到期后与 Mega Bloks 竞争"
+  ],
+  "so_what": "与播客版同一集，看一个即可。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "e08d45c80366": {
+  "title_zh": "Acquired：乐高的商业史",
+  "one_liner": "乐高不是一个产品而是一个系统，靠回归核心积木从濒临破产中复活。",
+  "key_points": [
+   "1916 年起源于丹麦比隆",
+   "1958 年发明现代乐高积木",
+   "60 年代全球扩张与 Samsonite 失误",
+   "1994-1998 年过度扩张陷入危机",
+   "与星球大战、哈利波特等 IP 合作重振"
+  ],
+  "so_what": "平台化 + IP 授权是长期护城河；多元化过度扩张是大坑。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "36a7861c6692": {
+  "title_zh": "Noah Smith：为比特币写悼词",
+  "one_liner": "作者在比特币跌到 4.3 万美元时卖出，认为它已经变得“无聊”。",
+  "key_points": [
+   "2017 年买入，年化回报 12-13%，和标普 500 差不多",
+   "AI 破解密码的担忧让去中心化从优势变成劣势：协调升级很难",
+   "真正卖出原因：持有比特币变得无聊"
+  ],
+  "so_what": "支付业务要关注加密资产波动与安全风险，稳定币和银行体系反而更易升级加密。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "5900687d959b": {
+  "title_zh": "Howard Marks：牛市的三个阶段",
+  "one_liner": "投资中最危险的信念是认为没有风险。",
+  "key_points": [
+   "牛市三阶段：少数人看到改善→多数人认可→所有人认为只涨不跌",
+   "仅有简介，细节需看原视频"
+  ],
+  "so_what": "当身边人都认为“没风险”时，就是该降杠杆的时候。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "205d4f5ed460": {
+  "title_zh": "Balaji：加州变差，印度变好",
+  "one_liner": "Balaji 认为加州在衰落而印度在崛起。",
+  "key_points": [
+   "仅有标题与简介信息"
+  ],
+  "so_what": "印度作为增长市场值得纳入出海与支付布局考量。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "81145d88cd42": {
+  "title_zh": "Balaji × Nikhil Kamath：印度能建自己的迪拜吗",
+  "one_liner": "讨论印度能否打造类似迪拜的特区。",
+  "key_points": [
+   "仅有标题信息"
+  ],
+  "so_what": "特区与监管沙盒是新兴市场吸引资本的关键，可关注印度相关政策。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "82546d3f9ad1": {
+  "title_zh": "Not Boring 乐观周报 #222",
+  "one_liner": "加密恐慌可能被既得利益者放大；DeepMind 发布早期“虚拟细胞”。",
+  "key_points": [
+   "作者认为加密恐慌的叙事被受益者推动",
+   "Google DeepMind 发布 CellGemma 虚拟细胞模型",
+   "Runway 被 95% 以上财富 100 强企业使用"
+  ],
+  "so_what": "AI for Science 进展迅速，医疗与生物领域的颠覆可能先于预期。",
+  "tags": [
+   "科技未来",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "a8285fcce11a": {
+  "title_zh": "Noah Smith：AI 生物安全能做什么",
+  "one_liner": "AI 生物安全是人类最紧迫的问题，必须在人体之外阻止致命生物武器被造出来。",
+  "key_points": [
+   "AI 可被故意用来制造更致命的病原体",
+   "网络攻击潮显示不乏愿意作恶的人",
+   "陶哲轩曾预测 AI 到 2050 年才能破解黎曼猜想，结果几周后就做到了",
+   "人体无法像代码一样被彻底加固"
+  ],
+  "so_what": "AI 风险的监管会持续加码，跨境 AI 服务的合规要求将越来越严。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "2823125fd5d4": {
+  "title_zh": "Michael Dell：每个技术周期都重塑自己",
+  "one_liner": "戴尔用 AI 重构每个流程，原本 100 人一年的软件项目现在几周即可完成。",
+  "key_points": [
+   "戴尔是 AI 基建主力、SpaceX 关键合作伙伴",
+   "主动成为“更快更便宜的竞争对手”",
+   "几个架构师 + 编程智能体替代百人团队",
+   "戴尔夫妇向美国儿童捐赠 62.5 亿美元"
+  ],
+  "so_what": "CEO 应主动用 AI 颠覆自己，研发组织可以按“少数架构师 + Agent”重组。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "dbd3d73b8daf": {
+  "title_zh": "晚点聊：AI 数学冲击，人类还剩什么",
+  "one_liner": "AI 证明来得太快太多，稀缺的变成了读懂证明的人。",
+  "key_points": [
+   "Claude 参与的黎曼猜想证明约 1737 万行 Lean 代码，已通过第三方验证",
+   "OpenAI 与 Anthropic 自 9 月展开数学竞赛",
+   "数学直觉暂难被替代，但执行型研究正被 AI 取代",
+   "前 1% 给 AI 提问题，其余成为“神谕的翻译家”",
+   "最抵触 AI 的是刚入行的博士生"
+  ],
+  "so_what": "专业人才结构将两极化：提问与判断的人更值钱，执行型岗位快速被替代。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "47bcddabeaf0": {
+  "title_zh": "刘润 2026 年度演讲：第三次进化",
+  "one_liner": "第 6 年年度演讲，主题《第三次进化》，开场问“你厌倦 AI 了吗？”",
+  "key_points": [
+   "2026 年 11 月 28 日演讲全场回放",
+   "仅有简介信息"
+  ],
+  "so_what": "中国商业趋势年度梳理，适合完整观看。",
+  "tags": [
+   "资本市场",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "0918ba9b85ee": {
+  "title_zh": "Bill Ackman：风险与成功指南",
+  "one_liner": "Ackman 26 岁以 300 万美元起家，谈如何驾驭个人与投资风险。",
+  "key_points": [
+   "节目：Founder Mindset",
+   "仅有简介信息"
+  ],
+  "so_what": "可作为创始人心态与风险管理参考。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "34ac9e1a0e24": {
+  "title_zh": "马斯克谈上帝、AI 与人类未来",
+  "one_liner": "马斯克谈去火星、造比人更聪明的机器、扩展人类意识。",
+  "key_points": [
+   "仅有简介信息"
+  ],
+  "so_what": "了解马斯克的长期愿景。",
+  "tags": [
+   "科技未来",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "1c9a22c4810a": {
+  "title_zh": "Not Boring：为 LIFE 写的 Michael Levin 专访",
+  "one_liner": "作者为《LIFE》撰写生物学家 Michael Levin 的长文。",
+  "key_points": [
+   "Levin 被认为是最重要的在世科学家之一",
+   "研究方向：生物电与器官再生"
+  ],
+  "so_what": "前沿生物学可能带来再生医学突破，属长期观察方向。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "77b0cd1f7b0c": {
+  "title_zh": "Lex Fridman × Kokotajlo：超级智能的威胁",
+  "one_liner": "《AI 2027》作者谈超级智能可能如何到来及对人类文明的威胁。",
+  "key_points": [
+   "嘉宾 Daniel Kokotajlo 是 AI 2027 与 AI 2040 情景报告作者",
+   "讨论向超级智能过渡的具体情景"
+  ],
+  "so_what": "AI 时间线判断差异很大，战略上按“剧变提前”做压力测试更稳妥。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "0c3e72e31dc2": {
+  "title_zh": "张小珺 × 邓煜：最后的“纯人类”菲尔兹奖？",
+  "one_liner": "2026 菲尔兹奖得主邓煜：AI 能帮你证明，但不能决定你好奇什么。",
+  "key_points": [
+   "邓煜与王虹等 2026 年 7 月获菲尔兹奖",
+   "他拥抱 AI 做数学，反对的只是个别公司的做法",
+   "数学应“以人为中心”，问题由人类好奇心提出",
+   "对黎曼猜想 AI 证明：出人类可读版本前不评论",
+   "下一步研究 Math of AI"
+  ],
+  "so_what": "AI 时代人的核心价值在提出好问题，管理上要培养团队的问题定义能力。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "31622618f132": {
+  "title_zh": "晚点聊：美国 COINS 与 BIS 算力新规详解",
+  "one_liner": "美国一个月内连出三招：扩大投资限制、审查远程算力、收紧芯片代工。",
+  "key_points": [
+   "10 月 22 日 COINS 细则：受限投资的中国前沿领域从 3 个扩到 6 个，含 AI Agent、Harness、物理 AI",
+   "11 月 19 日 BIS 新规：新马泰印尼巴西数据中心须自查给中国客户提供的高端算力",
+   "收紧台积电等境外代工审查",
+   "1200 万 TPP 以下豁免，推理不豁免",
+   "应对：提前做合规、引入国资、先看市场再定架构"
+  ],
+  "so_what": "涉及中国团队的 AI 项目融资和用海外算力都要先做合规评估，架构设计要提前。",
+  "tags": [
+   "中美经济",
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "899d891e2168": {
+  "title_zh": "42章经 × 刘小排：遍地是需求",
+  "one_liner": "小团队不融资也能做到年收入百万美元，找需求有方法。",
+  "key_points": [
+   "曾因消耗大量 Anthropic token 被“通缉”",
+   "找需求的五个层次与具体案例",
+   "“被模型吃掉”问题几乎不存在",
+   "大多数赚钱产品靠“蹭新词”起量",
+   "先渡自己，再渡众生：先做给自己用"
+  ],
+  "so_what": "小团队 AI 应用依然有大量机会，内部孵化可用“小团队+快速验证”模式。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "fed16a1b47a7": {
+  "title_zh": "Not Boring 乐观周报 #221",
+  "one_liner": "Anthropic 数学家与 Claude 证明了 167 年历史的黎曼猜想。",
+  "key_points": [
+   "1700 万行 Lean 形式化证明",
+   "不仅证明黎曼猜想，还覆盖狄利克雷 L 函数的广义黎曼猜想",
+   "本期还有马斯克相关专题"
+  ],
+  "so_what": "AI 攻克顶级难题的速度远超专家预期，规划要假设能力跃升会更快到来。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "929bcf1b47ab": {
+  "title_zh": "Lex Fridman × 珠宝大盗 Larry Lawton",
+  "one_liner": "美国史上最多产的珠宝大盗之一谈犯罪、监狱与改过自新。",
+  "key_points": [
+   "与科技经济主题关系不大"
+  ],
+  "so_what": "可跳过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "8708b0945786": {
+  "title_zh": "但斌：错失一个时代比泡沫更贵",
+  "one_liner": "但斌认为错过 AI 时代的代价比承受泡沫更大。",
+  "key_points": [
+   "一小时访谈回顾其整个职业生涯",
+   "核心观点：错失一个时代比泡沫更贵",
+   "仅有简介信息"
+  ],
+  "so_what": "与王煜全“2029 泡沫论”对照看，形成自己的仓位判断。",
+  "tags": [
+   "资本市场",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "2596247958d6": {
+  "title_zh": "管清友 × 王文：周期、仓位与杠杆",
+  "one_liner": "三十年只坚持四条：低估值、高现金流、高分红、可持续。",
+  "key_points": [
+   "日斗投资王文的选股四原则",
+   "四条齐全就很难买到爆雷股"
+  ],
+  "so_what": "适合用作公司闲置资金或家族资产的稳健配置原则。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "695fd4a7081c": {
+  "title_zh": "董广阳 × 管清友：中国消费的下半场",
+  "one_liner": "上半场透支的，下半场都要还：白酒、零食、调味品龙头都在出清。",
+  "key_points": [
+   "白酒销量从 1400 万吨降到 300 万吨",
+   "零食龙头在 5 万家店的巅峰掉头",
+   "调味品龙头从百倍估值跌回原地"
+  ],
+  "so_what": "中国消费进入存量出清期，消费类投资和业务需更看重现金流。",
+  "tags": [
+   "中美经济",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "06d4eb8b46b9": {
+  "title_zh": "Andreessen：职业生涯见过的最大落差",
+  "one_liner": "a16z 把加密基金扩展为 a16z Frontier，投资前沿领域。",
+  "key_points": [
+   "a16z crypto 升级为 a16z Frontier，覆盖更广的前沿方向",
+   "仅有简介信息"
+  ],
+  "so_what": "顶级风投在扩大“前沿科技”投资范围，资金将流向 AI 以外的硬科技。",
+  "tags": [
+   "资本市场",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "b6cd1c493aaa": {
+  "title_zh": "Howard Marks 备忘录：一个外行眼中的 AI",
+  "one_liner": "AI 影响深远且极难预测，但投资者不能因为不确定就忽视它。",
+  "key_points": [
+   "提出 AI 投资的 11 个问题，包括谁会赚钱、对信贷市场意味着什么",
+   "这些问题无法确定回答",
+   "不确定不等于可以忽视：AI 太重要了"
+  ],
+  "so_what": "对 AI 投资保持参与但控制仓位，是当下最稳妥的姿态。",
+  "tags": [
+   "资本市场",
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "c241855c2841": {
+  "title_zh": "Karpathy：两小时让 AI 做了个 YouTube",
+  "one_liner": "Karpathy 用 Claude 两小时做出 HackerTube，自己已不再写代码，只和 AI 对话。",
+  "key_points": [
+   "用 Opus 5.5 抓取 HN 评论，用 Sonnet 过滤，得到 6454 个推荐视频",
+   "AI 完成部署、加固、优化全流程",
+   "他只做三件事：建 API key、开服务器、买域名",
+   "默认用 Opus 5.5 中等推理强度"
+  ],
+  "so_what": "顶级工程师已完全转为“指挥 AI”，团队研发流程应向这种模式迁移。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
+ },
+ "6e646c313025": {
+  "title_zh": "李录为何仍押注中国",
+  "one_liner": "李录在哥大价值投资大会上的观点解读，讨论中国改革与普通人的代价。",
+  "key_points": [
+   "第三方频道解读，带较强个人立场",
+   "仅有简介信息"
+  ],
+  "so_what": "可作参考，但需与李录本人原话区分。",
+  "tags": [
+   "中美经济",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "63f3a3d49949": {
+  "title_zh": "但斌 8 月深度分享：AI 投资与泡沫",
+  "one_liner": "面对 AI 泡沫论与短期波动，投资者该如何坚守。",
+  "key_points": [
+   "拆解 7 月股市震荡逻辑",
+   "开源大模型对现有 AI 格局的影响",
+   "仅有简介信息（较早内容）"
+  ],
+  "so_what": "与“错失时代比泡沫更贵”一条观点一致。",
+  "tags": [
+   "资本市场",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "d4cba0e3d11c": {
+  "title_zh": "高善文病逝",
+  "one_liner": "敢说真话的经济学家高善文与病魔抗争一年多后去世。",
+  "key_points": [
+   "第三方频道报道，发布于 2026 年 7 月"
+  ],
+  "so_what": "高善文已无新内容，建议从关注名单中移除。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-opus-5-5"
+ },
+ "ab05eeae7f5a": {
+  "title_zh": "Naval：活在未来",
+  "one_liner": "Naval 与 Garry Tan 等三位创始人聊 AI 是否会超越人类、开源与中美。",
+  "key_points": [
+   "AI 是否会比人类更聪明",
+   "中国是否拿到了模型权重",
+   "开源如果领先会怎样",
+   "谷歌的太阳正在落下",
+   "全民基本机器人、人类作为 AI 管理者"
+  ],
+  "so_what": "思考题清单适合用来做公司 AI 战略讨论。",
+  "tags": [
+   "人工智能",
+   "科技未来",
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-opus-5-5"
  }
 }
