@@ -217,7 +217,10 @@ def youtube_search(src, cache):
     for v in _walk(data, "videoRenderer"):
         vid = v.get("videoId")
         title = "".join(x.get("text", "") for x in v.get("title", {}).get("runs", []))
-        if src.get("must_contain") and src["must_contain"] not in title:
+        if src.get("must_contain") and src["must_contain"].lower() not in title.lower():
+            continue
+        views = _num(v.get("viewCountText", {}).get("simpleText"))
+        if src.get("min_views") and (views or 0) < src["min_views"]:
             continue
         desc = "".join(x.get("text", "") for s in v.get("detailedMetadataSnippets", [])
                        for x in s.get("snippetText", {}).get("runs", []))
@@ -230,7 +233,7 @@ def youtube_search(src, cache):
             "original": desc,
             "thumb": f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg",
             "video_id": vid,
-            "metrics": {"views": _num(v.get("viewCountText", {}).get("simpleText"))},
+            "metrics": {"views": views},
         })
         if len(out) >= MAX_PER_SOURCE:
             break
@@ -275,8 +278,12 @@ def youtube_transcript(video_id):
 
 # ---------------- RSS / 播客 ----------------
 
+BROWSER_UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
+
+
 def rss(src, cache):
-    r = get(src["url"])
+    r = get(src["url"], headers={"User-Agent": BROWSER_UA, "Accept": "application/rss+xml, application/xml;q=0.9, */*;q=0.8"})
     if not r:
         return []
     raw = r.content.lstrip(b"\xef\xbb\xbf \t\r\n")

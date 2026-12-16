@@ -54,6 +54,11 @@
         {
           "type": "podcast_search",
           "term": "张小珺 商业访谈录"
+        },
+        {
+          "type": "youtube_search",
+          "query": "张小珺 商业访谈录",
+          "must_contain": "张小珺"
         }
       ]
     },
@@ -103,6 +108,12 @@
           "type": "rss",
           "url": "https://raydalio.substack.com/feed",
           "kind": "article"
+        },
+        {
+          "type": "youtube_search",
+          "query": "Ray Dalio",
+          "must_contain": "Dalio",
+          "min_views": 20000
         }
       ]
     },
@@ -197,12 +208,18 @@
         "人工智能",
         "科技未来"
       ],
-      "why": "AI 浪潮的核心推动者，博客文章少但每篇都在定调行业方向（如超级智能时间线、算力与能源）。",
+      "why": "AI 浪潮的核心推动者。博客很少更新，所以同时追踪他近期的访谈视频（只收播放量 5 万以上的，过滤搬运号）。",
       "sources": [
         {
           "type": "rss",
           "url": "https://blog.samaltman.com/posts.atom",
           "kind": "article"
+        },
+        {
+          "type": "youtube_search",
+          "query": "Sam Altman interview",
+          "must_contain": "Altman",
+          "min_views": 50000
         }
       ]
     }
