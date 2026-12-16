@@ -17,7 +17,7 @@
 
   let DATA = { items: [], people: [] };
   let P = {};
-  const state = { tab: "feed", topic: "全部", person: null, q: "", shown: PAGE, openId: null, list: [] };
+  const state = { sort: store.get("sort", "hot"), tab: "feed", topic: "全部", person: null, q: "", shown: PAGE, openId: null, list: [] };
   let read = new Set(store.get("read", [])), saved = new Set(store.get("saved", []));
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -87,9 +87,8 @@
   function renderFilters() {
     const f = $("#filters");
     if (state.tab !== "feed") { f.innerHTML = ""; return; }
-    f.innerHTML = `<div class="scroller">${TOPICS.map((t) => `<button class="chip ${t === state.topic ? "active" : ""}" data-topic="${t}">${t}</button>`).join("")}</div>
-      <div class="scroller people-strip">${DATA.people.map((p) => `<button class="p ${state.person === p.id ? "active" : ""}" data-pick="${p.id}">
-        ${avatar(p.id)}<span class="nm">${esc(p.name.split(" / ")[0])}</span></button>`).join("")}</div>`;
+    const pchip = state.person ? `<button class="chip active" data-clearp="1">${esc(P[state.person]?.name || "")} ✕</button>` : "";
+    f.innerHTML = `<div class="scroller">${pchip}${TOPICS.map((t) => `<button class="chip ${t === state.topic ? "active" : ""}" data-topic="${t}">${t}</button>`).join("")}</div>`;
   }
 
   function hero(items) {
@@ -106,32 +105,25 @@
 
   function renderFeed() {
     const items = filtered();
-    state.list = items;
+    const hot = state.sort === "hot";
+    const sorted = hot ? [...items].sort((a, b) => (b.score ?? -1) - (a.score ?? -1) || b.published.localeCompare(a.published)) : items;
+    state.list = sorted;
     if (!items.length) return `<div class="empty">${state.q ? "没有找到相关内容" : "暂无内容，明早更新后再来看看"}</div>`;
     let html = "";
-    const plain = state.topic === "全部" && !state.person && !state.q;
-    let rest = items;
-    if (plain) {
-      html += hero(items);
-      const recent = items.filter((x) => x.summary && Date.now() - new Date(x.published) < 3 * 864e5);
-      const must = [...recent].sort((a, b) => (b.score || 0) - (a.score || 0)).slice(0, 3);
-      if (must.length) {
-        html += `<div class="section-title">今日必看<small>近 3 天热度最高</small></div>` + must.map((x, i) => card(x, i === 0)).join("");
-        const ids = new Set(must.map((x) => x.id));
-        rest = items.filter((x) => !ids.has(x.id));
-      }
+    if (state.topic === "全部" && !state.person && !state.q) html += hero(items);
+    html += `<div class="section-title">${hot ? "按热度排序" : "按时间排序"}<small><span class="seg sort" data-seg="sort">
+      <button data-v="hot" class="${hot ? "on" : ""}">最热</button><button data-v="new" class="${hot ? "" : "on"}">最新</button></span></small></div>`;
+    if (hot) {
+      html += sorted.slice(0, state.shown).map((x, i) => card(x, i === 0)).join("");
+    } else {
+      let last = null;
+      sorted.slice(0, state.shown).forEach((it) => {
+        const lab = dayLabel(it.published);
+        if (lab !== last) { html += `<div class="section-title day">${lab}</div>`; last = lab; }
+        html += card(it);
+      });
     }
-    let last = null;
-    rest.slice(0, state.shown).forEach((it) => {
-      const lab = dayLabel(it.published);
-      if (lab !== last) {
-        const n = rest.filter((x) => dayLabel(x.published) === lab).length;
-        html += `<div class="section-title">${lab}<small>${n} 条</small></div>`;
-        last = lab;
-      }
-      html += card(it);
-    });
-    if (rest.length > state.shown) html += `<button class="more" data-more="1">再看 ${Math.min(PAGE, rest.length - state.shown)} 条（共 ${rest.length}）</button>`;
+    if (sorted.length > state.shown) html += `<button class="more" data-more="1">再看 ${Math.min(PAGE, sorted.length - state.shown)} 条（共 ${sorted.length}）</button>`;
     return html;
   }
 
@@ -243,6 +235,7 @@
     const segBtn = t.closest("[data-seg] button");
     if (segBtn) {
       const name = segBtn.parentElement.dataset.seg, v = segBtn.dataset.v;
+      if (name === "sort") { state.sort = v; store.set("sort", v); state.shown = PAGE; render(); return; }
       if (name === "theme") { store.set("theme", v); applyTheme(v); }
       if (name === "font") { store.set("fontScale", +v); document.documentElement.style.setProperty("--fs", v); }
       segBtn.parentElement.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b === segBtn));
@@ -251,8 +244,7 @@
     if (t.closest("[data-markall]")) { DATA.items.forEach((x) => read.add(x.id)); store.set("read", [...read]); closeSheets(); return; }
     const chip = t.closest("[data-topic]");
     if (chip) { state.topic = chip.dataset.topic; state.shown = PAGE; render(); return; }
-    const pick = t.closest("[data-pick]");
-    if (pick) { state.person = state.person === pick.dataset.pick ? null : pick.dataset.pick; state.shown = PAGE; render(); return; }
+    if (t.closest("[data-clearp]")) { state.person = null; state.shown = PAGE; render(); return; }
     const per = t.closest("[data-person]");
     if (per) { state.person = per.dataset.person; state.topic = "全部"; state.tab = "feed"; state.shown = PAGE; render(); scrollTo(0, 0); return; }
     if (t.closest("[data-more]")) { state.shown += PAGE; render(); return; }

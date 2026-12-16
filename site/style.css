@@ -181,3 +181,6 @@ audio { width: 100%; margin-top: 12px; }
 /* iPhone 状态栏/安全区：固定纯色遮挡，滚动或回弹时内容不会从顶部透出 */
 body::before { content: ""; position: fixed; top: 0; left: 0; right: 0; height: env(safe-area-inset-top); background: var(--bg); z-index: 20; }
 html { overscroll-behavior-y: none; }
+
+.section-title .seg.sort button { padding: 3px 10px; font-size: 12px; }
+.section-title.day { font-size: 13px; color: var(--muted); margin: 16px 2px 8px; }
