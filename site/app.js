@@ -18,7 +18,7 @@
     if (d < 24 * 7) return Math.floor(d / 24) + " 天前";
     const t = new Date(iso); return `${t.getMonth() + 1}月${t.getDate()}日`;
   };
-  const platformLabel = (it) => it.platform === "youtube" ? "YouTube" : it.kind === "podcast" ? "播客" : it.platform.replace(/^www\./, "");
+  const platformLabel = (it) => it.platform === "x" ? "X" : it.platform === "youtube" ? "YouTube" : it.kind === "podcast" ? "播客" : it.platform.replace(/^www\./, "");
   const heatLabel = (h) => h === 3 ? "🔥 高热度" : h === 2 ? "热度中" : h === 1 ? "热度低" : "";
 
   function stats(it) {

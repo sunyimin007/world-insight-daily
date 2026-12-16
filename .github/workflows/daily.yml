@@ -31,6 +31,8 @@ jobs:
       - run: pip install requests anthropic youtube-transcript-api
       - name: 抓取最新内容
         if: github.event_name != 'push'
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
         run: python scripts/fetch.py
       - name: 生成中文总结
         env:

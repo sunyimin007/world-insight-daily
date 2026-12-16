@@ -98,6 +98,10 @@
       "why": "债务周期与“世界秩序变化”框架的提出者，持续讨论中美关系、美债与大国兴衰，是理解宏观大周期的必读人物。",
       "sources": [
         {
+          "type": "x_user",
+          "username": "RayDalio"
+        },
+        {
           "type": "youtube_channel",
           "handles": [
             "@principlesbyraydalio",
@@ -128,6 +132,10 @@
       "why": "几乎每天一条短视频讲地缘、人口、供应链与中美脱钩，观点鲜明（常唱空中国），适合作为对照视角。",
       "sources": [
         {
+          "type": "x_user",
+          "username": "PeterZeihan"
+        },
+        {
           "type": "youtube_channel",
           "handles": [
             "@ZeihanonGeopolitics"
@@ -145,6 +153,10 @@
       ],
       "why": "硅谷公认最硬核的 AI 访谈，嘉宾包括各大模型实验室掌门人与顶级研究员，讨论 AGI 时间线与经济影响。",
       "sources": [
+        {
+          "type": "x_user",
+          "username": "dwarkesh_sp"
+        },
         {
           "type": "youtube_channel",
           "handles": [
@@ -170,6 +182,18 @@
       "why": "硅谷顶级投资人每周圆桌，覆盖科技、宏观、政策与美国政府科技路线，是硅谷资本圈的风向标。",
       "sources": [
         {
+          "type": "x_user",
+          "username": "friedberg"
+        },
+        {
+          "type": "x_user",
+          "username": "DavidSacks"
+        },
+        {
+          "type": "x_user",
+          "username": "chamath"
+        },
+        {
           "type": "youtube_channel",
           "handles": [
             "@allin"
@@ -188,6 +212,10 @@
       ],
       "why": "颠覆式创新投资的代表，长期押注 AI、机器人、自动驾驶等，看她能理解“科技成长股”一派的估值逻辑。",
       "sources": [
+        {
+          "type": "x_user",
+          "username": "CathieDWood"
+        },
         {
           "type": "youtube_channel",
           "handles": [
@@ -211,6 +239,10 @@
       "why": "AI 浪潮的核心推动者。博客很少更新，所以同时追踪他近期的访谈视频（只收播放量 5 万以上的，过滤搬运号）。",
       "sources": [
         {
+          "type": "x_user",
+          "username": "sama"
+        },
+        {
           "type": "rss",
           "url": "https://blog.samaltman.com/posts.atom",
           "kind": "article"
@@ -220,6 +252,46 @@
           "query": "Sam Altman interview",
           "must_contain": "Altman",
           "min_views": 50000
+        }
+      ]
+    },
+    {
+      "id": "elonmusk",
+      "name": "Elon Musk",
+      "title": "特斯拉 / SpaceX / xAI",
+      "topics": [
+        "科技未来",
+        "人工智能",
+        "中美经济"
+      ],
+      "why": "全球科技与政策议题的最大单一信息源，发帖极多，只收点赞 2 万以上的原创帖。",
+      "sources": [
+        {
+          "type": "x_user",
+          "username": "elonmusk",
+          "min_likes": 20000
+        }
+      ]
+    },
+    {
+      "id": "karpathy",
+      "name": "Andrej Karpathy",
+      "title": "前 OpenAI 创始成员、前特斯拉 AI 负责人",
+      "topics": [
+        "人工智能",
+        "科技未来"
+      ],
+      "why": "最会把 AI 技术讲明白的人，他的帖子常常定义行业新概念（如 vibe coding），能帮你看懂 AI 能力边界。",
+      "sources": [
+        {
+          "type": "x_user",
+          "username": "karpathy"
+        },
+        {
+          "type": "youtube_channel",
+          "handles": [
+            "@AndrejKarpathy"
+          ]
         }
       ]
     }

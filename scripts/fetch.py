@@ -376,7 +376,62 @@ def podcast_search(src, cache):
     return rss({"url": feed, "kind": "podcast"}, cache) if feed else []
 
 
+def x_user(src, cache):
+    """X（推特）官方 API v2：读取用户最新原创帖子（不含回复和转推）。
+    需要环境变量 X_BEARER_TOKEN；按量计费，用 since_id 只取新帖以节省费用。"""
+    import os
+    token = os.environ.get("X_BEARER_TOKEN")
+    if not token:
+        log("  未设置 X_BEARER_TOKEN，跳过")
+        return []
+    h = {"Authorization": f"Bearer {token}"}
+    uname = src["username"]
+    key = "x:" + uname.lower()
+    uid = cache.get(key)
+    if not uid:
+        r = get(f"https://api.x.com/2/users/by/username/{uname}", headers=h)
+        if not r:
+            return []
+        uid = r.json().get("data", {}).get("id")
+        if not uid:
+            log(f"  找不到 X 用户 {uname}")
+            return []
+        cache[key] = uid
+    params = {"max_results": 5 if not cache.get(key + ":since") else 20,
+              "exclude": "replies,retweets",
+              "tweet.fields": "created_at,public_metrics,note_tweet,entities"}
+    if cache.get(key + ":since"):
+        params["since_id"] = cache[key + ":since"]
+    r = get(f"https://api.x.com/2/users/{uid}/tweets", headers=h, params=params)
+    if not r:
+        return []
+    j = r.json()
+    data = j.get("data", [])
+    if j.get("meta", {}).get("newest_id"):
+        cache[key + ":since"] = j["meta"]["newest_id"]
+    out = []
+    for t in data:
+        text = (t.get("note_tweet") or {}).get("text") or t.get("text", "")
+        for u in (t.get("entities") or {}).get("urls", []):
+            if u.get("url") and u.get("expanded_url"):
+                text = text.replace(u["url"], u["expanded_url"])
+        m = t.get("public_metrics", {})
+        if src.get("min_likes") and m.get("like_count", 0) < src["min_likes"]:
+            continue
+        first = text.strip().split("\n")[0]
+        out.append({
+            "url": f"https://x.com/{uname}/status/{t['id']}", "platform": "x", "kind": "post",
+            "title": first[:90] + ("…" if len(first) > 90 else ""),
+            "author": "@" + uname, "published": t.get("created_at"),
+            "original": text,
+            "metrics": {"views": m.get("impression_count"), "likes": m.get("like_count"),
+                        "comments": m.get("reply_count"), "shares": (m.get("retweet_count") or 0) + (m.get("quote_count") or 0)},
+        })
+    return out
+
+
 HANDLERS = {
+    "x_user": x_user,
     "youtube_channel": youtube_channel,
     "youtube_search": youtube_search,
     "rss": rss,
