@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T01:33:47Z",
+ "updated": "2026-12-16T01:38:35Z",
  "status": {
-  "wangyuquan": 1,
+  "wangyuquan": 5,
   "fupeng": 3,
   "zhangxiaojun": 0,
   "sv101": 10,
@@ -9,7 +9,7 @@
   "zeihan": 12,
   "dwarkesh": 2,
   "allin": 2,
-  "cathiewood": 6,
+  "cathiewood": 3,
   "samaltman": 0
  },
  "items": [
@@ -24,13 +24,13 @@
    "thumb": "https://i.ytimg.com/vi/T0uyV4AcS5o/hqdefault.jpg",
    "video_id": "T0uyV4AcS5o",
    "metrics": {
-    "views": 4977,
+    "views": 5107,
     "likes": 62
    },
    "id": "ff89ad29142f",
    "person": "fupeng",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=0J6QGjVvklc",
@@ -43,13 +43,13 @@
    "thumb": "https://i.ytimg.com/vi/0J6QGjVvklc/hqdefault.jpg",
    "video_id": "0J6QGjVvklc",
    "metrics": {
-    "views": 97359,
-    "likes": 2161
+    "views": 98069,
+    "likes": 2165
    },
    "id": "42d8376d6259",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ZrRArL1cVE0",
@@ -62,13 +62,13 @@
    "thumb": "https://i.ytimg.com/vi/ZrRArL1cVE0/hqdefault.jpg",
    "video_id": "ZrRArL1cVE0",
    "metrics": {
-    "views": 399770,
-    "likes": 7857
+    "views": 401051,
+    "likes": 7872
    },
    "id": "3ecaabac52a7",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0",
@@ -87,7 +87,7 @@
    "id": "218c3885d5ce",
    "person": "allin",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ziueVYeSZwM",
@@ -100,13 +100,13 @@
    "thumb": "https://i.ytimg.com/vi/ziueVYeSZwM/hqdefault.jpg",
    "video_id": "ziueVYeSZwM",
    "metrics": {
-    "views": 227095,
+    "views": 227119,
     "likes": 3941
    },
    "id": "053615d0f547",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=i3PtRIiYGCE",
@@ -119,13 +119,13 @@
    "thumb": "https://i.ytimg.com/vi/i3PtRIiYGCE/hqdefault.jpg",
    "video_id": "i3PtRIiYGCE",
    "metrics": {
-    "views": 187280,
+    "views": 187318,
     "likes": 3857
    },
    "id": "3cafa8bfba24",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=cekwygfQHCE",
@@ -144,7 +144,7 @@
    "id": "496d94bc727e",
    "person": "cathiewood",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=sjuXt_l1qr8",
@@ -157,13 +157,13 @@
    "thumb": "https://i.ytimg.com/vi/sjuXt_l1qr8/hqdefault.jpg",
    "video_id": "sjuXt_l1qr8",
    "metrics": {
-    "views": 453948,
+    "views": 454023,
     "likes": 6662
    },
    "id": "30a65ce2a279",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=CzFFCSy1aro",
@@ -182,7 +182,7 @@
    "id": "b37a92899aa5",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=yOIcPAn4iF0",
@@ -195,13 +195,13 @@
    "thumb": "https://i.ytimg.com/vi/yOIcPAn4iF0/hqdefault.jpg",
    "video_id": "yOIcPAn4iF0",
    "metrics": {
-    "views": 285149,
+    "views": 285162,
     "likes": 5530
    },
    "id": "bbfaa81bdeb5",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://sv101.fireside.fm/278",
@@ -218,7 +218,7 @@
    "id": "6fb46d08b451",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=jlxQlZbDxGE",
@@ -237,7 +237,7 @@
    "id": "eca678019d55",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=VmIfa22BqY8",
@@ -256,7 +256,7 @@
    "id": "d25e79bb8940",
    "person": "fupeng",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=6qamBMfMLTA",
@@ -269,13 +269,13 @@
    "thumb": "https://i.ytimg.com/vi/6qamBMfMLTA/hqdefault.jpg",
    "video_id": "6qamBMfMLTA",
    "metrics": {
-    "views": 200122,
+    "views": 200128,
     "likes": 2436
    },
    "id": "8588c87ff850",
    "person": "cathiewood",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=JxMjFeuXS3w",
@@ -294,7 +294,7 @@
    "id": "19aca35904e5",
    "person": "allin",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=y2IXZ1wqoPA",
@@ -307,13 +307,13 @@
    "thumb": "https://i.ytimg.com/vi/y2IXZ1wqoPA/hqdefault.jpg",
    "video_id": "y2IXZ1wqoPA",
    "metrics": {
-    "views": 190771,
+    "views": 190775,
     "likes": 3644
    },
    "id": "f5645b00b7f6",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=M9jLT8Q0dXM",
@@ -332,7 +332,7 @@
    "id": "0ee4aa11a364",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=wI0fYAkj698",
@@ -351,7 +351,7 @@
    "id": "7faeed4dce12",
    "person": "cathiewood",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=tra9r3Wsqzc",
@@ -370,7 +370,7 @@
    "id": "cbe8299f6eb1",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=YRm4UuK-_tY",
@@ -389,7 +389,7 @@
    "id": "620535ce2d9b",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
@@ -410,7 +410,7 @@
    "id": "de23576704ff",
    "person": "dwarkesh",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=-ifUIGk7pv4",
@@ -429,7 +429,26 @@
    "id": "8dbf994b0189",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=h7ZKR6F6FF4",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "【王煜全重磅警告】2029年AI泡沫可能爆发！AI革命是真的，但你的投资可能错了！",
+   "author": "大咖财经说",
+   "published": "2026-12-02T01:38:38Z",
+   "published_approx": true,
+   "original": "加入频道会员可享受专属福利哦https://www.youtube.com/channel/UC6Y5UNv3YbKMechATQPJNdg/join 订阅点赞评论谢谢大家本 ...",
+   "thumb": "https://i.ytimg.com/vi/h7ZKR6F6FF4/hqdefault.jpg",
+   "video_id": "h7ZKR6F6FF4",
+   "metrics": {
+    "views": 818
+   },
+   "id": "1fe7c4af2864",
+   "person": "wangyuquan",
+   "fetched": "2026-12-16T01:38:35Z",
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://sv101.fireside.fm/277",
@@ -446,7 +465,7 @@
    "id": "d9755726b2f7",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=wSgAQdWnWsw",
@@ -459,13 +478,13 @@
    "thumb": "https://i.ytimg.com/vi/wSgAQdWnWsw/hqdefault.jpg",
    "video_id": "wSgAQdWnWsw",
    "metrics": {
-    "views": 186968,
+    "views": 186971,
     "likes": 4091
    },
    "id": "51862c68035e",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=idTbTp5I-_c",
@@ -478,13 +497,13 @@
    "thumb": "https://i.ytimg.com/vi/idTbTp5I-_c/hqdefault.jpg",
    "video_id": "idTbTp5I-_c",
    "metrics": {
-    "views": 262897,
+    "views": 262902,
     "likes": 5065
    },
    "id": "3423cba4671b",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=rXnfPGhvcy4",
@@ -503,7 +522,7 @@
    "id": "71ba4eeb4bcd",
    "person": "wangyuquan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ptwS_o3JcRg",
@@ -522,7 +541,7 @@
    "id": "f25570462b28",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://sv101.fireside.fm/276",
@@ -539,7 +558,7 @@
    "id": "708e3c1fc12e",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=1Ogy04Rv7Wg",
@@ -558,7 +577,7 @@
    "id": "c43981ff6ef9",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
@@ -579,7 +598,7 @@
    "id": "ee98a806290f",
    "person": "dwarkesh",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://sv101.fireside.fm/275",
@@ -596,7 +615,7 @@
    "id": "cfc69e956e44",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=TYo20zW3MCo",
@@ -609,13 +628,13 @@
    "thumb": "https://i.ytimg.com/vi/TYo20zW3MCo/hqdefault.jpg",
    "video_id": "TYo20zW3MCo",
    "metrics": {
-    "views": 225909,
+    "views": 225949,
     "likes": 2892
    },
    "id": "2e2cfd646ef8",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=5VId1hm6vFc",
@@ -634,7 +653,7 @@
    "id": "6ff05d1dc43e",
    "person": "fupeng",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
+   "metrics_updated": "2026-12-16T01:38:35Z"
   }
  ]
 }
