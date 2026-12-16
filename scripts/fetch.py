@@ -30,6 +30,8 @@ CACHE = ROOT / "data" / "resolve_cache.json"
 KEEP_DAYS = 45          # 页面保留最近多少天
 NEW_WINDOW_DAYS = 21    # 首次发现的条目最多回溯多少天
 MAX_PER_SOURCE = 6      # 每个来源每次最多取几条
+MIN_KEEP = 2            # 每个来源/人物至少保留几条（照顾低频更新的人物）
+OLD_LIMIT_DAYS = 180    # 低频人物最多回溯多少天
 UA = {"User-Agent": "Mozilla/5.0 (compatible; daily-insight-bot/1.0)",
       "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8"}
 
@@ -277,10 +279,11 @@ def rss(src, cache):
     r = get(src["url"])
     if not r:
         return []
+    raw = r.content.lstrip(b"\xef\xbb\xbf \t\r\n")
     try:
-        root = ET.fromstring(r.content)
+        root = ET.fromstring(raw)
     except ET.ParseError as e:
-        log(f"  RSS 解析失败 {e}")
+        log(f"  RSS 解析失败 {e}; 前 200 字节: {raw[:200]!r}; content-type={r.headers.get('content-type')}")
         return []
     kind = src.get("kind", "article")
     out = []
@@ -391,9 +394,10 @@ def main():
             except Exception as e:
                 log(f"  失败：{type(e).__name__}: {e}")
                 items = []
-            for it in items:
-                if not it.get("url") or not it.get("title"):
-                    continue
+            excl = src.get("exclude", []) + p.get("exclude", [])
+            items = [x for x in items if x.get("url") and x.get("title")
+                     and not any(e.lower() in x["title"].lower() for e in excl)]
+            for idx, it in enumerate(items):
                 it["id"] = item_id(it["url"])
                 it["person"] = p["id"]
                 pub = parse_date(it["published"])
@@ -406,7 +410,9 @@ def main():
                     old["metrics_updated"] = iso(now)
                     got += 1
                     continue
-                if pub and now - pub > timedelta(days=NEW_WINDOW_DAYS):
+                # 低频人物：每个来源至少保留最新 MIN_KEEP 条（不超过 OLD_LIMIT_DAYS 天）
+                if pub and now - pub > timedelta(days=NEW_WINDOW_DAYS) and not (
+                        idx < MIN_KEEP and now - pub < timedelta(days=OLD_LIMIT_DAYS)):
                     continue
                 if it["platform"] == "youtube":
                     if it.get("kind") == "short":
@@ -425,7 +431,13 @@ def main():
         log(f"  => {got} 条")
 
     cutoff = now - timedelta(days=KEEP_DAYS)
-    items = [it for it in by_id.values() if (parse_date(it["published"]) or now) >= cutoff]
+    newest = {}
+    for it in sorted(by_id.values(), key=lambda x: x["published"], reverse=True):
+        newest.setdefault(it["person"], []).append(it["id"])
+    keep_ids = {i for ids in newest.values() for i in ids[:MIN_KEEP]}
+    valid_people = {p["id"] for p in people}
+    items = [it for it in by_id.values() if it["person"] in valid_people and
+             ((parse_date(it["published"]) or now) >= cutoff or it["id"] in keep_ids)]
     items.sort(key=lambda x: x["published"], reverse=True)
     ITEMS.parent.mkdir(parents=True, exist_ok=True)
     ITEMS.write_text(json.dumps({"updated": iso(now), "status": status, "items": items},

@@ -297,44 +297,6 @@
    "metrics_updated": "2026-12-16T01:33:47Z"
   },
   {
-   "url": "https://www.youtube.com/watch?v=yUOOCw5ArVo",
-   "platform": "youtube",
-   "kind": "video",
-   "title": "Sneak Peek - In The Know With Cathie Wood",
-   "author": "ARK Invest",
-   "published": "2026-12-04T19:39:13Z",
-   "original": "Please enjoy this preview of In The Know With Cathie Wood, being released later tonight...",
-   "thumb": "https://i.ytimg.com/vi/yUOOCw5ArVo/hqdefault.jpg",
-   "video_id": "yUOOCw5ArVo",
-   "metrics": {
-    "views": 6731,
-    "likes": 95
-   },
-   "id": "a5d13b9bbf6c",
-   "person": "cathiewood",
-   "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=-0JAm4cQLgQ",
-   "platform": "youtube",
-   "kind": "video",
-   "title": "Sneak Peek - In The Know With Cathie Wood",
-   "author": "ARK Invest",
-   "published": "2026-12-04T17:38:03Z",
-   "original": "Please enjoy this preview of In The Know With Cathie Wood, being released later tonight...",
-   "thumb": "https://i.ytimg.com/vi/-0JAm4cQLgQ/hqdefault.jpg",
-   "video_id": "-0JAm4cQLgQ",
-   "metrics": {
-    "views": 0,
-    "likes": 4
-   },
-   "id": "1f90ce1c78db",
-   "person": "cathiewood",
-   "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
-  },
-  {
    "url": "https://www.youtube.com/watch?v=y2IXZ1wqoPA",
    "platform": "youtube",
    "kind": "video",
@@ -369,25 +331,6 @@
    },
    "id": "0ee4aa11a364",
    "person": "sv101",
-   "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T01:33:47Z"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=VexssS0TrRQ",
-   "platform": "youtube",
-   "kind": "video",
-   "title": "Sneak Peek - In The Know With Cathie Wood",
-   "author": "ARK Invest",
-   "published": "2026-12-03T21:44:27Z",
-   "original": "Please enjoy this preview of In The Know With Cathie Wood, being released later tonight...",
-   "thumb": "https://i.ytimg.com/vi/VexssS0TrRQ/hqdefault.jpg",
-   "video_id": "VexssS0TrRQ",
-   "metrics": {
-    "views": 0,
-    "likes": 4
-   },
-   "id": "61dcb593ebc7",
-   "person": "cathiewood",
    "fetched": "2026-12-16T01:33:47Z",
    "metrics_updated": "2026-12-16T01:33:47Z"
   },

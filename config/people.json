@@ -4,104 +4,206 @@
       "id": "wangyuquan",
       "name": "王煜全",
       "title": "海银资本创始合伙人，前哨科技",
-      "topics": ["科技未来", "中美经济", "人工智能"],
+      "topics": [
+        "科技未来",
+        "中美经济",
+        "人工智能"
+      ],
       "why": "你看的那期访谈的主讲人。长期跟踪全球前沿科技产业，擅长把技术趋势翻译成产业与投资判断，代表观点：AI 泡沫 2029 年、中国优势在工程化与物理 AI。",
       "sources": [
-        {"type": "youtube_search", "query": "王煜全", "must_contain": "王煜全"},
-        {"type": "podcast_search", "term": "王煜全"}
+        {
+          "type": "youtube_search",
+          "query": "王煜全",
+          "must_contain": "王煜全"
+        },
+        {
+          "type": "youtube_search",
+          "query": "王煜全 AI 科技",
+          "must_contain": "王煜全"
+        }
       ]
     },
     {
       "id": "fupeng",
       "name": "付鹏",
       "title": "宏观经济学者，前东北证券首席经济学家",
-      "topics": ["中美经济", "资本市场"],
+      "topics": [
+        "中美经济",
+        "资本市场"
+      ],
       "why": "国内最有影响力的宏观交易派之一，讲中美周期、汇率、资产配置，视角偏实战，适合补宏观框架。",
       "sources": [
-        {"type": "youtube_search", "query": "付鹏 宏观", "must_contain": "付鹏"}
+        {
+          "type": "youtube_search",
+          "query": "付鹏 宏观",
+          "must_contain": "付鹏"
+        }
       ]
     },
     {
       "id": "zhangxiaojun",
       "name": "张小珺",
       "title": "《张小珺Jùn｜商业访谈录》主理人",
-      "topics": ["人工智能", "科技未来", "资本市场"],
+      "topics": [
+        "人工智能",
+        "科技未来",
+        "资本市场"
+      ],
       "why": "中文世界最深度的 AI 创业者/投资人长访谈，月之暗面、Manus、智谱等创始人都上过，能听到中国 AI 一线真实判断。",
       "sources": [
-        {"type": "podcast_search", "term": "张小珺 商业访谈录"}
+        {
+          "type": "podcast_search",
+          "term": "张小珺 商业访谈录"
+        }
       ]
     },
     {
       "id": "sv101",
       "name": "硅谷101",
       "title": "中文科技媒体（视频+播客）",
-      "topics": ["科技未来", "人工智能", "资本市场"],
+      "topics": [
+        "科技未来",
+        "人工智能",
+        "资本市场"
+      ],
       "why": "用中文讲清楚硅谷正在发生什么：AI 芯片、大模型、科技巨头财报与估值，信息密度高、更新稳定。",
       "sources": [
-        {"type": "rss", "url": "https://sv101.fireside.fm/rss", "kind": "podcast"},
-        {"type": "youtube_channel", "handles": ["@TheValley101", "@sv101"]}
+        {
+          "type": "rss",
+          "url": "https://sv101.fireside.fm/rss",
+          "kind": "podcast"
+        },
+        {
+          "type": "youtube_channel",
+          "handles": [
+            "@TheValley101",
+            "@sv101"
+          ]
+        }
       ]
     },
     {
       "id": "raydalio",
       "name": "Ray Dalio",
       "title": "桥水基金创始人",
-      "topics": ["中美经济", "资本市场"],
+      "topics": [
+        "中美经济",
+        "资本市场"
+      ],
       "why": "债务周期与“世界秩序变化”框架的提出者，持续讨论中美关系、美债与大国兴衰，是理解宏观大周期的必读人物。",
       "sources": [
-        {"type": "youtube_channel", "handles": ["@principlesbyraydalio", "@RayDalio"]},
-        {"type": "rss", "url": "https://raydalio.substack.com/feed", "kind": "article"}
+        {
+          "type": "youtube_channel",
+          "handles": [
+            "@principlesbyraydalio",
+            "@RayDalio"
+          ]
+        },
+        {
+          "type": "rss",
+          "url": "https://raydalio.substack.com/feed",
+          "kind": "article"
+        }
       ]
     },
     {
       "id": "zeihan",
       "name": "Peter Zeihan",
       "title": "地缘政治战略家",
-      "topics": ["中美经济", "科技未来"],
+      "topics": [
+        "中美经济",
+        "科技未来"
+      ],
       "why": "几乎每天一条短视频讲地缘、人口、供应链与中美脱钩，观点鲜明（常唱空中国），适合作为对照视角。",
       "sources": [
-        {"type": "youtube_channel", "handles": ["@ZeihanonGeopolitics"]}
+        {
+          "type": "youtube_channel",
+          "handles": [
+            "@ZeihanonGeopolitics"
+          ]
+        }
       ]
     },
     {
       "id": "dwarkesh",
       "name": "Dwarkesh Patel",
       "title": "Dwarkesh Podcast 主持人",
-      "topics": ["人工智能", "科技未来"],
+      "topics": [
+        "人工智能",
+        "科技未来"
+      ],
       "why": "硅谷公认最硬核的 AI 访谈，嘉宾包括各大模型实验室掌门人与顶级研究员，讨论 AGI 时间线与经济影响。",
       "sources": [
-        {"type": "youtube_channel", "handles": ["@DwarkeshPatel"]},
-        {"type": "rss", "url": "https://www.dwarkesh.com/feed", "kind": "article"}
+        {
+          "type": "youtube_channel",
+          "handles": [
+            "@DwarkeshPatel"
+          ]
+        },
+        {
+          "type": "rss",
+          "url": "https://www.dwarkesh.com/feed",
+          "kind": "article"
+        }
       ]
     },
     {
       "id": "allin",
       "name": "All-In Podcast",
       "title": "Chamath / Sacks / Friedberg / Calacanis",
-      "topics": ["资本市场", "科技未来", "中美经济"],
+      "topics": [
+        "资本市场",
+        "科技未来",
+        "中美经济"
+      ],
       "why": "硅谷顶级投资人每周圆桌，覆盖科技、宏观、政策与美国政府科技路线，是硅谷资本圈的风向标。",
       "sources": [
-        {"type": "youtube_channel", "handles": ["@allin"]}
+        {
+          "type": "youtube_channel",
+          "handles": [
+            "@allin"
+          ]
+        }
       ]
     },
     {
       "id": "cathiewood",
       "name": "Cathie Wood / ARK",
       "title": "ARK Invest 创始人",
-      "topics": ["资本市场", "科技未来", "人工智能"],
+      "topics": [
+        "资本市场",
+        "科技未来",
+        "人工智能"
+      ],
       "why": "颠覆式创新投资的代表，长期押注 AI、机器人、自动驾驶等，看她能理解“科技成长股”一派的估值逻辑。",
       "sources": [
-        {"type": "youtube_channel", "handles": ["@ARKInvest2015", "@ARKInvest"]}
+        {
+          "type": "youtube_channel",
+          "handles": [
+            "@ARKInvest2015",
+            "@ARKInvest"
+          ]
+        }
+      ],
+      "exclude": [
+        "Sneak Peek"
       ]
     },
     {
       "id": "samaltman",
       "name": "Sam Altman",
       "title": "OpenAI CEO",
-      "topics": ["人工智能", "科技未来"],
+      "topics": [
+        "人工智能",
+        "科技未来"
+      ],
       "why": "AI 浪潮的核心推动者，博客文章少但每篇都在定调行业方向（如超级智能时间线、算力与能源）。",
       "sources": [
-        {"type": "rss", "url": "https://blog.samaltman.com/posts.atom", "kind": "article"}
+        {
+          "type": "rss",
+          "url": "https://blog.samaltman.com/posts.atom",
+          "kind": "article"
+        }
       ]
     }
   ]
