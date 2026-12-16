@@ -53,7 +53,8 @@
       "sources": [
         {
           "type": "podcast_search",
-          "term": "张小珺 商业访谈录"
+          "term": "张小珺 商业访谈录",
+          "must_contain": "张小珺"
         },
         {
           "type": "youtube_search",
@@ -270,6 +271,12 @@
           "type": "x_user",
           "username": "elonmusk",
           "min_likes": 20000
+        },
+        {
+          "type": "youtube_search",
+          "query": "Elon Musk interview",
+          "must_contain": "Musk",
+          "min_views": 200000
         }
       ]
     },
@@ -292,6 +299,402 @@
           "handles": [
             "@AndrejKarpathy"
           ]
+        },
+        {
+          "type": "rss",
+          "url": "https://karpathy.bearblog.dev/feed/",
+          "kind": "article"
+        }
+      ]
+    },
+    {
+      "id": "andreessen",
+      "name": "Marc Andreessen",
+      "title": "a16z 联合创始人",
+      "topics": [
+        "科技未来",
+        "人工智能",
+        "资本市场"
+      ],
+      "why": "硅谷最有影响力的风投之一，“软件吞噬世界”提出者，代表技术乐观派与美国科技政策右转的声音。",
+      "sources": [
+        {
+          "type": "x_user",
+          "username": "pmarca"
+        },
+        {
+          "type": "rss",
+          "url": "https://pmarca.substack.com/feed",
+          "kind": "article"
+        },
+        {
+          "type": "youtube_search",
+          "query": "Marc Andreessen",
+          "must_contain": "Andreessen",
+          "min_views": 20000
+        }
+      ]
+    },
+    {
+      "id": "naval",
+      "name": "Naval Ravikant",
+      "title": "AngelList 创始人、投资人",
+      "topics": [
+        "科技未来",
+        "资本市场"
+      ],
+      "why": "财富、杠杆与个人判断力的思想家，帮你建立长期主义的认知框架。",
+      "sources": [
+        {
+          "type": "x_user",
+          "username": "naval"
+        },
+        {
+          "type": "podcast_search",
+          "term": "Naval",
+          "must_contain": "Naval"
+        },
+        {
+          "type": "youtube_search",
+          "query": "Naval Ravikant",
+          "must_contain": "Naval",
+          "min_views": 20000
+        }
+      ]
+    },
+    {
+      "id": "balaji",
+      "name": "Balaji Srinivasan",
+      "title": "前 Coinbase CTO、《网络国家》作者",
+      "topics": [
+        "科技未来",
+        "中美经济"
+      ],
+      "why": "科技、加密与国家形态的前瞻思考者，常从中美对抗与去中心化角度看未来。",
+      "sources": [
+        {
+          "type": "x_user",
+          "username": "balajis"
+        },
+        {
+          "type": "youtube_search",
+          "query": "Balaji Srinivasan",
+          "must_contain": "Balaji",
+          "min_views": 10000
+        }
+      ]
+    },
+    {
+      "id": "ackman",
+      "name": "Bill Ackman",
+      "title": "潘兴广场资本创始人",
+      "topics": [
+        "资本市场",
+        "中美经济"
+      ],
+      "why": "顶级激进投资者，敢于公开押注并影响美国政商议题，看他理解对冲基金的宏观与个股思路。",
+      "sources": [
+        {
+          "type": "x_user",
+          "username": "BillAckman"
+        },
+        {
+          "type": "youtube_search",
+          "query": "Bill Ackman",
+          "must_contain": "Ackman",
+          "min_views": 20000
+        }
+      ]
+    },
+    {
+      "id": "howardmarks",
+      "name": "Howard Marks",
+      "title": "橡树资本联合创始人",
+      "topics": [
+        "资本市场"
+      ],
+      "why": "巴菲特都必读的投资备忘录作者，讲周期、风险与市场情绪，是价值投资的经典声音。",
+      "sources": [
+        {
+          "type": "podcast_search",
+          "term": "The Memo by Howard Marks",
+          "must_contain": "Memo"
+        },
+        {
+          "type": "youtube_search",
+          "query": "Howard Marks",
+          "must_contain": "Howard Marks",
+          "min_views": 20000
+        }
+      ]
+    },
+    {
+      "id": "stratechery",
+      "name": "Ben Thompson",
+      "title": "Stratechery 作者",
+      "topics": [
+        "科技未来",
+        "人工智能",
+        "资本市场"
+      ],
+      "why": "全球最权威的科技商业战略分析，讲清科技巨头的商业模式与竞争格局。",
+      "sources": [
+        {
+          "type": "rss",
+          "url": "https://stratechery.com/feed/",
+          "kind": "article"
+        }
+      ]
+    },
+    {
+      "id": "noahpinion",
+      "name": "Noah Smith",
+      "title": "Noahpinion 作者、经济学家",
+      "topics": [
+        "中美经济",
+        "科技未来"
+      ],
+      "why": "用经济学视角写中美竞争、产业政策与技术进步，数据扎实、立场平衡。",
+      "sources": [
+        {
+          "type": "rss",
+          "url": "https://www.noahpinion.blog/feed",
+          "kind": "article"
+        }
+      ]
+    },
+    {
+      "id": "notboring",
+      "name": "Packy McCormick",
+      "title": "Not Boring 作者",
+      "topics": [
+        "科技未来",
+        "资本市场"
+      ],
+      "why": "深度拆解前沿科技公司与赛道（能源、机器人、AI），是科技乐观派的长文代表。",
+      "sources": [
+        {
+          "type": "rss",
+          "url": "https://www.notboring.co/feed",
+          "kind": "article"
+        }
+      ]
+    },
+    {
+      "id": "lexfridman",
+      "name": "Lex Fridman",
+      "title": "Lex Fridman Podcast 主持人",
+      "topics": [
+        "人工智能",
+        "科技未来"
+      ],
+      "why": "全球最大的科技长访谈播客之一，嘉宾覆盖 AI 领袖、科学家与国家元首。",
+      "sources": [
+        {
+          "type": "youtube_channel",
+          "handles": [
+            "@lexfridman"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acquired",
+      "name": "Acquired",
+      "title": "Ben Gilbert & David Rosenthal",
+      "topics": [
+        "资本市场",
+        "科技未来"
+      ],
+      "why": "把一家伟大公司（英伟达、台积电、可口可乐）从头讲透的商业史播客，适合学企业战略。",
+      "sources": [
+        {
+          "type": "youtube_channel",
+          "handles": [
+            "@AcquiredFM"
+          ]
+        },
+        {
+          "type": "podcast_search",
+          "term": "Acquired",
+          "must_contain": "Acquired"
+        }
+      ]
+    },
+    {
+      "id": "iltb",
+      "name": "Invest Like the Best",
+      "title": "Patrick O'Shaughnessy 主持",
+      "topics": [
+        "资本市场",
+        "人工智能"
+      ],
+      "why": "顶级投资人与创始人深谈投资逻辑与商业判断，是了解一级/二级市场思维的窗口。",
+      "sources": [
+        {
+          "type": "podcast_search",
+          "term": "Invest Like the Best",
+          "must_contain": "Invest Like the Best"
+        },
+        {
+          "type": "youtube_channel",
+          "handles": [
+            "@joincolossus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bg2",
+      "name": "BG2 Pod",
+      "title": "Brad Gerstner & Bill Gurley",
+      "topics": [
+        "资本市场",
+        "人工智能"
+      ],
+      "why": "两位顶级投资人每周聊 AI 资本开支、科技股估值与政策，对判断 AI 泡沫很有用。",
+      "sources": [
+        {
+          "type": "youtube_channel",
+          "handles": [
+            "@Bg2Pod"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lilu",
+      "name": "李录",
+      "title": "喜马拉雅资本创始人",
+      "topics": [
+        "资本市场",
+        "中美经济"
+      ],
+      "why": "芒格的投资合伙人，讲文明演进、中国现代化与价值投资，适合建立长期视角。",
+      "sources": [
+        {
+          "type": "youtube_search",
+          "query": "李录",
+          "must_contain": "李录",
+          "min_views": 5000
+        }
+      ]
+    },
+    {
+      "id": "guanqingyou",
+      "name": "管清友",
+      "title": "如是金融研究院院长",
+      "topics": [
+        "中美经济",
+        "资本市场"
+      ],
+      "why": "国内宏观经济与政策解读的高频声音，跟踪中国经济与资本市场节奏。",
+      "sources": [
+        {
+          "type": "youtube_search",
+          "query": "管清友",
+          "must_contain": "管清友"
+        }
+      ]
+    },
+    {
+      "id": "danbin",
+      "name": "但斌",
+      "title": "东方港湾董事长",
+      "topics": [
+        "资本市场",
+        "人工智能"
+      ],
+      "why": "中国价值投资代表人物，重仓全球科技龙头，常谈 AI 与美股中概。",
+      "sources": [
+        {
+          "type": "youtube_search",
+          "query": "但斌",
+          "must_contain": "但斌"
+        }
+      ]
+    },
+    {
+      "id": "liurun",
+      "name": "刘润",
+      "title": "润米咨询创始人",
+      "topics": [
+        "资本市场",
+        "科技未来"
+      ],
+      "why": "把商业逻辑讲得最通俗的中文作者，年度演讲是了解中国商业趋势的窗口。",
+      "sources": [
+        {
+          "type": "youtube_search",
+          "query": "刘润",
+          "must_contain": "刘润"
+        },
+        {
+          "type": "podcast_search",
+          "term": "刘润",
+          "must_contain": "刘润"
+        }
+      ]
+    },
+    {
+      "id": "gaoshanwen",
+      "name": "高善文",
+      "title": "国投证券首席经济学家",
+      "topics": [
+        "中美经济",
+        "资本市场"
+      ],
+      "why": "国内最受尊重的宏观经济学家之一，以严谨数据分析中国经济周期与资产价格。",
+      "sources": [
+        {
+          "type": "youtube_search",
+          "query": "高善文",
+          "must_contain": "高善文"
+        }
+      ]
+    },
+    {
+      "id": "latepost",
+      "name": "晚点 LatePost",
+      "title": "晚点聊 LateTalk 播客",
+      "topics": [
+        "人工智能",
+        "科技未来",
+        "资本市场"
+      ],
+      "why": "国内最好的科技商业报道之一，深访中国 AI 与互联网公司创始人。",
+      "sources": [
+        {
+          "type": "podcast_search",
+          "term": "晚点聊",
+          "must_contain": "晚点"
+        },
+        {
+          "type": "youtube_search",
+          "query": "晚点 LatePost",
+          "must_contain": "晚点"
+        }
+      ]
+    },
+    {
+      "id": "42zhangjing",
+      "name": "42章经",
+      "title": "曲凯主持的创投播客",
+      "topics": [
+        "人工智能",
+        "资本市场"
+      ],
+      "why": "中国 AI 创业与投资圈的一线讨论，能听到创业者与投资人对 AI 的真实判断。",
+      "sources": [
+        {
+          "type": "podcast_search",
+          "term": "42章经",
+          "must_contain": "42章经"
+        },
+        {
+          "type": "youtube_search",
+          "query": "42章经",
+          "must_contain": "42章经"
         }
       ]
     }

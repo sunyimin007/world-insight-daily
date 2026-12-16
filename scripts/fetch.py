@@ -358,22 +358,48 @@ def substack_metrics(item):
         item["original"] = strip_html(j["body_html"], 40000)
 
 
+def itunes_episodes(cid, src):
+    """RSS 抓不到时（如小宇宙源），用 Apple Podcasts 公开接口读取最新单集。"""
+    r = get(f"https://itunes.apple.com/lookup?id={cid}&entity=podcastEpisode&limit={MAX_PER_SOURCE + 1}&country=cn")
+    if not r:
+        return []
+    out = []
+    for e in r.json().get("results", []):
+        if e.get("wrapperType") != "podcastEpisode":
+            continue
+        ms = e.get("trackTimeMillis")
+        out.append({
+            "url": e.get("trackViewUrl") or e.get("episodeUrl"), "platform": "podcast", "kind": "podcast",
+            "title": e.get("trackName"), "author": e.get("collectionName"),
+            "published": e.get("releaseDate"), "original": strip_html(e.get("description") or "", 40000),
+            "audio": e.get("episodeUrl"), "thumb": e.get("artworkUrl600"),
+            "duration": f"{ms // 3600000}:{ms // 60000 % 60:02d}:00" if ms else None,
+            "metrics": {},
+        })
+    return out
+
+
 def podcast_search(src, cache):
     key = "pod:" + src["term"]
-    feed = cache.get(key)
-    if not feed:
-        r = get(f"https://itunes.apple.com/search?media=podcast&limit=5&term={quote(src['term'])}")
+    feed, cid = cache.get(key), cache.get(key + ":id")
+    if not cid:
+        r = get(f"https://itunes.apple.com/search?media=podcast&limit=5&country=cn&term={quote(src['term'])}")
         if not r:
             return []
         res = r.json().get("results", [])
+        if src.get("must_contain"):
+            res = [x for x in res if src["must_contain"].lower() in (x.get("collectionName") or "").lower()]
         if not res:
             log(f"  找不到播客 {src['term']}")
             return []
-        feed = res[0].get("feedUrl")
+        feed, cid = res[0].get("feedUrl"), res[0].get("collectionId")
         log(f"  播客解析：{res[0].get('collectionName')} -> {feed}")
-        cache[key] = feed
-        cache[key + ":name"] = res[0].get("collectionName")
-    return rss({"url": feed, "kind": "podcast"}, cache) if feed else []
+        cache[key], cache[key + ":id"], cache[key + ":name"] = feed, cid, res[0].get("collectionName")
+    items = rss({"url": feed, "kind": "podcast"}, cache) if feed else []
+    if not items and cid:
+        log("  改用 Apple Podcasts 单集接口")
+        items = itunes_episodes(cid, src)
+    return items
 
 
 def x_user(src, cache):
