@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-16T21:52:48Z",
+ "updated": "2026-12-17T21:50:56Z",
  "status": {
   "wangyuquan": 5,
-  "fupeng": 3,
+  "fupeng": 5,
   "zhangxiaojun": 3,
   "sv101": 11,
   "raydalio": 5,
-  "zeihan": 12,
-  "dwarkesh": 6,
-  "allin": 6,
-  "cathiewood": 3,
-  "samaltman": 2,
-  "elonmusk": 5,
+  "zeihan": 14,
+  "dwarkesh": 2,
+  "allin": 5,
+  "cathiewood": 4,
+  "samaltman": 6,
+  "elonmusk": 7,
   "karpathy": 1,
   "andreessen": 1,
   "naval": 1,
   "balaji": 4,
-  "ackman": 5,
+  "ackman": 6,
   "howardmarks": 4,
   "stratechery": 6,
-  "noahpinion": 18,
+  "noahpinion": 25,
   "notboring": 8,
   "lexfridman": 2,
-  "acquired": 6,
+  "acquired": 5,
   "iltb": 6,
-  "bg2": 0,
+  "bg2": 2,
   "lilu": 1,
   "guanqingyou": 2,
   "danbin": 2,
@@ -35,6 +35,861 @@
   "trump": 0
  },
  "items": [
+  {
+   "url": "https://x.com/packyM/status/2133671670279733315",
+   "platform": "x",
+   "kind": "post",
+   "title": "BASE POWER GIGAWATT HOUR https://x.com/packyM/status/2133671670279733315/video/1 https://t…",
+   "author": "@packyM",
+   "published": "2026-12-17T21:12:22Z",
+   "original": "BASE POWER GIGAWATT HOUR https://x.com/packyM/status/2133671670279733315/video/1 https://twitter.com/basepowerco/status/2133638830703923500",
+   "metrics": {
+    "views": 2347,
+    "likes": 25,
+    "comments": 3,
+    "shares": 4
+   },
+   "id": "f51ac57ec625",
+   "person": "notboring",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/chamath/status/2133670829548597450",
+   "platform": "x",
+   "kind": "post",
+   "title": "https://x.com/i/article/2133667604103569408",
+   "author": "@chamath",
+   "published": "2026-12-17T21:09:02Z",
+   "original": "https://x.com/i/article/2133667604103569408",
+   "metrics": {
+    "views": 35901,
+    "likes": 100,
+    "comments": 18,
+    "shares": 12
+   },
+   "id": "7b99526b4f39",
+   "person": "allin",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/altcap/status/2133670592440418416",
+   "platform": "x",
+   "kind": "post",
+   "title": "In 48 hrs, thousands of parents made their first $50 deposit into over 10k kids 530A | Tru…",
+   "author": "@altcap",
+   "published": "2026-12-17T21:08:05Z",
+   "original": "In 48 hrs, thousands of parents made their first $50 deposit into over 10k kids 530A | Trump Accts &amp; I matched their $50 with an AI assist from @bot!  And all this $$ is already compounding in the S&amp;P 500. Start now! 💰🇺🇸 https://x.com/altcap/status/2133670592440418416/video/1",
+   "metrics": {
+    "views": 19169,
+    "likes": 544,
+    "comments": 139,
+    "shares": 53
+   },
+   "id": "2f147baf36fd",
+   "person": "bg2",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/BillAckman/status/2133670005200101817",
+   "platform": "x",
+   "kind": "post",
+   "title": "Investing is about predicting the future. https://twitter.com/WallStreet_Lat/status/213366…",
+   "author": "@BillAckman",
+   "published": "2026-12-17T21:05:45Z",
+   "original": "Investing is about predicting the future. https://twitter.com/WallStreet_Lat/status/2133663678386069931",
+   "metrics": {
+    "views": 76095,
+    "likes": 1525,
+    "comments": 110,
+    "shares": 90
+   },
+   "id": "f78494320f05",
+   "person": "ackman",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/RayDalio/status/2133665013290401947",
+   "platform": "x",
+   "kind": "post",
+   "title": "Seek the advice of the most believable people you can find.",
+   "author": "@RayDalio",
+   "published": "2026-12-17T20:45:55Z",
+   "original": "Seek the advice of the most believable people you can find.\n\nIf you don’t know how to judge who the most believable people are, seek the advice of others about how to do that, such as people who have already chosen such believable people. #principleoftheday https://x.com/RayDalio/status/2133665013290401947/photo/1",
+   "metrics": {
+    "views": 18382,
+    "likes": 82,
+    "comments": 8,
+    "shares": 8
+   },
+   "id": "34ec5444d816",
+   "person": "raydalio",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/AcquiredFM/status/2133659968348033383",
+   "platform": "x",
+   "kind": "post",
+   "title": "Weird new mental model we stumbled upon in our LEGO episode: https://x.com/AcquiredFM/stat…",
+   "author": "@AcquiredFM",
+   "published": "2026-12-17T20:25:52Z",
+   "original": "Weird new mental model we stumbled upon in our LEGO episode: https://x.com/AcquiredFM/status/2133659968348033383/photo/1",
+   "metrics": {
+    "views": 1745,
+    "likes": 23,
+    "comments": 0,
+    "shares": 1
+   },
+   "id": "fe265b000022",
+   "person": "acquired",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/PeterZeihan/status/2133658196606664847",
+   "platform": "x",
+   "kind": "post",
+   "title": "If the goal is to make the Russian system collapse, the target isn't anywhere near Ukraine…",
+   "author": "@PeterZeihan",
+   "published": "2026-12-17T20:18:50Z",
+   "original": "If the goal is to make the Russian system collapse, the target isn't anywhere near Ukraine's borders. And it's nowhere near Moscow, either. It's actually in western Siberia. \n\nYou see, European Russia is where the vast majority of Russia's 130 to 140 million people live. But as you go east, the population thins out, and eventually, you hit the Urals. From there, the population corridor gets narrower and narrower until it's just a thin strip. Once you reach eastern Siberia, it widens a bit.\n\nThe pinch point is roughly in the middle, in the vicinity of the Ob and Yenisei rivers, two ginormous Siberian rivers that flow north. If they flowed south into a useful body of water, like the Gulf of Mexico, their banks would be home to major population centers. But this is Siberia, so no such luck.\n\nAnyway, the bottom line is that you've got the Trans-Siberian Railway running through this corridor. Economic activity in the area revolves primarily around metal smelting, particularly aluminum production, which is one of the most electricity-intensive things humans can do.\n\nWell, these giant rivers have been dammed to create reservoirs and generate hydroelectric power. And while the larger hydroelectric facilities in Ukraine have a generating capacity of around a gigawatt to a gigawatt and a half, here you've got several that exceed two gigawatts and one that comes in at around six and a half. And they're completely undefended.\n\nSo, we're probably only months away from Ukraine having the range to strike these Siberian power systems. That would obviously take Russian aluminum production offline completely.\n\n#ukrainewar #geopolitics",
+   "metrics": {
+    "views": 11240,
+    "likes": 143,
+    "comments": 5,
+    "shares": 29
+   },
+   "id": "c0ab397ebc81",
+   "person": "zeihan",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133653052653773183",
+   "platform": "x",
+   "kind": "post",
+   "title": "The answer is \"design and release 100 doomsday viruses, because a human told it to do that…",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T19:58:23Z",
+   "original": "The answer is \"design and release 100 doomsday viruses, because a human told it to do that\"\n\nhttps://www.noahpinion.blog/p/heres-how-were-all-going-to-die https://twitter.com/antoniogm/status/2133612371855945918",
+   "metrics": {
+    "views": 6068,
+    "likes": 36,
+    "comments": 3,
+    "shares": 2
+   },
+   "id": "5d11888edf55",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133651443630698950",
+   "platform": "x",
+   "kind": "post",
+   "title": "Claude will make more scientific breakthroughs in the next 12 months than the People's Rep…",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T19:52:00Z",
+   "original": "Claude will make more scientific breakthroughs in the next 12 months than the People's Republic of China has made in its entire history. This is a hilariously conservative prediction.",
+   "metrics": {
+    "views": 13208,
+    "likes": 636,
+    "comments": 20,
+    "shares": 28
+   },
+   "id": "a23ccb6718e3",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/patrick_oshag/status/2133651410298560573",
+   "platform": "x",
+   "kind": "post",
+   "title": "There isn’t much better than an unexpected morning or weekend call from @ZachBDell ",
+   "author": "@patrick_oshag",
+   "published": "2026-12-17T19:51:52Z",
+   "original": "There isn’t much better than an unexpected morning or weekend call from @ZachBDell \n\nThe way he thinks about the future of this industry and his business is magic to me\n\nWe constantly re-underwrite Base because it’s so interesting. Each time we do, Zach, Justin and the team have done things we could never have predicted to create new value for customers and the business. \n\nThey’ve definitely taught me that the very best entrepreneurs deserve a big premium for how they can, and do, navigate a dynamic, fast changing world. \n\nWe honestly didn’t full know if they could hit this milestone when they first laid it out. The timeline seemed…optimistic. And yet, here we are. Congrats the Base team. Fucking awesome.",
+   "metrics": {
+    "views": 10683,
+    "likes": 59,
+    "comments": 3,
+    "shares": 2
+   },
+   "id": "8cda330706ca",
+   "person": "iltb",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133648574324064280",
+   "platform": "x",
+   "kind": "post",
+   "title": "I spent the first third (?) of the Singularity taking care of a dying rabbit, and I do not…",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T19:40:36Z",
+   "original": "I spent the first third (?) of the Singularity taking care of a dying rabbit, and I do not regret that choice one bit",
+   "metrics": {
+    "views": 5764,
+    "likes": 64,
+    "comments": 6,
+    "shares": 0
+   },
+   "id": "1a0e44a9682a",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133648310632419772",
+   "platform": "x",
+   "kind": "post",
+   "title": "Yes, the XKCD comic is about the Eternal September. https://twitter.com/Scholars_Stage/sta…",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T19:39:33Z",
+   "original": "Yes, the XKCD comic is about the Eternal September. https://twitter.com/Scholars_Stage/status/2133644350470930719",
+   "metrics": {
+    "views": 7435,
+    "likes": 92,
+    "comments": 3,
+    "shares": 2
+   },
+   "id": "a69dd1587e54",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133648200372527434",
+   "platform": "x",
+   "kind": "post",
+   "title": "The modern research university is probably obsolete in its current form. Big changes are c…",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T19:39:06Z",
+   "original": "The modern research university is probably obsolete in its current form. Big changes are coming. https://twitter.com/tab_delete/status/2133611031222210995",
+   "metrics": {
+    "views": 9705,
+    "likes": 188,
+    "comments": 7,
+    "shares": 13
+   },
+   "id": "e59c85bcb407",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133647510120059263",
+   "platform": "x",
+   "kind": "post",
+   "title": "It's difficult to describe to young people how violent the early 90s were compared to now.…",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T19:36:22Z",
+   "original": "It's difficult to describe to young people how violent the early 90s were compared to now. You basically just have to show them old movies and say \"It was like this but worse.\" https://twitter.com/dwallacewells/status/2133597408902651963",
+   "metrics": {
+    "views": 7418,
+    "likes": 120,
+    "comments": 18,
+    "shares": 11
+   },
+   "id": "5082806a1c13",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133646856941085159",
+   "platform": "x",
+   "kind": "post",
+   "title": "In this data set, Asian guys show much more in-group preference than any other race of guy…",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T19:33:46Z",
+   "original": "In this data set, Asian guys show much more in-group preference than any other race of guys, while women of all races like Asian guys about as much as they like any other guys https://x.com/Noahpinion/status/2133646856941085159/photo/1",
+   "metrics": {
+    "views": 61464,
+    "likes": 512,
+    "comments": 49,
+    "shares": 30
+   },
+   "id": "1465eb772e44",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/theallinpod/status/2133645505208909908",
+   "platform": "x",
+   "kind": "post",
+   "title": "Amazon CEO Andy Jassy: “We think the AWS business in the next 10-20 years is going to end …",
+   "author": "@theallinpod",
+   "published": "2026-12-17T19:28:24Z",
+   "original": "Amazon CEO Andy Jassy: “We think the AWS business in the next 10-20 years is going to end up being over a trillion dollars in annual revenue.”\n\n“We haven't had a trillion-dollar revenue business in the history of business, and we think we have a chance to have two of them at Amazon, one in our retail business and one in AWS.\n\nIf you look at the first three years of this generative AI wave in just AWS AI revenue, just AI revenue is over $25B in annual revenue run rate. So about 440x faster than what we thought was a pretty fast start in the beginning of AWS.\n\nAnd I think that every single application and customer experience that we all know of, even the ones that seem most baked and the most common and that work amazing, they're all going to be reinvented in a different winning solution in 3-5 years from now.\n\nAnd I think that rate of change, it's already happening incredibly fast, and it will only accelerate.”\n\n$AMZN  @ajassy \n\nThanks to our partners for making this possible!\n\nAs wealth grows, complexity compounds. Between investments, tax strategy and estate planning, coordinating it all can feel like a full-time job. Creative Planning can help with the heavy lifting. https://t.co/skpKwkCubc @CPIWealth \n\nZcash is encrypted Bitcoin. In an age of AI-powered surveillance, financial privacy is freedom. Protect your wealth from prying eyes. Download Vizor Wallet and start using Zcash today. https://t.co/8kEpEgCrhS @vizorwallet",
+   "metrics": {
+    "views": 17385,
+    "likes": 95,
+    "comments": 1,
+    "shares": 4
+   },
+   "id": "27f91656e1ff",
+   "person": "allin",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133643997147255160",
+   "platform": "x",
+   "kind": "post",
+   "title": "Golden age of science, in progress. https://twitter.com/AndrewCurran_/status/2133637559091…",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T19:22:24Z",
+   "original": "Golden age of science, in progress. https://twitter.com/AndrewCurran_/status/2133637559091912753",
+   "metrics": {
+    "views": 10313,
+    "likes": 120,
+    "comments": 2,
+    "shares": 11
+   },
+   "id": "050eb914ab58",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133643569969991770",
+   "platform": "x",
+   "kind": "post",
+   "title": "One good thing about Chinamaxxers is that they do a very good job of calling out European …",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T19:20:42Z",
+   "original": "One good thing about Chinamaxxers is that they do a very good job of calling out European decline from a non-American perspective.\n\nIf Europe won't listen to the yanks, maybe they'll listen to the Chinamaxxers. https://twitter.com/hsu_steve/status/2133559419887636517",
+   "metrics": {
+    "views": 9031,
+    "likes": 180,
+    "comments": 5,
+    "shares": 5
+   },
+   "id": "a9a9328c7c4c",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133643295394029587",
+   "platform": "x",
+   "kind": "post",
+   "title": "Golden age of science! https://twitter.com/choblin29/status/2133618887677911338",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T19:19:37Z",
+   "original": "Golden age of science! https://twitter.com/choblin29/status/2133618887677911338",
+   "metrics": {
+    "views": 13048,
+    "likes": 169,
+    "comments": 4,
+    "shares": 7
+   },
+   "id": "52549cf69294",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133639265791979716",
+   "platform": "x",
+   "kind": "post",
+   "title": "The upshot: Chatbot use is looking surprisingly benign; a lot of the negative stuff people…",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T19:03:36Z",
+   "original": "The upshot: Chatbot use is looking surprisingly benign; a lot of the negative stuff people expected isn't happening. But the jury is still out on some of the questions, and deefakes are still a huge concern. https://twitter.com/jayvanbavel/status/2133572381171949944",
+   "metrics": {
+    "views": 5409,
+    "likes": 22,
+    "comments": 4,
+    "shares": 0
+   },
+   "id": "80a6964534ce",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133635875670245732",
+   "platform": "x",
+   "kind": "post",
+   "title": "In science fiction, the robot armies are usually the bad guys (which stems from deep-roote…",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T18:50:08Z",
+   "original": "In science fiction, the robot armies are usually the bad guys (which stems from deep-rooted distrust of capital-intensive industries). But in Ukraine, they're the good guys. The human army, charging into the robot guns and dying for their empire, are the villains.",
+   "metrics": {
+    "views": 8034,
+    "likes": 401,
+    "comments": 16,
+    "shares": 37
+   },
+   "id": "45f884eafe1b",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133634504904634467",
+   "platform": "x",
+   "kind": "post",
+   "title": "This is great.",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T18:44:41Z",
+   "original": "This is great.\n\nOne thing we're going to find is that academic fraud is actually very rare, and that most scientific papers are done honestly and competently. But we'll hear a lot about the fraud and mistakes, because it's fun to root out those. https://twitter.com/JackYuan35/status/2133324776257306981",
+   "metrics": {
+    "views": 12485,
+    "likes": 124,
+    "comments": 20,
+    "shares": 13
+   },
+   "id": "e9b96e0da819",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133626410459861424",
+   "platform": "x",
+   "kind": "post",
+   "title": "Solar will simply win. Superior technology. https://twitter.com/janrosenow/status/21335507…",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T18:12:31Z",
+   "original": "Solar will simply win. Superior technology. https://twitter.com/janrosenow/status/2133550703138443569",
+   "metrics": {
+    "views": 11249,
+    "likes": 184,
+    "comments": 13,
+    "shares": 24
+   },
+   "id": "56781cb379d0",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133626113167687775",
+   "platform": "x",
+   "kind": "post",
+   "title": "Golden age of science!! https://twitter.com/felixrieseberg/status/2133611375138377888",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T18:11:20Z",
+   "original": "Golden age of science!! https://twitter.com/felixrieseberg/status/2133611375138377888",
+   "metrics": {
+    "views": 15462,
+    "likes": 203,
+    "comments": 5,
+    "shares": 9
+   },
+   "id": "e202d0b8bbd0",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133625039736230303",
+   "platform": "x",
+   "kind": "post",
+   "title": "MY HOMETOWN WILL BE THE EPICENTER OF AMERICAN REINDUSTRIALIZATION 🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸 https://twitt…",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T18:07:04Z",
+   "original": "MY HOMETOWN WILL BE THE EPICENTER OF AMERICAN REINDUSTRIALIZATION 🇺🇸🇺🇸🇺🇸🇺🇸🇺🇸 https://twitter.com/YIMBYLAND/status/2133385108283441326",
+   "metrics": {
+    "views": 11068,
+    "likes": 358,
+    "comments": 20,
+    "shares": 11
+   },
+   "id": "1af92655f962",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133621914832953475",
+   "platform": "x",
+   "kind": "post",
+   "title": "Golden age of science https://twitter.com/alexolegimas/status/2133544623272313190",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T17:54:39Z",
+   "original": "Golden age of science https://twitter.com/alexolegimas/status/2133544623272313190",
+   "metrics": {
+    "views": 6911,
+    "likes": 49,
+    "comments": 5,
+    "shares": 3
+   },
+   "id": "ae50bd23e7ed",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133617085888762167",
+   "platform": "x",
+   "kind": "post",
+   "title": "One silver lining of the Jensen scandal is that it has finally made Americans aware of an …",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T17:35:28Z",
+   "original": "One silver lining of the Jensen scandal is that it has finally made Americans aware of an important type of guy they had been ignoring: the Horny Promiscuous Gen X Asian Guy Who DGAF About Anything",
+   "metrics": {
+    "views": 10739,
+    "likes": 171,
+    "comments": 6,
+    "shares": 6
+   },
+   "id": "72b2558e5df0",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/packyM/status/2133616951268200910",
+   "platform": "x",
+   "kind": "post",
+   "title": "Until last week, I thought @TurnerNovak was a banana salesman. Turns out, he's also a grea…",
+   "author": "@packyM",
+   "published": "2026-12-17T17:34:56Z",
+   "original": "Until last week, I thought @TurnerNovak was a banana salesman. Turns out, he's also a great interviewer. https://twitter.com/ThePeelPod/status/2133615827907690771",
+   "metrics": {
+    "views": 3648,
+    "likes": 41,
+    "comments": 7,
+    "shares": 0
+   },
+   "id": "b7e0bbcdfa26",
+   "person": "notboring",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2133604626037711318",
+   "platform": "x",
+   "kind": "post",
+   "title": "The golden age of science has begun https://twitter.com/IterIntellectus/status/21334737745…",
+   "author": "@Noahpinion",
+   "published": "2026-12-17T16:45:57Z",
+   "original": "The golden age of science has begun https://twitter.com/IterIntellectus/status/2133473774527791503",
+   "metrics": {
+    "views": 20784,
+    "likes": 446,
+    "comments": 11,
+    "shares": 41
+   },
+   "id": "74c6c23b3acd",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=AF6tK8dZGUM",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "Bitcoin's Proposed Post-Quantum Upgrade",
+   "author": "ARK Invest",
+   "published": "2026-12-17T15:23:28Z",
+   "original": "In this episode of Bitcoin Brainstorm, Cathie Wood, Brett Winton, and David Puell of ARK Invest join Bitcoin Brainstorm host Rod Roudi of Bitcoin Park, Adam Back of Blockstream, Neha Narula of the MIT Digital Currency Initiative, Mike Schmidt of Brink, and Ryan Gentry to unpack Bitcoin's sudden race to move off 256-bit elliptic curve cryptography. Ryan lays out the National Security Agency (NSA) advisory and the developers' fast-moving proposal, and Adam explains why he believes Blockstream's hash-based SHRINCS (short for Shrunken SPHINCS) signatures are the conservative choice. Neha warns that she believes there is no such thing as future-proof cryptography and that restricting access to AI disarms defenders. Mike criticizes how the vulnerability was disclosed, the panel weighs programmability against foot-gun protection, and Adam closes on why financial incentives could keep Bitcoin anti-fragile.\n\n\nKey Points From This Episode:\n00:00:00 Introduction\n00:02:26 Why Cathie found the AI-driven threat to Bitcoin's cryptography cathartic, and how the 2018 inflation bug shaped her expectations.\n00:04:59 Brett Winton on why he believes AI, not quantum computing, has become the near-term threat to elliptic curve cryptography.\n00:11:50 The two axes the Bitcoin community has split along: how urgent the threat is, and how paternalistic the software should be.\n00:13:43 Mike Schmidt on the 12-to-18-hour turnaround from the NSA announcement to developers making this their priority.\n00:20:37 How the team optimized the NIST (National Institute of Standards and Technology) hash-based standard into SHRINCS, with signatures as small as 324 bytes.\n00:26:58 What Neha believes cryptographers mean by a \"break,\" and why self-custody holders should not panic-move their coins.\n00:33:09 Why a vague disclosure, paired with restricted AI access, could leave Bitcoin developers working blind.\n00:44:18 Why the proposal could keep a 521-bit elliptic curve alongside SHRINCS as a backstop.\n00:56:47 Cathie's takeaway: compromise, optimism, and the need to take the AI access issue to Washington.\n00:59:38 Ryan's reason for optimism: AI-armed developers and the first SHRINCS multisignature (multisig) spend.\n01:01:30 Adam on why he believes financial incentives make Bitcoin resilient through any technical transition.\n\n\nLearn more about Bitcoin Park: bitcoinpark.com\n\nEditing and post-production work for this episode was provided by The Podcast Consultant (https://thepodcastconsultant.com)\n\nFor more updates, follow us on:\nX: https://arkinv.st/3corDiY\nLinkedIn: http://arkinv.st/1f7AiVX\nFacebook: http://arkinv.st/3r4EDOU\nInstagram: http://arkinv.st/39td8bO\n\nDisclosure: http://arkinv.st/39rzF94f",
+   "thumb": "https://i.ytimg.com/vi/AF6tK8dZGUM/hqdefault.jpg",
+   "video_id": "AF6tK8dZGUM",
+   "metrics": {
+    "views": 5466,
+    "likes": 121
+   },
+   "id": "7d445e4a42f9",
+   "person": "cathiewood",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/chamath/status/2133567182722490424",
+   "platform": "x",
+   "kind": "post",
+   "title": "This is awesome @Benioff https://twitter.com/dogeqeen/status/2133298624247558161",
+   "author": "@chamath",
+   "published": "2026-12-17T14:17:10Z",
+   "original": "This is awesome @Benioff https://twitter.com/dogeqeen/status/2133298624247558161",
+   "metrics": {
+    "views": 525081,
+    "likes": 2811,
+    "comments": 81,
+    "shares": 121
+   },
+   "id": "0044b45fc78d",
+   "person": "allin",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/PeterZeihan/status/2133531419934699968",
+   "platform": "x",
+   "kind": "post",
+   "title": "For those of you who have been following my work and would like to receive my analysis a w…",
+   "author": "@PeterZeihan",
+   "published": "2026-12-17T11:55:04Z",
+   "original": "For those of you who have been following my work and would like to receive my analysis a week early on Patreon, we've decided to sweeten the deal a bit. Join the Analyst Tier and we'll send you a FREE signed copy of Disunited Nations!\n\nSign up here ➡️ https://t.co/yzuxeDcsm1\n\nPlease note: to be eligible to receive your free book, be sure to add your shipping address up registration",
+   "metrics": {
+    "views": 7882,
+    "likes": 20,
+    "comments": 0,
+    "shares": 3
+   },
+   "id": "229835caa3cf",
+   "person": "zeihan",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+   "platform": "stratechery.com",
+   "kind": "article",
+   "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+   "author": "Stratechery by Ben Thompson",
+   "published": "2026-12-17T11:00:00Z",
+   "original": "Listen to this post: \n\n Good morning,\n\n This week’s Stratechery Interview is with Amazon CEO Andy Jassy . Jassy joined Amazon three weeks before its IPO, became Jeff Bezos’ technical assistant, before leading the creation of AWS. Then, after making AWS into one of the most important businesses in the world, Jassy succeeded Bezos as Amazon’s CEO in 2021; Bezos said he would only step down if Jassy were willing to take the job.\n\n In this interview, we explore Jassy’s journey to CEO, including why he would have felt like a hypocrite if he didn’t accept the job. We cover the origin story of AWS, whether or not he regrets Amazon.com’s overbuild during COVID, and what that says about Amazon’s aggressive investments in AI infrastructure. We discuss why Jassy thinks that AI is the biggest opportunity Amazon has ever seen, its relationship with Anthropic, and end with a debate about what agentic commerce means and whether or not Amazon’s approach is good for customers.\n\n As a reminder, all Stratechery content, including interviews, is available as a podcast; click the link at the top of this email to add Stratechery to your podcast player.\n\n On to the Interview:\n\n An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce\n\n This interview is lightly edited for clarity. \n\n Topics: \n\n A Sports Fanatic | Early Amazon | Starting AWS | Becoming CEO | Solving Grocery | AI Capex | Competing in Commodity Markets | Agentic Commerce \n\n A Sports Fanatic\n\n Andy Jassy, welcome to Stratechery. \n\n AJ: Thanks for having me.\n\n This is clearly Amazon month for me, I actually want to thank you — you got sick last week, and you were going to be back-to-back with [AWS CEO] Matt Garman , but now I spaced you out. But before then, I have so many questions for you, but I don’t want to skip over my usual background questions, because I do always love them. Tell me about yours. Where did you grow up, and what did you want to be when you grew up? \n\n AJ: It’s great to be with you. I grew up in New York, just outside of New York City, I was the middle of three kids. My dad was, and is, a sports fanatic, and so I became one as well, I grew up playing competitive sports.\n\n I heard you’re still a hardcore fantasy sports player, is that right? \n\n AJ: I’m just a very passionate, fanatical sports fan, and so I watch a lot. I play a little bit of fantasy, I don’t have a ton of time for it, but I follow it a lot. I played competitive sports all the way through high school and in college, and I continue to be passionate about it. I wanted to be a sportscaster, that’s what I wanted to be.\n\n So when I was in college, I didn’t do any recruiting, I didn’t take any economics classes, I worked a few summers at the local Fox TV affiliate in New York on a new morning show called Good Day New York before it went to air, and then after. I made a reel, and that’s what I wanted to do and it turned out that I sent my reel to almost every small market in the country, I only got two real bites, I couldn’t pull the trigger on going to those places, so I worked at ABC Sports as a production assistant, and then had an opportunity to go work at a company, and that’s how I ended up on the business track.\n\n But what’s interesting is that the TV experience was really my first exposure to entrepreneurship, because I was part of this group — two months before this show, Good Day New York, which is still on the air in New York from 7 to 9 a.m. every morning — two months before it went to air, I was part of this group that was helping start it and I really caught the bug for starting businesses and being part of smaller businesses and new efforts. I think that was the biggest impact on my long-term career from TV — I had that entrepreneurial experience when I was 20 years old.\n\n I’m always excited to talk to someone who worked at their student newspaper, and you worked at the Harvard Crimson . However, you were on the advertising side, not the editorial side, so I’m surprised to learn you weren’t even thinking about business at that point. What did you learn? Why did you go to the business side? I’m sure you realized, “Oh, the editorial guys, they don’t appreciate us even though we’re making all the money”, is that the real lesson that you learned? \n\n AJ: (laughing) Well, let’s see how I can tell that story succinctly, because there’s a lot of background to it.\n\n I had really thought of myself my entire childhood and teenage years, and even early into college, as an athlete first and an academic second. I decided after a couple of years to stop — I was playing soccer in college, and I decided to stop playing soccer, and I wasn’t sure what I was going to do with myself, because I had trained every day and practiced every day for, at that point, probably 12, 13 years, and I had this guy who lived in my dorm who was working at the Harvard Crimson. He said, “You should come and intern at the Harvard Crimson”. I just thought, “What am I going to do there?”, I was doing the radio for sports, I just thought maybe I should do something more substantive. I tried it, and I really liked it, and I was okay at selling advertising, and they asked me if I wanted to be the advertising manager the next year.\n\n So that was the other real entrepreneurial experience I had early on, which was our senior year when I was the advertising manager. As a group, we started a new national magazine in addition to the Crimson, and that only lasted one year. It actually was reasonably successful, but because the boards of these papers only last one year, the next board just decided not to take on the extra work.\n\n I know exactly what you’re talking about, that happens on the editorial side too. \n\n AJ: So it was an amazing experience, again, just starting something from scratch, and I loved it. Even then, I wasn’t really thinking of myself as a business person. It just turned out I liked — and when I decided I wasn’t going to be a production assistant at ABC Sports anymore, the guy who was the business manager at the Crimson when I was the advertising manager convinced me to interview at his company, and that was the first business I worked at. It’s a company called MBI in Norwalk, Connecticut.\n\n This is about selling collectibles, is there a world where you’re the greatest Amazon third-party merchant of all time, just hustling out there, doing all these different businesses? There’s this whole class of people that have made killings by doing that, is that another alternate path for maybe an Andy Jassy who’s 10 years younger? \n\n AJ: I don’t know, I tried so many things, Ben, before I ended up at Amazon. I did TV, I worked at this MBI company, which was a direct marketer of continuity series — collectible series, I tried sales, I worked in a golf retail store, I did investment banking, I tried a couple of my own businesses, I coached my high school soccer team for a season.\n\n Wasn’t there going to be a music label at some point? Was that tied into it? \n\n AJ: Yeah, well, when I was leaving business school, one of my primary alternatives to coming to Amazon was that I had written a field study with a couple of classmates on a music management label idea in the music space, because a couple of us were managing a band in Boston at the time called Two Ton Shoe and we were going to have Two Ton Shoe be the first artist in this idea.\n\n I really liked the idea, and our advisor liked the idea, and I had this one partner I was going to do it with, and his wife said, “There’s no way you’re doing this business with Andy, we’ve spent a lot of money on business school, we’re in debt, you’re not doing this business with Andy”. It was less appealing to me at that time to just do it on my own and I figured there was probably some wisdom in paying back all the debt from business school. I got this amazing opportunity to join Amazon in 1997, I figured that would be two or three years. \n\n Early Amazon\n\n So what was that opportunity? How did that happen? Did you go straight to the music team when you came in, what was the connection there? \n\n AJ: I was really unsure what I was going to do coming out of business school, I knew I wanted something entrepreneurial, I went to a last-round interview at a tech company in the Bay Area, I took a red-eye back to Boston, I landed at 7 a.m.\n\n The worst. I’ve done that post-tech interview red eye back, it sucks. \n\n AJ: Yeah, it’s not fun. I was leaving at like 11 or 12 that morning to go to New York, to go to a concert at the Beacon with a friend, and then to spring break and I get to my answering machine, which I never answered — but my wife wasn’t there and it was a message from this woman. She said, “I’m Jennifer Cast, I work at Amazon, I found your resume in the resume book, I have a cancellation at 9 a.m. I’m not going to fill it, so either come or don’t”. And I thought, “Well, I could do 9 a.m. I don’t really have anything I’m doing between now and going to New York”.\n\n (laughing) So you did it off a red-eye, this 9 a.m. interview, impressive! \n\n AJ: And I really didn’t know very much about Amazon at that point, this was February of 1997 and I went to the interview, I really liked the woman who interviewed me, she had great energy. She invited me to Seattle, and I loved the people I met, and they hired me — because I’d worked at this MBI company, which was a direct marketer of collectibles, the Internet is the ultimate direct-response machine, if you think about it so I had relevant experience, and they wouldn’t tell me what my job title was going to be, or what group I was going to be in, all they told me was that, “You’ll be busy”. And it was also — they insisted that I start — I took my last final exam the first Friday of May in 1997, and they insisted I start that Monday, it was three weeks before we went public.\n\n And so I got there, and I was part of an 8 person marketing team, we just split up all the areas of marketing, all of the areas were too big for each of us for our own experience, but we did the best we could. I ended up kind of weaving around, like a lot of people who’ve been here a lot. I did that job for a couple months, and I was asked to go work on a SWOT team project with a few of my classmates who were at Amazon, on exploring other categories we should get into before the brand cemented as a books-only brand. So I looked at music, and a classmate of mine looked at video, and another one looked at software, and we decided to do all of them.\n\n (laughing) Right. It’s funny today, the “everything store”, that it was even a question. \n\n AJ: At the time, it seemed surprising that we were going to do all these other categories, but in retrospect, it wasn’t nearly as big and as different a bet as something like AWS, if you think about the similarities.\n\n Was it super clear right then that music is this idea that you have a massive library of things, so you can actually have a materially better offering even if delivery is slow or whatever, because you have everything? It’s the same concept as books, so I guess it’s weird to hear that it’s surprising in retrospect, because you look backward and it’s like, yeah, of course you would go into a clearly adjacent category that uses all the same underlying fundamentals and logistics and all those sorts of things. \n\n AJ: Yeah, I think people are always surprised by things that seem new and so in retrospect they are analogous, we had to develop relationships with the distributors.\n\n Well, just to jump in — Amazon was worried about being perceived as the book company, but it sounds like there’s an aspect where, even internally, they had to get over just being a book company? \n\n AJ: It wasn’t much internally. Remember, at that time, when I did the SWOT team project with a bunch of people, this was August of 1997. If you remember, the press at that time was “Amazon dot toast”, people thought that Barnes & Noble was going to squash Amazon so the idea that we would do more than just survive with books, and actually do other categories, seemed surprising to some people externally. We had to develop relationships with distributors and labels, but it was a lot of the same types of disciplines that you need to be good at to be able to sell music effectively.\n\n We didn’t think at that time there was really anybody who was great at doing e-commerce on the music side. In fact, after the board agreed that we would go pursue these categories, the next thing that I was asked to lead was to explore whether we should buy something to move faster or whether we should build and we looked hard at acquiring all the companies in that space, and we just felt like there wasn’t anybody great at it, or worth the price and so we decided to go build it ourselves.\n\n Music and video seemed pretty obvious — tools, electronics, and kitchen, which was around the same time too — people were like, “Oh, media is really different from hard lines”, and it is really different, but it turned out that a lot of the things you have to be good at, to be good at each, were similar.\n\n How did you become Jeff Bezos’ technical assistant? I mean, you’re an MBA student, you were bouncing around, it seems like a mismatch. \n\n AJ: This would have been late 2001 and in between the time I started helping with the music business, I went back and built out our customer marketing function, and then I went back to music and was the head of product management for music, and then was the general manager of that business, then I went back to marketing and co-led marketing for about a year.\n\n And coming out of that, Jeff approached me, there was a re-org that was going to happen that ended up not happening, and Jeff approached me about being his, back then we called the job “executive shadow”. And I asked him what the job was.\n\n He said, “It’s a great opportunity for me to get to know your strengths and weaknesses, and for you to get to know my strengths and weaknesses”, I thought, “Well, I didn’t know it was that relevant, what my view of your strengths and weaknesses were”, I wasn’t really sure what this job was.\n\n Did it end up being the single most relevant experience you had for your job today? \n\n AJ: It was unbelievable. And actually, everybody in the company — I’d been in the company five years — almost everybody in the company advised me not to do the job, they said it’s such a left turn, “Why would you do this?”, it’s a step backwards.\n\n The only person who recommended I do it was the guy I was co-leading marketing with because he, I think, wanted to run marketing himself. But he also had experience himself of doing that type of role in the British Navy and his description of what that experience was sounded fascinating to me. I just figured, if it didn’t work out, then I would go do something else after a few months, and if it did work out, it could be really unusual.\n\n Jeff was very generous and gracious about it, and he said, “Well, what do you want the job to be?”, because I just didn’t really understand what the job was. And I said, “Well, maybe it can be a chief of staff role for you, where we spend a lot of time together, and we debrief and we can divide and conquer how to drive the things that we think are important”, he said, “Great”. And that was, I think it was helpful to him, and I think it was helpful to his direct reports and teams, and for me, it was an unbelievable learning experience. I just learned so much in a year-and-a-half, it was like going to school again. \n\n Starting AWS\n\n So when we talk about starting AWS, people think about — I think — S3 was your first product, and then EC2 shortly after, the 2006 timeframe. But actually, the phrase “Amazon Web Services” — it was actually “Amazon.com Web Services” — comes several years earlier. You have things like carts, you’re going to help people buy all over the web, what’s that story? \n\n AJ: There were a few things happening around the years 2000 and 2003 that made us think this was interesting to explore. One of them was what you mentioned, which was we were exposing all the product information in application programming interfaces [APIs] to our million-plus associates, who are affiliates who, if they merchandise Amazon retail products that lead to a sale, they get a commission. And decoupling the data from the presentation was — in retrospect it’s obvious, but at the time, we couldn’t believe what associates did with it, like things that we never would have imagined ourselves. And so we thought, “Gosh, everything is so paternalistic right now”, if you expose the individual components in APIs, you’re going to find people can put together things that you didn’t imagine before, so that was kind of a first learning.\n\n And then we were building this merchant business where we were allowing third-party merchants like Target or Marks & Spencer to use our e-commerce technology to fuel their websites. We thought that was going to be really easy to do, but decoupling all the components of our Amazon.com retail site that we built so quickly the first few years was way harder and way more time-consuming than we ever thought. It was a second data point about building loosely coupled, well-documented APIs. We became a services-oriented architecture company overnight, very quickly and very quietly, it just changed the way we thought about software.\n\n Then at the same time, when I was shadowing Jeff, everything was taking way longer than we thought it should and when I would go talk to those teams, they would say, “Look, it’s great that you guys think this should take three months end-to-end, but I spent three months just on the storage, or just on the database, or the compute, and all my peers are reinventing the same pieces, nothing scales beyond what we’re doing”. When you asked them how much of their time was spent on what differentiated what they were building versus the infrastructure parts, it was 80% on the infrastructure, that was also very surprising to us.\n\n Those were all percolating in our head and then we were at this offsite, and we wrote down on a whiteboard all the things we were doing for consumers, and then we wrote down all the things we were doing for sellers and then we said, “Well, what do we do for developers?”, and we wrote down those associates APIs, and we said, “Well, what else could we do?”, and we started having this discussion about some of these concepts I was talking about.\n\n But was this still — when you said “developers,” who were the developers? Was it those particular third-party sellers, or were you thinking your developers, or is this when the idea of all developers sort of came to the surface? \n\n AJ: Actually, at this point we were really thinking about developers as a whole — external developers and internal developers, but the only thing we could come up with that we were really doing for developers at that time were the APIs for sellers, or for these other sites that were merchandising products and earning a commission.\n\n Using the concepts I talked about earlier, we just said, “Look at what the associates are doing with the data decoupled from the presentation, if we could build components that allowed you to build applications as loosely coupled services available through APIs, what does that mean?”, and then we started having conversations. We said, “Well, actually, the operating system ends up being the Internet, if you believe that”, and then we said, “Well, that’s really interesting, which of those pieces have been built already, and which of those pieces, given what we’re good at, could we contribute to?”. When we looked at that in the late summer of 2003, none of those components had been built, and when we thought about what we were good at — we were always a technology company at our heart.\n\n Right, that’s why all the technologists were annoyed about you being Bezos’s technical advisor, it’s like “We’re tech people here”. \n\n AJ: We knew that we could build all those key components of that Internet operating system, I left the shadow job at that point to go research whether we could build a set of services that became a platform, which we turned into a vision document that ultimately got us the first 57 people approved to go build AWS.\n\n Did you have any concept of how big an opportunity it was? \n\n AJ: We thought it was a significant opportunity, we had all been part of modeling so many new businesses, and the only thing that was consistent was that we were always wrong predicting how big the business was going to be.\n\n And you’re wrong on the low side? \n\n AJ: Both sides. I mean, sometimes it depends how bold the model builder was.\n\n Oh, interesting. \n\n AJ: But we knew it was a big problem inside Amazon. We knew that we would move much more quickly if we had that set of services so we suspected it would matter to others, because we were a pretty good technology company. But I think anybody that tells you they knew it was going to grow the way it has, as quickly as it has—\n\n I’m going to defer back to the Matt Garman interview for a lot of the end of that history, even though you were obviously at the center of it. We just have so many other things to cover, but I’m going to circle back to a couple of those points in a little bit. \n\n Becoming CEO\n\n I do want to jump ahead to you becoming CEO. It’s during COVID, no one wants to remember COVID now. But that said, what do you remember of that time? You’re on the AWS side, and suddenly Amazon.com is dropped in your lap, and it’s facing this unprecedented situation of people going crazy buying stuff online. \n\n AJ: Well, the pandemic was — it feels so long ago, I think many of us have pushed it out of our brains, but it’s not that long ago, and it was such an unusual period. And I got this note from Jeff that he wanted to chat on the phone, I would say that, even though we spoke regularly, they were more regularly scheduled than that, so I figured something was up.\n\n For listeners, the reason I’m talking to you and Matt back-to-back is actually kind of a coincidence — I can verify it’s not a tightly coupled connection — but here we are. \n\n AJ: Yeah, so we got on the phone, and he said he was thinking about stepping away. I spent the first part of that conversation asking him questions about why, and trying to convince him not to, just because nobody was looking for Jeff to step away. But it was clear to me that he really wanted to try some different things and he said he only wanted to do it if I was interested in doing the job — that it would be the only way he’d really consider it.\n\n I said, “I’m very flattered, I’m going to go away and think about it for a day or two, and talk to my wife and my family about it” — I loved my job managing the AWS business, we all feel a lot of ownership for it, and we are learning so much, it’s so early.\n\n That was your entrepreneurial story. You built one of the greatest businesses, it happened to be under Amazon. But I talk about how you had your own IPO — the first earnings where you disclose it — it’s just this unbelievable event, and this is your baby. \n\n AJ: All these things that get built that are successful are a group of people that are part of making it happen, and that’s no different with AWS. But I loved my job, and I always thought it would be very hard for anybody to be a successor to Jeff, because he’s just the most remarkable person of this era, in my opinion, in business.\n\n I remember it was a Tuesday night during COVID, my wife and I were one of those couples that were still going out, and we sat outdoors, it was January, pouring rain in Seattle, at a restaurant I’d never been to and haven’t been to since, in this little hut, and we got there at 7, and they really had to kick us out at 11:30. And she asked a lot of good questions around why I really wanted to do the job or not, and she knew I liked the job I was doing, but I really felt like Jeff wanted to try different things, and I love Amazon and am very passionate about the mission, and I wanted to help, and I thought I could help. The surface area is so unusual, what Amazon does, so that also was very interesting to me.\n\n Well, you look at your past — you’re bouncing around doing lots of different things. Very few people who are in charge of a company this size, or an entity the size of AWS, get asked, “How would you like to actually quadruple your surface area?”, that doesn’t come along very often. \n\n AJ: Yeah, it was very interesting. If you have kids, one of the things I always told my kids was that you have to pursue opportunities to stretch you and make you uncomfortable and here was this ultimate example of one that just felt like it would be pretty hypocritical if I didn’t try it myself.\n\n And it’s funny — I had five months in between when it was announced and when I started my current job and in those five months, even though I loved so much what I was doing with AWS, I realized, as I was preparing for the job, I was ready to try something different, so I felt lucky to have the chance.\n\n During COVID, on the Amazon.com side, you doubled your fulfillment footprint, and then your earnings kind of suffered for quite a while after that. Describe the dynamics there — both on thinking through the buildout, and then how you sort of swallowed that in the years that followed. \n\n AJ: It’s funny — all the ideas that I may have had about what I was going to spend time on at the beginning of my time in my current job went away with the crisis we had on the cost to serve in our fulfillment network. We built a fulfillment network over the first 25 years that we then doubled in 18 months and then we built a last-mile transportation network the size of UPS in about 20 months, we had intended on doing that over many more years.\n\n It’s because, in the first year of the pandemic, when everything was closed, we grew 40% year-on-year on a $245 billion run rate, which is just unheard of. We had to make a decision on whether we were going to support customers — consumers and sellers — with the growth that they were seeing, and risk overbuilding in the short term, because no one knew what 2021 would look like because 2020 was so unprecedented, or whether we were going to be conservative and not risk overbuilding, but maybe not be able to help consumers and sellers. And we chose the former approach.\n\n You look at the history of Amazon, we’re always trying to bias for customers. When we built out, then 2021 happened, the world came back, and the world snapped back, and there were all sorts of things that you didn’t anticipate. When you build out an infrastructure that quickly and that broadly, you’re going to get things wrong, and not everything’s going to be optimized and so we had a lot of work we had to do to make the cost structure what we needed it to be.\n\n A lot of people at that time, I remember, were saying to me things like, “Oh, it’s terrible luck that you started at this time”, and I think in retrospect it was great luck, because it allowed us to revisit many of our most closely-held beliefs and a bunch of ideas that were on the list, but number, like, 25 or 30 on the list. We had to really reevaluate everything anew and we built a new architecture for our network , particularly in the U.S., that is so much better and it’s really allowed us to take our cost to serve down four years in a row now, and to deliver much more quickly than we were before and so it was a blessing in disguise. \n\n Solving Grocery\n\n Right. Do you figure out grocery without this overbuild? Because grocery is an issue you’ve been trying to figure out for ages, particularly the — what’s the word I’m looking for? The stuff that goes bad, there’s a term for it, the milk and the meat and all those sorts of things. And now you basically have refrigerators close to customers, I think is the easiest way to summarize it. \n\n AJ: Perishables, you’re thinking of maybe.\n\n Perishables, thank you. Is that a matter of, “We have way too much space close to customers, what can we put there?”, and then, “Oh my word, we just figured out our white whale of e-commerce”. \n\n AJ: It’s more the latter. I think the first part — we have these same-day facilities that we call SSDs, and that idea is a simplified version of our fulfillment center that has a lot of SKUs, but not as many as the most giant fulfillment centers we have and that was a way to get items to people same-day. As we got items to people same-day, we couldn’t believe how much more people were buying from us.\n\n So this is a surprise to you, just like you cross over sort of a mental— \n\n AJ: We were optimistic about it, but it did meaningfully better than we even hoped it would and we had this big grocery business in Whole Foods, and then online all consumables, things you’d find in the middle aisles of a grocery store. But we knew if we wanted to serve the number of people who wanted us to serve them, we had to be able to do mass perishables.\n\n Which also Walmart was in the process of figuring out. \n\n AJ: Walmart’s been doing it for a while, and we had all these physical store experiments that we were running, and we just realized that, because we were building out so many of these SSDs quickly because they were working so well, and so many customers wanted same-day delivery, we had this network in most metro areas of these same-day facilities where, if we figured out the right refrigeration and chilling and way to treat perishables, we could offer people perishables same-day with the rest of what they order from us. And that has been wildly successful, and it’s really changed our trajectory. Our worldwide grocery business in the last 12 months is $250 billion of gross merchandise sales, it’s a very significant business.\n\n And you talk about how those customers who buy perishables just buy way more stuff in general, buy more frequently, all these sorts of things. \n\n AJ: Think about how often you buy groceries, you buy them all the time, multiple times a week.\n\n Was that sort of scary, where you kind of knew, “We have to have groceries because that’s a reason for people to go to other retailers”, and then once you get groceries working, it’s like, “Yeah, we really needed to get groceries, it was actually even more than we realized”. \n\n AJ: So many people have asked us why we haven’t given up on so many things. I remember in the crisis we were just talking about — the challenges around cost to serve in 2022, 2023 — a number of very smart people would say to me, “I don’t understand why you guys don’t only do the retail you do, and AWS, and maybe ads, and that’s it”. People are always telling you why something’s not going to work, but one of the reasons that we were convicted about grocery, even though we hadn’t figured out how to sell the mass grocery yet, is it is such a big part of people’s shopping, and we have continued proof in the data that when people buy grocery from us, they shop with us more frequently and they spend on other things as well.\n\n Yep. Right — and the inverse is, if they’re buying groceries from someone else, they’re going to be buying other stuff from them too. \n\n AJ: We always saw it as an opportunity and a risk and as we have made the opportunity work better and better for consumers and the business, we just see a lot of upside still. \n\n AI Capex\n\n It’s very fascinating to look back at COVID and the overbuild of the things you just said, in the context of what you’re doing with AWS and AI. You think you spent a lot of money during COVID — it turns out you haven’t seen anything. What’s your thesis? And I’m guessing — I was going to draw a connection, at the beginning of the interview, I talked to Matt after re:Invent , and we sort of talked about doing it this year — but you’re doing a press tour with everyone. Is there an aspect of, this is actually the story you want to tell — why are you spending so much, why is it the right thing to do, and how are you not going to make the same mistake that you did during COVID? Or maybe the answer is actually that that wasn’t a mistake, and we learned why it’s important to overbuild. \n\n AJ: I would say a few things. First, I don’t think any of us regret what we did during COVID on the retail side, I think we’d make that decision over and over again. As long as we don’t believe we’re throwing money away, we’re going to always err on the side of customers, and we’re going to always err on the side of building the best customer experience and business over a long period of time. So in the short term, in a year or a year-and-a-half, we had some challenges there, but it really set us up well. If you look at the growth in our retail business over the last three or four years, it’s really remarkable so it set us up to be in that position. And we learned a whole bunch of things that changed the way we serve customers — the speed and the cost at which we could — that have been great for customers and for the business.\n\n I think on the AWS side, I wouldn’t say we’re doing much of a press tour, but I would say that people are very interested in this topic, because it’s unusual to be spending the amount of capex that we are. I remember even 10, 15 years ago, being at our senior leadership breakfast, and we couldn’t believe the telcos were spending $40 or $50 billion of capex a year, we just thought, “What are they spending on?”. And here we are this year, where we’ve said we’re going to be close to $220 billion in 2026, and we’ve said we’re going to spend meaningfully more in 2027.\n\n (laughing) Right — they were annual, Andy, you’re quarterly. \n\n AJ: Yeah, and the reason that we’re spending it is because we believe that AI is the most transformational technology of our lifetime — which is saying a lot, given we’ve had the Internet, cloud, and mobile.\n\n I think AI is the most transformational, and the pace at which it’s growing and the demand signals we have is unbelievable. We all felt like AWS grew really fast when we started it — the first three years, it was about a $57 million business. In the first three years of this generative AI wave, our AWS AI business is over $25 billion in annual revenue run rate — 440 times faster. It’s growing so fast, yet I would argue that we’re still in the very, very early days, where there’s a lot of barbell use. So we see an unusual opportunity here.\n\n What do you mean by “barbell use,” by the way? \n\n AJ: What do I mean by it?\n\n The barbell use reference. \n\n AJ: I think if you look at the usage today, even with the growth I just talked about, on one end of the barbell you get the AI labs that are spending gobs and gobs on compute, and there are a couple of runaway apps like ChatGPT and Claude Code. On the other end of the barbell, our enterprise is getting value from AI in cost avoidance and productivity — so automating customer service, or fraud, or business process automation.\n\n In the middle of that barbell are all the enterprise workloads — all the enterprise production workloads — either the existing ones or the ones that are going to be built. And while an increasing number of those are using inference, the vast majority of them are not using inference pervasively yet.\n\n That is going to meaningfully change over time, so it’s just a very unusual opportunity, and then if you look at the capex spend, one of the things that people sometimes forget about in a business like AWS is how the cash cycle works . You have to lay out all this capital in advance of when you can monetize it, so if you look at the two big chunks — you’ve got data center capex and you’ve got server and network capex.\n\n Data center capex, you have to lay out a little bit more than two years in advance before you can put servers in it and start to monetize it. Good news is it’s a 30-year-plus useful-life asset that you get to monetize through several refresh cycles of the hardware and the server gear — but you have that.\n\n On the server and networking capex, you only have to lay out a few months in advance, depending on which component, and so if you don’t have the demand, you don’t have to spend it, but we keep seeing very significant demand signals. Those components have 5 to 6 year useful lives, most of the big compute deals we’re signing right now are 5 year deals, and the breakeven on those server networking components is between 2 to 3 years, depending on the component, depending on how you finance it. You really like the free cash flow and the return on invested capital on that investment.\n\n The challenge is, if you are growing like we are, 440 times faster than what we were in the beginning of AWS, you are simultaneously building a lot of data centers and procuring a lot of chips and servers and if we could spread out that investment over 20 or 25 years, that would be more convenient. But that’s not the world we live in, and not the opportunity and what customers need, so in the short term you spend a lot of capex, and you have a free cash flow headwind as you do it.\n\n When you get a few years out, and you’re monetizing all those data centers and you’re breaking even on all that server networking capex, you love the free cash flow and the ROIC, and we’ll be a much larger revenue and free cash flow business because we did it.\n\n Would you say the barbell effect — is that another way of saying a counterparty risk, in terms of those two on the end, the frontier labs? \n\n AJ: No, it’s not what I meant.\n\n I know that’s not what you meant, maybe that’s what a critic might say. \n\n AJ: We’re investors in and deep partners with the two big AI labs, in Anthropic and OpenAI.\n\n I do have to ask: is the Anthropic investment deal underrated as one of the greatest investment deals of all time? \n\n AJ: We’re pleased with how it’s working out and we have a deep partnership with them, and I’m a believer in those companies.\n\n I think everybody — not everyone, a lot of people — tend to see kind of this far in front of themselves and this far behind themselves. And at any one period, you think you know the score. It is so early. If you look at what AI has revolutionized today, it’s really a couple areas primarily. It’s coding, and it’s — I’ll call it information retrieval, all these chatbots. I think maybe security is next, but I think every single one of these business areas that we know of will be completely reinvented with AI and I don’t think there’ll be 10,000 companies that all equally succeed in AI, but there’ll be several and I think those are going to be two of them.\n\n When you go back to that deal — just incredible — how much was it, when you went into it, “Microsoft — Azure is a competitor, they have this OpenAI, we need our own leading-edge lab”, or was it, “We need to get a customer for Trainium “? What was the balance, as far as thinking about that investment? \n\n AJ: It really was our customers in AWS wanted to run — they wanted to do training, and they wanted to do inference on AWS. It’s what led us to build Bedrock , which is our inference service, which has done really well and continues to grow really quickly. They wanted the leading model providers in there and at the time, OpenAI didn’t have contractual flexibility to allow their models to be sold in Bedrock. They wanted to, they just couldn’t, contractually, and Anthropic really wanted to.\n\n Anthropic was — at that point, OpenAI was much larger than Anthropic and as we got to know the Anthropic team, apart from the respect we had for just how smart and technical and how good at AI they were, we just found a number of points where we wanted to work together. They wanted to use our custom silicon and Trainium , and they’ve built a lot of their models and done their inferencing on Trainium. I think it’s been great for them, because it’s been better price performance than what they would have gotten elsewhere, it’s been great for us, because it’s really helped our chip development.\n\n And we’ve been big partners in Bed",
+   "audio": null,
+   "duration": null,
+   "thumb": null,
+   "metrics": {},
+   "id": "615023cd9bcd",
+   "person": "stratechery",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Mr7w9jPBQSo",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "Sign Up for Patreon = Free Signed Book! || Peter Zeihan",
+   "author": "Zeihan on Geopolitics",
+   "published": "2026-12-17T10:45:17Z",
+   "original": "For those of you who have been following my work and have been thinking about joining us over on Patreon, we've decided to sweeten the deal a bit. Join the Analyst Tier and we'll send you a FREE signed copy of Disunited Nations!\n\nSign up here ➡️ https://bit.ly/4ki0UXV\n\nPlease note: to be eligible to receive your free book, be sure to add your shipping address up registration\n\nWhere to find more?\nJoin the Patreon: https://www.patreon.com/PeterZeihan\nSubscribe to the Newsletter: https://bit.ly/3NyQu4l\nSubscribe to the YouTube Channel: https://bit.ly/3Ny9UXb\nListen to the Podcast: https://spoti.fi/3iJyNEe\nZeihan on Geopolitics website: https://zeihan.com/\nPurchase the Webinars Here: https://zeihan-on-geopolitics.myshopify.com/collections/all\n\nWhere to find me on Social Media?\nPatreon: https://bit.ly/3ZKMm9D\nTwitter: https://bit.ly/3E1E95D\nLinkedIn: https://bit.ly/3zJAW8b\nInstagram: http://bit.ly/3IW2mgp\nFacebook: http://bit.ly/3ZIAjHk",
+   "thumb": "https://i.ytimg.com/vi/Mr7w9jPBQSo/hqdefault.jpg",
+   "video_id": "Mr7w9jPBQSo",
+   "metrics": {
+    "views": 8659,
+    "likes": 126
+   },
+   "id": "ebc8c762a092",
+   "person": "zeihan",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2133467204968669661",
+   "platform": "x",
+   "kind": "post",
+   "title": "https://x.com/elonmusk/status/2133467204968669661/photo/1",
+   "author": "@elonmusk",
+   "published": "2026-12-17T07:39:54Z",
+   "original": "https://x.com/elonmusk/status/2133467204968669661/photo/1",
+   "metrics": {
+    "views": 4066472,
+    "likes": 63167,
+    "comments": 3528,
+    "shares": 5978
+   },
+   "id": "a884548375e6",
+   "person": "elonmusk",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/altcap/status/2133430230841016451",
+   "platform": "x",
+   "kind": "post",
+   "title": "Every parent who claims their kid’s 530A stock accounts (https://trumpaccount.com) will be…",
+   "author": "@altcap",
+   "published": "2026-12-17T05:12:58Z",
+   "original": "Every parent who claims their kid’s 530A stock accounts (https://trumpaccount.com) will be a a direct stockholder in @SpaceX before Christmas!  Frame it &amp; wrap it for your kids!🎄🎁🚀 https://x.com/altcap/status/2133430230841016451/photo/1 https://twitter.com/elonmusk/status/2132973758302548014",
+   "metrics": {
+    "views": 402091,
+    "likes": 4276,
+    "comments": 241,
+    "shares": 487
+   },
+   "id": "6d83ca2c8310",
+   "person": "bg2",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Sc2QwFUOwmI",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "[20261216]付鹏最新直播：股市，最怕的不是都考差，是好学生突然考砸! 小甜甜终究会变成牛夫人",
+   "author": "大佬透镜",
+   "published": "2026-12-17T04:51:00Z",
+   "published_approx": true,
+   "original": "假如把全球的资产都关进同一间桑拿房，2027年，谁会先被抬出去？这是付鹏2026年12月15日直播里的比方。他认为，重点不是 ...",
+   "thumb": "https://i.ytimg.com/vi/Sc2QwFUOwmI/hqdefault.jpg",
+   "video_id": "Sc2QwFUOwmI",
+   "metrics": {
+    "views": 4883
+   },
+   "id": "77c5f2e015c5",
+   "person": "fupeng",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2133420759271997677",
+   "platform": "x",
+   "kind": "post",
+   "title": "Looks like @USTreasury will most likely distribute the shares on Tuesday https://twitter.c…",
+   "author": "@elonmusk",
+   "published": "2026-12-17T04:35:20Z",
+   "original": "Looks like @USTreasury will most likely distribute the shares on Tuesday https://twitter.com/elonmusk/status/2132973758302548014",
+   "metrics": {
+    "views": 5404752,
+    "likes": 40397,
+    "comments": 1879,
+    "shares": 4140
+   },
+   "id": "6e3f1cacd8d8",
+   "person": "elonmusk",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/BillAckman/status/2133415310963143083",
+   "platform": "x",
+   "kind": "post",
+   "title": ".@NYCMayor Mamdani and the NYC Council are making a mistake with the Delivery Protection A…",
+   "author": "@BillAckman",
+   "published": "2026-12-17T04:13:41Z",
+   "original": ".@NYCMayor Mamdani and the NYC Council are making a mistake with the Delivery Protection Act. It will cost 5,000 jobs, bankrupt a large number of small business entrepreneurs, dramatically worsen convenience and increase the cost of deliveries for all New Yorkers. \n\nAmazon has made life much more livable in NYC and by doing so has made every neighborhood a convenient place to live. And we have gotten spoiled by it.\n\nDo we really want to have to go back to stores many blocks away with overpriced children’s Tylenol behind locked cabinets to wait 20 minutes for a disgruntled employee who resented the fact that you pushed the button to get some assistance?\n\nI happen to own Amazon stock so please be aware that I have a conflict. But I write here as a New Yorker along with more than 250,000 others who have emailed to complain, watching our mayor and the City Council inflict another wound on our great city. \n\nNew York is becoming more expensive as rents are rising dramatically for all but a privileged minority. Our subways have become the host for unspeakable horrors. We are shutting down the City’s ability to protect the public from violent criminals by shutting the SRG, reducing prison capacity and building new prisons in our neighborhoods. And we are driving away our most productive residents and businesses to Florida diminishing our tax base. \n\nAnd now, we are going make life harder and more expensive for every New Yorker so our mayor can beat his chest and say he has punished Jeff Bezos for being a billionaire that built a company that employs 1.6 million and has lowered prices for hundreds of millions. \n\nNYC is on a dangerous path to a bad place.\n\nVote down this stupid bill and negotiate a resolution with Amazon that addresses real problems like wrong-way speeding delivery bikers rather than blowing up the convenience infrastructure that greatly benefits every New Yorker and makes life here more livable.",
+   "metrics": {
+    "views": 621043,
+    "likes": 8828,
+    "comments": 892,
+    "shares": 1153
+   },
+   "id": "b9ca3f06e4b7",
+   "person": "ackman",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2133371382042120486",
+   "platform": "x",
+   "kind": "post",
+   "title": "Bureaucracy is essentially entropy https://twitter.com/choblin29/status/213277194618190233…",
+   "author": "@elonmusk",
+   "published": "2026-12-17T01:19:08Z",
+   "original": "Bureaucracy is essentially entropy https://twitter.com/choblin29/status/2132771946181902336",
+   "metrics": {
+    "views": 3839534,
+    "likes": 26405,
+    "comments": 1964,
+    "shares": 3228
+   },
+   "id": "8d381a67e269",
+   "person": "elonmusk",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://www.noahpinion.blog/p/america-the-adaptable-nation",
+   "platform": "podcast",
+   "kind": "podcast",
+   "title": "America, the adaptable nation",
+   "author": "Noahpinion",
+   "published": "2026-12-17T00:50:04Z",
+   "original": "Photo by Jeff Ackley on Unsplash “They saw that they were wrong, they admitted their mistake, they came up with a new idea.” — Goto Dengo, “Cryptonomicon” \n Among other things, this blog is known for its optimism about the United States of America. When I was a kid in the 1990s, predicting prosperity, political stability, social health, and technological dominance for the U.S. would probably have been viewed as trite, or at least as boring conventional wisdom. But in the mid-2020s, it’s positively contrarian. \n Recall that since the turn of the century, we’ve been through two disputed presidential elections, 9/11, the War on Terror, a series of costly and fruitless wars in the Middle East, the 2008 financial crisis, the Great Recession, the Covid pandemic, two years of high inflation, a decade of unrest, and not one but two elections of Donald J. Trump. That’s a lot of big negative shocks, all in a row, and they happened during the meteoric rise of America’s most spectacular rival . \n And yet I stubbornly keep writing posts about how the U.S. is actually in pretty good shape:\n I think it’s time for another one of these, because over the past six months or so, I’ve become increasingly optimistic that the U.S. is going to outperform.\n A year ago, optimism about the U.S. was still deeply contrarian; in late 2025, a majority of Americans said our best years were behind us . And that might still be the prevailing attitude as of the end of 2026. If you look at tracking polls on the direction of the country, pessimism is trending up:\n Source: YouGov But if you squint, you can see some green shoots starting to form. Compared to 2023, more Americans now predict that the country will be both economically stronger and politically united by mid-century:\n Source: Pew And on the most recent AP poll , 56% of Americans said they thought next year would be better, up from 33% a year ago. (I suspect the midterm elections had an effect here.)\n As for me, over the past year, my own conviction that the U.S. is on the upswing has grown; being optimistic feels less like looking for silver linings, and more like being the bearer of good news. And I’m not the only one; various friends of mine have started cautiously saying similar things.\n I’d actually put it in slightly more general terms than Arpit. There are four big tailwinds for the U.S. right now:\n The advent of AI is set to change everything about how economies work, and America looks set to master this technological revolution first.\n\n U.S. politics is finally beginning to reject the “populist” extremism that prevailed in the previous decade.\n\n The American populace is finally becoming healthier, reversing decades of negative trends.\n\n China, America’s great rival, is beginning to fumble its rise.\n\n But if you look at these four trends, they all really come down to one thing: adaptability . \n As I mentioned, the U.S. has been hit with an incredible series of negative shocks over the past quarter century — political, social, economic, and geopolitical. But I believe we’re adapting to those shocks. We’re learning to deal with the toxic divisiveness of social media — and perhaps also with the negative mental health consequences. We’re learning to deal with the ubiquitous availability of cheap unhealthy food and cheap addictive drugs. We’re seizing on the opportunity of AI very quickly, and although we’re grumbling about the social changes it’s going to require, we’re getting out in front of that challenge as well. And while we’re doing this, China’s rigid, less adaptable political and economic systems are starting to crack under the strain of rapid change. \n To be clear, I don’t think that this adaptability is some magical infinite reservoir of effectiveness that lets us always just wave our hands and assume America will inevitably be fine. It is not. Adapting is difficult and wrenching; it takes a lot of thought and a lot of arguing and a lot of missteps. We — you and I — are not sitting on the sidelines of America’s adaptive process. We are that process. But slowly, we can see the process starting to work.\n America is best positioned to master the age of AI\n\n Read more",
+   "audio": "https://substackcdn.com/image/fetch/$s_!3mPR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F618ab01f-4279-4c67-bf86-5a8a1b28f88a_887x631.jpeg",
+   "duration": null,
+   "thumb": null,
+   "metrics": {
+    "likes": 274,
+    "comments": 43,
+    "shares": 27
+   },
+   "id": "e72810661a75",
+   "person": "noahpinion",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/sama/status/2133338224638742597",
+   "platform": "x",
+   "kind": "post",
+   "title": "(And several hundred dollars of spend authorization on your credit card for parts, motors,…",
+   "author": "@sama",
+   "published": "2026-12-16T23:07:22Z",
+   "original": "(And several hundred dollars of spend authorization on your credit card for parts, motors, etc.)",
+   "metrics": {
+    "views": 250149,
+    "likes": 2078,
+    "comments": 148,
+    "shares": 52
+   },
+   "id": "c2a9f135bf96",
+   "person": "samaltman",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/sama/status/2133338112294302061",
+   "platform": "x",
+   "kind": "post",
+   "title": "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car fr…",
+   "author": "@sama",
+   "published": "2026-12-16T23:06:56Z",
+   "original": "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.",
+   "metrics": {
+    "views": 2064307,
+    "likes": 22970,
+    "comments": 1648,
+    "shares": 1129
+   },
+   "id": "ef2002ac8fc1",
+   "person": "samaltman",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/sama/status/2133329653511401622",
+   "platform": "x",
+   "kind": "post",
+   "title": "https://x.com/sama/status/2133329653511401622/photo/1 https://twitter.com/1followernodad/s…",
+   "author": "@sama",
+   "published": "2026-12-16T22:33:19Z",
+   "original": "https://x.com/sama/status/2133329653511401622/photo/1 https://twitter.com/1followernodad/status/2132967420977619030",
+   "metrics": {
+    "views": 1831705,
+    "likes": 22837,
+    "comments": 1424,
+    "shares": 1233
+   },
+   "id": "e70afc99c335",
+   "person": "samaltman",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://x.com/RayDalio/status/2133321270423117858",
+   "platform": "x",
+   "kind": "post",
+   "title": "Fast talkers are people who articulately and assertively say things faster than they can b…",
+   "author": "@RayDalio",
+   "published": "2026-12-16T22:00:00Z",
+   "original": "Fast talkers are people who articulately and assertively say things faster than they can be assessed as a way of pushing their agenda past other people’s examination or objections. \n\nFast talking can be especially effective when it’s used against people worried about appearing stupid.\n\nDon’t be one of those people. #principleoftheday",
+   "metrics": {
+    "views": 79151,
+    "likes": 712,
+    "comments": 51,
+    "shares": 88
+   },
+   "id": "d64e07769a02",
+   "person": "raydalio",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
   {
    "url": "https://x.com/Noahpinion/status/2133315943350911411",
    "platform": "x",
@@ -84,13 +939,13 @@
    "thumb": "https://i.ytimg.com/vi/x76YDSGtDhk/hqdefault.jpg",
    "video_id": "x76YDSGtDhk",
    "metrics": {
-    "views": 95,
-    "likes": 5
+    "views": 8788,
+    "likes": 133
    },
    "id": "8505b28823bc",
    "person": "cathiewood",
    "fetched": "2026-12-16T21:52:48Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/BillAckman/status/2133304419655819456",
@@ -445,13 +1300,13 @@
    "thumb": "https://i.ytimg.com/vi/cvQpGNXe4kw/hqdefault.jpg",
    "video_id": "cvQpGNXe4kw",
    "metrics": {
-    "views": 66815,
-    "likes": 1205
+    "views": 236020,
+    "likes": 2949
    },
    "id": "129d3f4b5dab",
    "person": "allin",
    "fetched": "2026-12-16T21:52:48Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/theallinpod/status/2133245774284697638",
@@ -635,13 +1490,13 @@
    "thumb": "https://i.ytimg.com/vi/q1nro25M6wI/hqdefault.jpg",
    "video_id": "q1nro25M6wI",
    "metrics": {
-    "views": 18004,
-    "likes": 202
+    "views": 96854,
+    "likes": 760
    },
    "id": "3d227045fa23",
    "person": "sv101",
    "fetched": "2026-12-16T15:50:13Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/AcquiredFM/status/2133222522590286262",
@@ -734,7 +1589,7 @@
    "id": "28aba226c706",
    "person": "stratechery",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ZdT_Bg9SqBk",
@@ -747,13 +1602,13 @@
    "thumb": "https://i.ytimg.com/vi/ZdT_Bg9SqBk/hqdefault.jpg",
    "video_id": "ZdT_Bg9SqBk",
    "metrics": {
-    "views": 136486,
-    "likes": 2958
+    "views": 206138,
+    "likes": 3848
    },
    "id": "1e1044c0f813",
    "person": "zeihan",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2133139671651864708",
@@ -1089,13 +1944,13 @@
    "thumb": "https://i.ytimg.com/vi/T0uyV4AcS5o/hqdefault.jpg",
    "video_id": "T0uyV4AcS5o",
    "metrics": {
-    "views": 20470,
+    "views": 32661,
     "likes": 62
    },
    "id": "ff89ad29142f",
    "person": "fupeng",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/chamath/status/2132889809878433913",
@@ -1321,7 +2176,7 @@
    "id": "0c6313d817f4",
    "person": "iltb",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/PeterZeihan/status/2132806679511056794",
@@ -1357,7 +2212,7 @@
    "id": "303f883e5974",
    "person": "stratechery",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=0J6QGjVvklc",
@@ -1370,13 +2225,13 @@
    "thumb": "https://i.ytimg.com/vi/0J6QGjVvklc/hqdefault.jpg",
    "video_id": "0J6QGjVvklc",
    "metrics": {
-    "views": 117944,
-    "likes": 2430
+    "views": 123915,
+    "likes": 2505
    },
    "id": "42d8376d6259",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
@@ -1390,14 +2245,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 214,
+    "likes": 222,
     "comments": 15,
-    "shares": 11
+    "shares": 12
    },
    "id": "6f289c67d216",
    "person": "noahpinion",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/dwarkesh_sp/status/2132646141175251241",
@@ -1562,13 +2417,13 @@
    "thumb": "https://i.ytimg.com/vi/ZrRArL1cVE0/hqdefault.jpg",
    "video_id": "ZrRArL1cVE0",
    "metrics": {
-    "views": 489909,
-    "likes": 8784
+    "views": 557770,
+    "likes": 9369
    },
    "id": "3ecaabac52a7",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/hmarksofficial/status/2132570982665818227",
@@ -1829,12 +2684,12 @@
    "thumb": "https://i.ytimg.com/vi/DDNt5vKpK9Y/hqdefault.jpg",
    "video_id": "DDNt5vKpK9Y",
    "metrics": {
-    "views": 196071
+    "views": 229156
    },
    "id": "51b075ee0239",
    "person": "ackman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/PeterZeihan/status/2132444288793411944",
@@ -1870,7 +2725,7 @@
    "id": "0ba190b97bef",
    "person": "stratechery",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/theallinpod/status/2132301504358785247",
@@ -2093,14 +2948,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 77,
+    "likes": 80,
     "comments": 2,
     "shares": 3
    },
    "id": "4c214223d93b",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese",
@@ -2114,14 +2969,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 502,
-    "comments": 81,
-    "shares": 48
+    "likes": 514,
+    "comments": 82,
+    "shares": 51
    },
    "id": "c3002925be60",
    "person": "noahpinion",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/RayDalio/status/2131931093104251151",
@@ -2176,7 +3031,7 @@
    "id": "8ae9da1f3f5a",
    "person": "42zhangjing",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/theallinpod/status/2131635011602247902",
@@ -2246,13 +3101,13 @@
    "thumb": "https://i.ytimg.com/vi/6wnC6cTiHW0/hqdefault.jpg",
    "video_id": "6wnC6cTiHW0",
    "metrics": {
-    "views": 762695,
-    "likes": 9641
+    "views": 779392,
+    "likes": 9748
    },
    "id": "218c3885d5ce",
    "person": "allin",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/bgurley/status/2131458856119365740",
@@ -2326,7 +3181,7 @@
    "id": "bf28c9c56dc4",
    "person": "stratechery",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/RayDalio/status/2131410933163397548",
@@ -2359,12 +3214,12 @@
    "thumb": "https://i.ytimg.com/vi/ajecmGcnZyQ/hqdefault.jpg",
    "video_id": "ajecmGcnZyQ",
    "metrics": {
-    "views": 53279
+    "views": 55307
    },
    "id": "f045b6d6ec06",
    "person": "howardmarks",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-223",
@@ -2378,14 +3233,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 119,
+    "likes": 121,
     "comments": 0,
     "shares": 4
    },
    "id": "184cff5a9a7e",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
@@ -2402,7 +3257,7 @@
    "id": "03a7503a9c67",
    "person": "stratechery",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ziueVYeSZwM",
@@ -2415,13 +3270,13 @@
    "thumb": "https://i.ytimg.com/vi/ziueVYeSZwM/hqdefault.jpg",
    "video_id": "ziueVYeSZwM",
    "metrics": {
-    "views": 230372,
-    "likes": 3969
+    "views": 232965,
+    "likes": 3989
    },
    "id": "053615d0f547",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/benthompson/status/2131196793648255352",
@@ -2457,7 +3312,7 @@
    "id": "ac22593b86fc",
    "person": "zhangxiaojun",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/roundup-92-china-india-and-more",
@@ -2471,14 +3326,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 294,
+    "likes": 297,
     "comments": 18,
     "shares": 18
    },
    "id": "eae0a3ee24a4",
    "person": "noahpinion",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=IeIobjuVgbQ",
@@ -2492,12 +3347,12 @@
    "thumb": "https://i.ytimg.com/vi/IeIobjuVgbQ/hqdefault.jpg",
    "video_id": "IeIobjuVgbQ",
    "metrics": {
-    "views": 20854
+    "views": 21305
    },
    "id": "7f2841598d4f",
    "person": "ackman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://colossus.com/episode/the-efficiency-frontier/",
@@ -2514,7 +3369,7 @@
    "id": "d7d9b5efc8f0",
    "person": "iltb",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
@@ -2544,13 +3399,13 @@
    "thumb": "https://i.ytimg.com/vi/i3PtRIiYGCE/hqdefault.jpg",
    "video_id": "i3PtRIiYGCE",
    "metrics": {
-    "views": 189649,
-    "likes": 3882
+    "views": 192053,
+    "likes": 3910
    },
    "id": "3cafa8bfba24",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=cekwygfQHCE",
@@ -2563,13 +3418,13 @@
    "thumb": "https://i.ytimg.com/vi/cekwygfQHCE/hqdefault.jpg",
    "video_id": "cekwygfQHCE",
    "metrics": {
-    "views": 30493,
-    "likes": 404
+    "views": 30597,
+    "likes": 405
    },
    "id": "496d94bc727e",
    "person": "cathiewood",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=zHXo0s5ljc4",
@@ -2583,12 +3438,12 @@
    "thumb": "https://i.ytimg.com/vi/zHXo0s5ljc4/hqdefault.jpg",
    "video_id": "zHXo0s5ljc4",
    "metrics": {
-    "views": 50770
+    "views": 52680
    },
    "id": "048bc508af79",
    "person": "balaji",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=4bjpNytN6Tc",
@@ -2620,13 +3475,13 @@
    "thumb": "https://i.ytimg.com/vi/sjuXt_l1qr8/hqdefault.jpg",
    "video_id": "sjuXt_l1qr8",
    "metrics": {
-    "views": 461376,
-    "likes": 6698
+    "views": 466630,
+    "likes": 6726
    },
    "id": "30a65ce2a279",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/naval/status/2130563561239826925",
@@ -2678,14 +3533,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 788,
-    "comments": 161,
+    "likes": 790,
+    "comments": 163,
     "shares": 89
    },
    "id": "4af561fdf3f5",
    "person": "noahpinion",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=CzFFCSy1aro",
@@ -2698,13 +3553,13 @@
    "thumb": "https://i.ytimg.com/vi/CzFFCSy1aro/hqdefault.jpg",
    "video_id": "CzFFCSy1aro",
    "metrics": {
-    "views": 47174,
-    "likes": 307
+    "views": 52592,
+    "likes": 308
    },
    "id": "b37a92899aa5",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=0th1zYPzZ74",
@@ -2737,12 +3592,12 @@
    "thumb": "https://i.ytimg.com/vi/-5jIgaF5-rw/hqdefault.jpg",
    "video_id": "-5jIgaF5-rw",
    "metrics": {
-    "views": 134291
+    "views": 137826
    },
    "id": "84087b52a2d1",
    "person": "howardmarks",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.notboring.co/p/the-shape-of-cars-to-come",
@@ -2757,13 +3612,13 @@
    "thumb": null,
    "metrics": {
     "likes": 153,
-    "comments": 9,
+    "comments": 10,
     "shares": 8
    },
    "id": "60933fef51c8",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=yOIcPAn4iF0",
@@ -2776,13 +3631,13 @@
    "thumb": "https://i.ytimg.com/vi/yOIcPAn4iF0/hqdefault.jpg",
    "video_id": "yOIcPAn4iF0",
    "metrics": {
-    "views": 286681,
-    "likes": 5539
+    "views": 287579,
+    "likes": 5546
    },
    "id": "bbfaa81bdeb5",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://sv101.fireside.fm/278",
@@ -2799,7 +3654,7 @@
    "id": "6fb46d08b451",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=JtqP8AufO64",
@@ -2813,12 +3668,12 @@
    "thumb": "https://i.ytimg.com/vi/JtqP8AufO64/hqdefault.jpg",
    "video_id": "JtqP8AufO64",
    "metrics": {
-    "views": 3995578
+    "views": 4046187
    },
    "id": "72e8d2ba4f62",
    "person": "elonmusk",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=jlxQlZbDxGE",
@@ -2831,13 +3686,13 @@
    "thumb": "https://i.ytimg.com/vi/jlxQlZbDxGE/hqdefault.jpg",
    "video_id": "jlxQlZbDxGE",
    "metrics": {
-    "views": 248702,
-    "likes": 3967
+    "views": 249479,
+    "likes": 3972
    },
    "id": "eca678019d55",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=1F9aMrQKhA0",
@@ -2850,13 +3705,13 @@
    "thumb": "https://i.ytimg.com/vi/1F9aMrQKhA0/hqdefault.jpg",
    "video_id": "1F9aMrQKhA0",
    "metrics": {
-    "views": 34911,
-    "likes": 268
+    "views": 36932,
+    "likes": 273
    },
    "id": "814b55a9dd07",
    "person": "acquired",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/friedberg/status/2129782147296981228",
@@ -2892,7 +3747,7 @@
    "id": "e08d45c80366",
    "person": "acquired",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/a-requiem-for-bitcoin",
@@ -2906,14 +3761,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 532,
+    "likes": 533,
     "comments": 73,
     "shares": 55
    },
    "id": "36a7861c6692",
    "person": "noahpinion",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/hmarksofficial/status/2129603843830718791",
@@ -2951,7 +3806,7 @@
    "id": "d25e79bb8940",
    "person": "fupeng",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=fDcuSqbXvtM",
@@ -2984,12 +3839,12 @@
    "thumb": "https://i.ytimg.com/vi/fTAlWHI45oU/hqdefault.jpg",
    "video_id": "fTAlWHI45oU",
    "metrics": {
-    "views": 61526
+    "views": 62162
    },
    "id": "205d4f5ed460",
    "person": "balaji",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=6qamBMfMLTA",
@@ -3002,13 +3857,13 @@
    "thumb": "https://i.ytimg.com/vi/6qamBMfMLTA/hqdefault.jpg",
    "video_id": "6qamBMfMLTA",
    "metrics": {
-    "views": 200817,
-    "likes": 2445
+    "views": 201401,
+    "likes": 2446
    },
    "id": "8588c87ff850",
    "person": "cathiewood",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=JxMjFeuXS3w",
@@ -3060,12 +3915,12 @@
    "thumb": "https://i.ytimg.com/vi/FooIE_R_SHg/hqdefault.jpg",
    "video_id": "FooIE_R_SHg",
    "metrics": {
-    "views": 316412
+    "views": 321289
    },
    "id": "81145d88cd42",
    "person": "balaji",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
@@ -3086,7 +3941,7 @@
    "id": "82546d3f9ad1",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=y2IXZ1wqoPA",
@@ -3099,13 +3954,13 @@
    "thumb": "https://i.ytimg.com/vi/y2IXZ1wqoPA/hqdefault.jpg",
    "video_id": "y2IXZ1wqoPA",
    "metrics": {
-    "views": 190974,
-    "likes": 3647
+    "views": 191170,
+    "likes": 3649
    },
    "id": "f5645b00b7f6",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/ai-biosecurity-what-can-we-do",
@@ -3139,13 +3994,32 @@
    "thumb": "https://i.ytimg.com/vi/M9jLT8Q0dXM/hqdefault.jpg",
    "video_id": "M9jLT8Q0dXM",
    "metrics": {
-    "views": 89510,
-    "likes": 247
+    "views": 90033,
+    "likes": 249
    },
    "id": "0ee4aa11a364",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=p_HCDzpxzUI",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "Bill Ackman on Jensen Huang, Anthropic’s IPO, & Building A Modern-Day Berkshire | Compound Interest",
+   "author": "Semafor",
+   "published": "2026-12-03T21:51:30Z",
+   "published_approx": true,
+   "original": "Bill Ackman made his name tilting at boardrooms. Now he says he's done with proxy fights, and he saves his crusading for politics ...",
+   "thumb": "https://i.ytimg.com/vi/p_HCDzpxzUI/hqdefault.jpg",
+   "video_id": "p_HCDzpxzUI",
+   "metrics": {
+    "views": 98932
+   },
+   "id": "164ff0e15b3b",
+   "person": "ackman",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/hmarksofficial/status/2128515246222422412",
@@ -3200,7 +4074,7 @@
    "id": "2823125fd5d4",
    "person": "iltb",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=tra9r3Wsqzc",
@@ -3213,13 +4087,13 @@
    "thumb": "https://i.ytimg.com/vi/tra9r3Wsqzc/hqdefault.jpg",
    "video_id": "tra9r3Wsqzc",
    "metrics": {
-    "views": 365353,
-    "likes": 5792
+    "views": 365700,
+    "likes": 5795
    },
    "id": "cbe8299f6eb1",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=YRm4UuK-_tY",
@@ -3232,13 +4106,13 @@
    "thumb": "https://i.ytimg.com/vi/YRm4UuK-_tY/hqdefault.jpg",
    "video_id": "YRm4UuK-_tY",
    "metrics": {
-    "views": 28108,
-    "likes": 177
+    "views": 28517,
+    "likes": 180
    },
    "id": "620535ce2d9b",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://podcast.latepost.com/192",
@@ -3255,7 +4129,7 @@
    "id": "dbd3d73b8daf",
    "person": "latepost",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
@@ -3269,14 +4143,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 432,
+    "likes": 437,
     "comments": 101,
     "shares": 76
    },
    "id": "de23576704ff",
    "person": "dwarkesh",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/balajis/status/2128168902454919501",
@@ -3366,12 +4240,12 @@
    "thumb": "https://i.ytimg.com/vi/roIJnJxpKFc/hqdefault.jpg",
    "video_id": "roIJnJxpKFc",
    "metrics": {
-    "views": 3198
+    "views": 3284
    },
    "id": "47bcddabeaf0",
    "person": "liurun",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=oeSZJT2WISo",
@@ -3385,12 +4259,12 @@
    "thumb": "https://i.ytimg.com/vi/oeSZJT2WISo/hqdefault.jpg",
    "video_id": "oeSZJT2WISo",
    "metrics": {
-    "views": 78859
+    "views": 83343
    },
    "id": "0918ba9b85ee",
    "person": "ackman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=-c2zvob2TN0",
@@ -3404,12 +4278,12 @@
    "thumb": "https://i.ytimg.com/vi/-c2zvob2TN0/hqdefault.jpg",
    "video_id": "-c2zvob2TN0",
    "metrics": {
-    "views": 2486043
+    "views": 2509412
    },
    "id": "34ac9e1a0e24",
    "person": "elonmusk",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.notboring.co/p/my-essay-on-michael-levin-in-life",
@@ -3430,7 +4304,7 @@
    "id": "1c9a22c4810a",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=-ifUIGk7pv4",
@@ -3443,13 +4317,13 @@
    "thumb": "https://i.ytimg.com/vi/-ifUIGk7pv4/hqdefault.jpg",
    "video_id": "-ifUIGk7pv4",
    "metrics": {
-    "views": 135525,
-    "likes": 2847
+    "views": 135834,
+    "likes": 2848
    },
    "id": "8dbf994b0189",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=h7ZKR6F6FF4",
@@ -3468,7 +4342,7 @@
    "id": "1fe7c4af2864",
    "person": "wangyuquan",
    "fetched": "2026-12-16T01:38:35Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://sv101.fireside.fm/277",
@@ -3485,7 +4359,7 @@
    "id": "d9755726b2f7",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/lexfridman/status/2127898763914076406",
@@ -3536,13 +4410,13 @@
    "thumb": "https://i.ytimg.com/vi/69lmLakvDdE/hqdefault.jpg",
    "video_id": "69lmLakvDdE",
    "metrics": {
-    "views": 1254082,
-    "likes": 10609
+    "views": 1279223,
+    "likes": 10739
    },
    "id": "77b0cd1f7b0c",
    "person": "lexfridman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=wSgAQdWnWsw",
@@ -3593,13 +4467,13 @@
    "thumb": "https://i.ytimg.com/vi/rXnfPGhvcy4/hqdefault.jpg",
    "video_id": "rXnfPGhvcy4",
    "metrics": {
-    "views": 359,
+    "views": 361,
     "likes": 2
    },
    "id": "71ba4eeb4bcd",
    "person": "wangyuquan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://podcasts.apple.com/cn/podcast/159-%E5%AF%B9%E6%95%B0%E5%AD%A6%E5%AE%B6%E9%82%93%E7%85%9C%E7%9A%843%E5%B0%8F%E6%97%B6%E8%AE%BF%E8%B0%88-%E4%BD%A0%E4%BC%9A%E6%98%AF%E6%9C%80%E5%90%8E%E7%9A%84-%E7%BA%AF%E4%BA%BA%E7%B1%BB-%E8%8F%B2%E5%B0%94%E5%85%B9%E5%A5%96%E5%BE%97%E4%B8%BB%E5%90%97-%E6%88%91%E6%83%B3%E6%81%90%E6%80%95%E6%98%AF%E7%9A%84/id1634356920?i=1000804751542&uo=4",
@@ -3616,7 +4490,7 @@
    "id": "0c3e72e31dc2",
    "person": "zhangxiaojun",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ptwS_o3JcRg",
@@ -3629,13 +4503,13 @@
    "thumb": "https://i.ytimg.com/vi/ptwS_o3JcRg/hqdefault.jpg",
    "video_id": "ptwS_o3JcRg",
    "metrics": {
-    "views": 76714,
-    "likes": 497
+    "views": 76886,
+    "likes": 499
    },
    "id": "f25570462b28",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://sv101.fireside.fm/276",
@@ -3652,7 +4526,7 @@
    "id": "708e3c1fc12e",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://podcast.latepost.com/191",
@@ -3669,7 +4543,7 @@
    "id": "31622618f132",
    "person": "latepost",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/benthompson/status/2126809567665561909",
@@ -3720,13 +4594,13 @@
    "thumb": "https://i.ytimg.com/vi/1Ogy04Rv7Wg/hqdefault.jpg",
    "video_id": "1Ogy04Rv7Wg",
    "metrics": {
-    "views": 66225,
-    "likes": 429
+    "views": 66455,
+    "likes": 431
    },
    "id": "c43981ff6ef9",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://podcasts.apple.com/cn/podcast/%E4%BD%9B%E7%BB%8F%E5%80%92%E7%9D%80%E8%AF%BB-%E9%81%8D%E5%9C%B0%E6%98%AF%E9%9C%80%E6%B1%82-%E5%AF%B9%E8%B0%88-raphael-ai-%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%88%98%E5%B0%8F%E6%8E%92/id1700299886?i=1000804555596&uo=4",
@@ -3743,7 +4617,7 @@
    "id": "899d891e2168",
    "person": "42zhangjing",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
@@ -3757,14 +4631,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 191,
+    "likes": 193,
     "comments": 45,
     "shares": 16
    },
    "id": "ee98a806290f",
    "person": "dwarkesh",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-221",
@@ -3785,7 +4659,7 @@
    "id": "fed16a1b47a7",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://sv101.fireside.fm/275",
@@ -3802,7 +4676,7 @@
    "id": "cfc69e956e44",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/karpathy/status/2125779541952246039",
@@ -3854,12 +4728,12 @@
    "thumb": "https://i.ytimg.com/vi/zWeT91uH7LI/hqdefault.jpg",
    "video_id": "zWeT91uH7LI",
    "metrics": {
-    "views": 832188
+    "views": 833822
    },
    "id": "413d0a08fe04",
    "person": "elonmusk",
    "fetched": "2026-12-16T21:52:48Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=TYo20zW3MCo",
@@ -3872,13 +4746,13 @@
    "thumb": "https://i.ytimg.com/vi/TYo20zW3MCo/hqdefault.jpg",
    "video_id": "TYo20zW3MCo",
    "metrics": {
-    "views": 226347,
-    "likes": 2892
+    "views": 226843,
+    "likes": 2898
    },
    "id": "2e2cfd646ef8",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/balajis/status/2125469102856913176",
@@ -3911,12 +4785,12 @@
    "thumb": "https://i.ytimg.com/vi/J5EA7QeBm8k/hqdefault.jpg",
    "video_id": "J5EA7QeBm8k",
    "metrics": {
-    "views": 322417
+    "views": 323469
    },
    "id": "abd7196d66a9",
    "person": "samaltman",
    "fetched": "2026-12-16T01:42:49Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=X5FuYnLtB6k",
@@ -3930,12 +4804,12 @@
    "thumb": "https://i.ytimg.com/vi/X5FuYnLtB6k/hqdefault.jpg",
    "video_id": "X5FuYnLtB6k",
    "metrics": {
-    "views": 122413
+    "views": 122818
    },
    "id": "f94c68f82649",
    "person": "raydalio",
    "fetched": "2026-12-16T01:42:49Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=A0_96AM9_xM",
@@ -3967,13 +4841,13 @@
    "thumb": "https://i.ytimg.com/vi/5VId1hm6vFc/hqdefault.jpg",
    "video_id": "5VId1hm6vFc",
    "metrics": {
-    "views": 14613,
+    "views": 14629,
     "likes": 169
    },
    "id": "6ff05d1dc43e",
    "person": "fupeng",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
@@ -3986,13 +4860,32 @@
    "thumb": "https://i.ytimg.com/vi/v1X9Fqs5a14/hqdefault.jpg",
    "video_id": "v1X9Fqs5a14",
    "metrics": {
-    "views": 452567,
-    "likes": 3170
+    "views": 454778,
+    "likes": 3183
    },
    "id": "929bcf1b47ab",
    "person": "lexfridman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ql1o4IVyElU",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "2026年付鹏|最新观点：判断“台风”是否结束先要看懂这四层链路   #付鹏 #付鹏的财经世界 #金融 #投資 #宏观经济",
+   "author": "付鹏的财经世界",
+   "published": "2026-11-17T21:51:00Z",
+   "published_approx": true,
+   "original": "【视频简介| 核心看点】 本期视频付鹏老师主要讲了当前宏观层面台风仍在，利率上行、债市呈现熊平格局，中观产业链已出现预期 ...",
+   "thumb": "https://i.ytimg.com/vi/ql1o4IVyElU/hqdefault.jpg",
+   "video_id": "ql1o4IVyElU",
+   "metrics": {
+    "views": 3534
+   },
+   "id": "ea7600026990",
+   "person": "fupeng",
+   "fetched": "2026-12-17T21:50:56Z",
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=0HMwR5raGew",
@@ -4006,12 +4899,12 @@
    "thumb": "https://i.ytimg.com/vi/0HMwR5raGew/hqdefault.jpg",
    "video_id": "0HMwR5raGew",
    "metrics": {
-    "views": 5692
+    "views": 5702
    },
    "id": "8708b0945786",
    "person": "danbin",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=wZ6MKdfyO54",
@@ -4025,12 +4918,12 @@
    "thumb": "https://i.ytimg.com/vi/wZ6MKdfyO54/hqdefault.jpg",
    "video_id": "wZ6MKdfyO54",
    "metrics": {
-    "views": 14792
+    "views": 14811
    },
    "id": "2596247958d6",
    "person": "guanqingyou",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=UzAz4gBwKRM",
@@ -4044,12 +4937,12 @@
    "thumb": "https://i.ytimg.com/vi/UzAz4gBwKRM/hqdefault.jpg",
    "video_id": "UzAz4gBwKRM",
    "metrics": {
-    "views": 9770
+    "views": 9775
    },
    "id": "695fd4a7081c",
    "person": "guanqingyou",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=-9XQMHhpypc",
@@ -4063,12 +4956,12 @@
    "thumb": "https://i.ytimg.com/vi/-9XQMHhpypc/hqdefault.jpg",
    "video_id": "-9XQMHhpypc",
    "metrics": {
-    "views": 155422
+    "views": 155880
    },
    "id": "06d4eb8b46b9",
    "person": "andreessen",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=iMsUcCYNKqY",
@@ -4101,12 +4994,12 @@
    "thumb": "https://i.ytimg.com/vi/TjPPIf-M6KE/hqdefault.jpg",
    "video_id": "TjPPIf-M6KE",
    "metrics": {
-    "views": 5129604
+    "views": 5149358
    },
    "id": "566acb7821ee",
    "person": "samaltman",
    "fetched": "2026-12-16T01:42:49Z",
-   "metrics_updated": "2026-12-16T15:50:13Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://rss.art19.com/episodes/98241ea9-4698-417b-b050-097717ab93a7.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c",
@@ -4123,7 +5016,7 @@
    "id": "b6cd1c493aaa",
    "person": "howardmarks",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://x.com/karpathy/status/2119114537442189652",
@@ -4156,12 +5049,12 @@
    "thumb": "https://i.ytimg.com/vi/u0orXp4i5ng/hqdefault.jpg",
    "video_id": "u0orXp4i5ng",
    "metrics": {
-    "views": 78440
+    "views": 78671
    },
    "id": "6e646c313025",
    "person": "lilu",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=7V6IYgpHtHM",
@@ -4175,12 +5068,12 @@
    "thumb": "https://i.ytimg.com/vi/7V6IYgpHtHM/hqdefault.jpg",
    "video_id": "7V6IYgpHtHM",
    "metrics": {
-    "views": 9586
+    "views": 9597
    },
    "id": "63f3a3d49949",
    "person": "danbin",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=3tiRgaVXDBA",
@@ -4194,12 +5087,12 @@
    "thumb": "https://i.ytimg.com/vi/3tiRgaVXDBA/hqdefault.jpg",
    "video_id": "3tiRgaVXDBA",
    "metrics": {
-    "views": 130391
+    "views": 130523
    },
    "id": "3f869d647bdc",
    "person": "gaoshanwen",
    "fetched": "2026-12-16T15:50:13Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=m0i8KrXzsYs",
@@ -4213,12 +5106,12 @@
    "thumb": "https://i.ytimg.com/vi/m0i8KrXzsYs/hqdefault.jpg",
    "video_id": "m0i8KrXzsYs",
    "metrics": {
-    "views": 1572
+    "views": 1575
    },
    "id": "d4cba0e3d11c",
    "person": "gaoshanwen",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-16T21:52:48Z"
+   "metrics_updated": "2026-12-17T21:50:56Z"
   }
  ]
 }
