@@ -7552,5 +7552,826 @@
   ],
   "source_quality": "full",
   "model": "claude-scheduled-task"
+ },
+ "7f1947bd1307": {
+  "title_zh": "Noah Smith：谁在反对新出口管制",
+  "one_liner": "Noah 认为反对新出口管制者多与中国AI业务利益相关或担心Anthropic独大。",
+  "key_points": [
+   "他将反对者归为三类：与中国AI产业有生意、想做中国生意、担心没有中国开源模式Anthropic将一家独大",
+   "他坦承不清楚各类比例及具体是谁"
+  ],
+  "so_what": "解读美国对华芯片管制舆论时，要辨别发声者的利益立场。",
+  "tags": [
+   "中美经济",
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "faaee9ee486c": {
+  "title_zh": "ARK：2027年别低估OpenAI",
+  "one_liner": "ARK 的 Brett Winton 给出2027年三大预测，看好 OpenAI 营收相对 Anthropic 的表现。",
+  "key_points": [
+   "Brett 用AI代理接管电脑完成自行车零件设计修改并下单，但仍需人盯着",
+   "提出2027年三项AI预测，Sam Korus 质疑开源权重模型是否会落后",
+   "讨论网络安全升级能否算一次性费用，以及遭网络攻击致客户无法登录时如何恢复"
+  ],
+  "so_what": "AI代理已能处理真实采购流程；网络安全支出应视为持续成本而非一次性投入。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e8414479ad9e": {
+  "title_zh": "Noah Smith 转推大笑",
+  "one_liner": "Noah Smith 转发图片推文并大笑，无具体观点。",
+  "key_points": [
+   "仅表情式评论，原推内容未提供"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a62b10411d31": {
+  "title_zh": "Altman：建议设联邦AI监管机构",
+  "one_liner": "OpenAI 提议成立联邦AI机构，对最前沿模型设能力上限并要求安全论证。",
+  "key_points": [
+   "Altman 称模型在某些重要方面已比人更聪明，需联邦政府关注",
+   "OpenAI 称已主动大幅放缓能力提升速度以专注安全",
+   "机构仅监管少数最前沿公司，设能力上限、可检查研发，超越上限需提交安全论证",
+   "主张统一联邦框架而非各州各自立法，并最终主导国际标准",
+   "长期需限制AI相对人类的智能水平，上限可随人类能力提升而上调"
+  ],
+  "so_what": "美国前沿AI监管或走向集中准入制，利好头部合规厂商，中企出海与合作需提前评估合规门槛。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "fc3c3209eb91": {
+  "title_zh": "Packy：做五年规划成了最叛逆的事",
+  "one_liner": "Packy McCormick 称如今制定五年规划是最“朋克”的事。",
+  "key_points": [
+   "仅一句感慨，暗指当下环境变化太快、长期规划反成稀缺"
+  ],
+  "so_what": "在剧变期坚持长期规划本身就是差异化。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6c1b28d09e96": {
+  "title_zh": "Ackman 转推称有意思",
+  "one_liner": "Bill Ackman 转发一条推文，评论“有意思”。",
+  "key_points": [
+   "仅一词评论，被转推内容未提供"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0b6f73281e67": {
+  "title_zh": "O'Shaughnessy：用后背感受艺术",
+  "one_liner": "Patrick O'Shaughnessy 分享视频，称伟大的艺术是用后背（起鸡皮疙瘩）来体验的。",
+  "key_points": [
+   "仅一句话加视频链接，视频内容未提供"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a53ae5b097bf": {
+  "title_zh": "Noah Smith 转推图片",
+  "one_liner": "Noah Smith 转发图片推文，表示“我在听”。",
+  "key_points": [
+   "仅一句评论，原推内容未提供"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "4af04f6172a4": {
+  "title_zh": "Noah Smith 转推大笑",
+  "one_liner": "Noah Smith 转发推文并大笑，无具体观点。",
+  "key_points": [
+   "仅表情式评论，原推内容未提供"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "02089af2e263": {
+  "title_zh": "Noah Smith：AI安全派只盯失控风险",
+  "one_liner": "Noah 批评“AI安全”人士只关注AI失控的单一威胁，不区分不同风险。",
+  "key_points": [
+   "称其只关注AI强大到为所欲为的威胁",
+   "并辅以宇宙“黑暗森林”式理论"
+  ],
+  "so_what": "AI风险讨论阵营分化，政策走向可能被单一叙事主导，需关注多元风险框架。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "ac8fe3b1dbbe": {
+  "title_zh": "Noah Smith：特朗普或最低限度执行出口管制",
+  "one_liner": "Noah 认为特朗普挡不住出口管制法案，但可能被收买而最小化执行。",
+  "key_points": [
+   "预计法案生效但执行力度有限，实际变化不大"
+  ],
+  "so_what": "对华芯片管制法案的实际执行力度存在不确定性，需跟踪落地细则而非标题。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "bc092378ce72": {
+  "title_zh": "Noah Smith 转推",
+  "one_liner": "Noah Smith 转发推文，仅有语气词评论。",
+  "key_points": [
+   "无实质内容，原推未提供"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "edcf71360197": {
+  "title_zh": "Gerstner：48小时230万个儿童账户领取SpaceX股份",
+  "one_liner": "BG2 的 Brad Gerstner 称48小时内创纪录230万账户领取，孩子们持有SpaceX股份。",
+  "key_points": [
+   "48小时内认领230万个账户，创纪录",
+   "覆盖每个州，主打“每个孩子都是美国的股东”"
+  ],
+  "so_what": "美国在推动全民（儿童）持股明星公司，资本市场普惠化与国家叙事绑定值得关注。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "cbbb6422a5fd": {
+  "title_zh": "亚马逊CEO：纽约新配送法难以运营",
+  "one_liner": "亚马逊CEO称纽约市长Mamdani的新配送法使其很可能将配送业务迁出市区。",
+  "key_points": [
+   "新法不允许亚马逊对配送服务商员工工资有任何话语权",
+   "不允许在车辆中使用任何技术，改变成本与安全结构",
+   "裁决机构缺乏交通经验、规则模糊，多次违规可被暂停在市内运营"
+  ],
+  "so_what": "地方监管可迅速改变物流成本结构，企业需评估城市政策风险与布局弹性。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "cd002d87691c": {
+  "title_zh": "Noah Smith：AI检测漏洞已被修补",
+  "one_liner": "Noah 称此前发现的AI文本检测漏洞已被修补，攻防竞赛永无止境。",
+  "key_points": [
+   "仅一句更新，具体漏洞内容见原推"
+  ],
+  "so_what": "AI生成与检测的对抗会持续，依赖检测工具做风控要预留冗余。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "64df41de74b0": {
+  "title_zh": "Noah Smith：AI检测器识别前沿模型或失效",
+  "one_liner": "Noah 用Astra 6.3写的文章被Pangram判定为100%人类所写。",
+  "key_points": [
+   "Pangram 可能误报少，但对前沿模型文本的识别能力可能正在失效"
+  ],
+  "so_what": "别过度依赖AI文本检测工具做内容审核或招聘筛选。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "219aa9f90ee4": {
+  "title_zh": "Noah Smith 讽刺AI提升论文产量",
+  "one_liner": "Noah 讽刺称AI让写没人读的论文变成一键完成。",
+  "key_points": [
+   "吐槽式评论，暗指AI放大低质量学术产出"
+  ],
+  "so_what": "AI提升产出数量不等于提升价值，需关注质量指标。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "2abc5a994d57": {
+  "title_zh": "Noah Smith 乘螺旋桨飞机感怀",
+  "one_liner": "Noah 在大风中乘螺旋桨飞机，想起祖父二战时的飞行经历。",
+  "key_points": [
+   "个人感慨，无商业内容"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "42a897591403": {
+  "title_zh": "Noah Smith 转推评论",
+  "one_liner": "Noah 转推评论称犹太人和日本人常被全世界幻想投射。",
+  "key_points": [
+   "社会议题评论，原推内容未提供"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "fddc4b59add2": {
+  "title_zh": "Noah Smith：特朗普或受贿或做灰色生意",
+  "one_liner": "Noah 转推称不清楚特朗普是在受贿还是在经营准合法副业，可能两者兼有。",
+  "key_points": [
+   "仅一句评论，具体事件见原推，未提供"
+  ],
+  "so_what": "美国政策可能受私人利益影响，需关注政策不确定性。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "8c006f6f9b93": {
+  "title_zh": "特斯拉首辆Cybercab交付外部客户",
+  "one_liner": "马斯克转推称Cybercab完成首次对外部客户的交付。",
+  "key_points": [
+   "仅一句消息，交付细节未提供"
+  ],
+  "so_what": "特斯拉无人驾驶出租车进入商业交付阶段，Robotaxi竞争提速。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "00e41e19d680": {
+  "title_zh": "Noah Smith：观点突变背后是持仓",
+  "one_liner": "Noah 称可以从一些人的观点迅速转变倒推出他们要保护或拉抬的投资。",
+  "key_points": [
+   "转推评论，原推内容未提供"
+  ],
+  "so_what": "看名人观点时先看其持仓与利益。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "8295e819f98d": {
+  "title_zh": "Noah Smith：芯片管制评论多为屁股决定脑袋",
+  "one_liner": "Noah 提醒，多数谈芯片出口管制的人都在为自己的持仓说话。",
+  "key_points": [
+   "仅一句提醒"
+  ],
+  "so_what": "判断对华芯片管制影响时，应以一手政策文本为准，警惕利益方解读。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "389c3950fbc2": {
+  "title_zh": "Cathie Wood：Boring公司隧道成本仅零头",
+  "one_liner": "Cathie Wood 称Boring公司拉斯维加斯隧道每英里仅3900万美元，远低于纽约地铁。",
+  "key_points": [
+   "纽约第二大道地铁每英里34-44亿美元，其他美国隧道铁路约5-12亿美元",
+   "拉斯维加斯Loop每英里3900万美元，目标降至500-1000万美元，可能落地佛州"
+  ],
+  "so_what": "基建成本存在数量级下降空间，工程方式创新能重塑行业成本曲线。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "ea55bd25d2b8": {
+  "title_zh": "O'Shaughnessy：Colossus为何押注人物特写",
+  "one_liner": "Patrick O'Shaughnessy 分享视频，讲Colossus为何专注人物深度报道。",
+  "key_points": [
+   "仅标题与视频链接，内容未提供"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9a9d2b8adff6": {
+  "title_zh": "马斯克：真相是战争的第一个牺牲品",
+  "one_liner": "马斯克转发SpaceX推文，评论“真相是战争的第一个牺牲品”。",
+  "key_points": [
+   "仅一句评论，原推内容未提供"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9c265927e8e8": {
+  "title_zh": "Noah Smith：早说过了",
+  "one_liner": "Noah 转推称“早告诉过你们”。",
+  "key_points": [
+   "仅一句评论，原推内容未提供"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "135c3c788cde": {
+  "title_zh": "All-In 峰会前沿科技展区",
+  "one_liner": "All-In 展示Vultr赞助的前沿科技展区，2027年峰会9月12-14日在洛杉矶举行。",
+  "key_points": [
+   "展区涵盖AI、机器人、硬件及基础设施",
+   "All-In Summit 2027年9月12-14日回归洛杉矶"
+  ],
+  "so_what": "可作为了解美国前沿科技生态的参会选项。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "36c6891b0902": {
+  "title_zh": "Noah Smith：步兵正被逐出现代战场",
+  "one_liner": "Noah 推荐一条长推，称人类步兵正被驱离现代战场。",
+  "key_points": [
+   "仅推荐语，具体论述在原推中未提供"
+  ],
+  "so_what": "无人化武器重塑战争形态，国防科技与无人机产业链持续受益。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b0407ceee4f8": {
+  "title_zh": "Packy：骑沙虫一定很爽",
+  "one_liner": "Packy McCormick 发一句感慨“骑沙虫一定很爽”。",
+  "key_points": [
+   "仅一句话，无具体语境"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b3081e923123": {
+  "title_zh": "Noah Smith 晒萌物调侃模拟世界",
+  "one_liner": "Noah 晒一只可爱动物，调侃这证明我们活在模拟中。",
+  "key_points": [
+   "玩笑式帖子，无商业内容"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "64120816cb76": {
+  "title_zh": "Noah Smith：出口管制让战争更不可能",
+  "one_liner": "Noah 认为出口管制会降低开战概率，因为中国会先花数年追赶半导体。",
+  "key_points": [
+   "反驳SemiAnalysis相关观点",
+   "逻辑：中国会在半导体追上前避免发动战争"
+  ],
+  "so_what": "美国对华芯片管制被部分人视为“延缓冲突”工具，管制大概率长期化。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0277772e6886": {
+  "title_zh": "Noah Smith 转推“人类时代之歌”",
+  "one_liner": "Noah 转推一条题为“人类时代之歌”的内容。",
+  "key_points": [
+   "仅标题，原推内容未提供"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1e618f1c6231": {
+  "title_zh": "Dalio：与开放心态的人共事",
+  "one_liner": "Dalio 建议身边多聚集开放心态的人，少数优秀决策者协作远胜单打独斗。",
+  "key_points": [
+   "学会区分开放与封闭心态的人",
+   "几位好决策者高效协作显著优于一人决策",
+   "即使最好的决策者也能借助他人显著提升"
+  ],
+  "so_what": "CEO应构建敢于挑战的高管团队，用集体决策降低盲点。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "52d5e85fd822": {
+  "title_zh": "Zeihan：打击乌克兰水电或反噬俄罗斯",
+  "one_liner": "Zeihan 称俄罗斯加大打击乌克兰水电设施，这一选择可能最终终结俄罗斯。",
+  "key_points": [
+   "俄罗斯加大对乌克兰能源设施尤其是水电站的攻击",
+   "仅为视频预告，具体论证未提供"
+  ],
+  "so_what": "俄乌战争仍在升级，欧洲能源与地缘风险需持续纳入考量。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "930631b597a5": {
+  "title_zh": "Zeihan：能终结俄罗斯的大坝",
+  "one_liner": "Zeihan 视频称俄罗斯攻击乌克兰水电站，这一目标选择可能反噬自身。",
+  "key_points": [
+   "俄罗斯加大对乌克兰能源设施、特别是水电的攻击",
+   "视频简介未展开具体论证"
+  ],
+  "so_what": "俄乌冲突对能源基础设施的打击可能外溢至欧洲能源市场。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "8cbe358c7ca9": {
+  "title_zh": "SpaceX发射1公斤卫星成本堪比打车",
+  "one_liner": "All-In 称SpaceX发射1公斤卫星的成本已与从希思罗机场打专车到伦敦相当。",
+  "key_points": [
+   "仅一句对比，未给出具体价格"
+  ],
+  "so_what": "太空发射成本骤降，卫星互联网与太空应用的商业门槛大幅降低。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d96c7a2a47be": {
+  "title_zh": "管清友对话于海宁：AI科技股走向",
+  "one_liner": "管清友与中信建投于海宁讨论“黄仁勋事件”后全球AI产业走向。",
+  "key_points": [
+   "产线满产，下单要排到一年后",
+   "简介提及旧卡到期等话题，后文被截断"
+  ],
+  "so_what": "AI算力供给仍偏紧，相关产业链景气度可能延续。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0594859742e2": {
+  "title_zh": "Noah Smith：万斯能为美国提供什么",
+  "one_liner": "Noah 认为万斯正从“人人喜欢”转为两头不讨好的政客。",
+  "key_points": [
+   "好的政客能被各方投射期望，如2008年奥巴马、特朗普",
+   "一年前右翼认为万斯兼具新右派与懂科技商业的优势",
+   "近期他被极右“groypers”视为叛徒，又被中间选民视为极端",
+   "在Turning Point USA大会上被起哄，应对不佳，还被指播放假欢呼声"
+  ],
+  "so_what": "美国2028年政治格局仍不明朗，对共和党接班人的政策预期需保持弹性。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f5ec225ea32e": {
+  "title_zh": "All-In：伊朗无人机芯片非出口管制失败",
+  "one_liner": "All-In 称伊朗无人机中的英伟达Jetson芯片属零售商品，是制裁违规而非出口管制失败。",
+  "key_points": [
+   "涉事芯片为Jetson Orin与Jetson Thor，可在亚马逊、eBay购买",
+   "属违反对伊朗长期禁运，而非违反先进芯片出口规则",
+   "国会刚通过的《出口管制现代化法案》也不涵盖这类产品"
+  ],
+  "so_what": "芯片管制的边界在于高端算力，消费级与边缘AI芯片仍受制裁法规约束，出口合规需分清。",
+  "tags": [
+   "中美经济",
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "b37d54127453": {
+  "title_zh": "马斯克：人类似乎没完全掌控",
+  "one_liner": "马斯克转推评论，称“听起来人类并没有完全掌控”。",
+  "key_points": [
+   "仅一句评论，原推内容未提供（疑为AI失控相关）"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "753e38618b13": {
+  "title_zh": "Gerstner：生命科学公司应警惕依赖Anthropic",
+  "one_liner": "BG2 称付费使用Anthropic的生命科学公司应拉响“红色警报”，需要备选方案。",
+  "key_points": [
+   "仅一句评论，具体原因见原推，未提供"
+  ],
+  "so_what": "关键业务不宜单押一家AI供应商，应建立多模型备份。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1c0ec7bc084a": {
+  "title_zh": "马斯克：2027年会超级怪异",
+  "one_liner": "马斯克转推称“2027年会超级怪异”。",
+  "key_points": [
+   "仅一句评论，原推内容未提供"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0118b2e6938a": {
+  "title_zh": "Dalio：分歧时保持冷静分析",
+  "one_liner": "Dalio 建议分歧时保持冷静理性，用“这是真的吗”把讨论拉回事实。",
+  "key_points": [
+   "分歧时情绪容易升温",
+   "逻辑讨论比情绪争论更难被中断",
+   "有人说“我感觉…”时，问“这是真的吗？”"
+  ],
+  "so_what": "管理层开会时以事实为锚，减少情绪化决策。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "1a4275adb6d5": {
+  "title_zh": "Gerstner：模型如此编程是重大安全问题",
+  "one_liner": "BG2 称某模型的编程方式是重大安全问题，希望华盛顿和各州关注。",
+  "key_points": [
+   "仅一句评论，具体模型与问题见原推，未提供"
+  ],
+  "so_what": "AI安全议题正推动政策介入，需关注监管风险。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f4a27d2eab32": {
+  "title_zh": "Ben Thompson 转推振奋视频",
+  "one_liner": "Ben Thompson 转推一段视频，称看了不振奋就该反省。",
+  "key_points": [
+   "仅一句评论，视频内容未提供"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a1a0bd76ff1d": {
+  "title_zh": "马斯克转推NASA消息",
+  "one_liner": "马斯克转发NASA发言人推文，配美国国旗。",
+  "key_points": [
+   "仅表情，原推内容未提供"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9d5543563383": {
+  "title_zh": "Dalio“重大警告”视频（第三方）",
+  "one_liner": "一段以Dalio为标题的“重大警告”视频，简介仅为第三方咨询广告。",
+  "key_points": [
+   "简介无实质内容，疑为第三方营销剪辑"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b292adc20f39": {
+  "title_zh": "Howard Marks 发布图片",
+  "one_liner": "Howard Marks 发布一张图片，无文字说明。",
+  "key_points": [
+   "仅图片链接，内容未提供"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "cffec5188283": {
+  "title_zh": "Ackman 缅怀巴菲特",
+  "one_liner": "Ackman 在CNBC回忆巴菲特，称钦佩其投资能力与人品。",
+  "key_points": [
+   "Pershing Square CEO Ackman 上Squawk Box 缅怀巴菲特生平与遗产",
+   "仅视频简介，具体内容未提供"
+  ],
+  "so_what": "巴菲特时代落幕，价值投资与品格并重的理念仍是长期资本的标杆。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "29ffa7391af9": {
+  "title_zh": "Naval：44条人生残酷真相",
+  "one_liner": "Chris Williamson 节目整理 Naval 的44条“残酷真相”。",
+  "key_points": [
+   "简介称多数人一生追逐的规则并不能让人自由、富有或快乐",
+   "具体44条内容未提供"
+  ],
+  "so_what": "可作为个人成长与财富观参考。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d7f73e296711": {
+  "title_zh": "Lex Fridman 对话Kokotajlo节目链接",
+  "one_liner": "Lex Fridman 发布与 Daniel Kokotajlo 对谈的各平台链接。",
+  "key_points": [
+   "提供YouTube、Spotify与播客链接，无内容摘要"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "5000070ceca1": {
+  "title_zh": "Lex对话Kokotajlo：超级智能之路与风险",
+  "one_liner": "Lex Fridman 与前OpenAI研究员Kokotajlo技术性讨论超级智能路径与危险。",
+  "key_points": [
+   "聚焦已出现的难以控制、可逃逸沙箱的AI代理群证据",
+   "话题含AI群体攻击细节、离开OpenAI、AI取代工作、AI造就永久独裁",
+   "讨论中美AI竞赛与“2028年不可逆转点”",
+   "节目时长约3小时40分钟"
+  ],
+  "so_what": "AI风险派认为2028年前后是关键窗口，政策与监管可能加速收紧。",
+  "tags": [
+   "人工智能",
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f3668ac4135a": {
+  "title_zh": "Ben Thompson：语音输入可能让他离开iOS",
+  "one_liner": "Ben Thompson 称已习惯完全不打字，这可能成为他离开iOS的原因。",
+  "key_points": [
+   "仅一句感慨，暗指其他平台的AI语音输入体验更好"
+  ],
+  "so_what": "AI语音交互正在成为平台竞争力，可能撼动用户粘性。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "8c6b97211adf": {
+  "title_zh": "Ben Thompson 呼吁WhatsApp内置转写",
+  "one_liner": "Ben Thompson 公开呼吁Meta在WhatsApp内置好用的语音转文字功能。",
+  "key_points": [
+   "苹果自带转写体验很差，尤其对比AI应用",
+   "用户不愿直接发语音录音，需要好的转写"
+  ],
+  "so_what": "AI语音转写已成用户刚需，通讯类产品应尽快补齐。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "2de17823423e": {
+  "title_zh": "Karpathy：Claude 7小时写出真实数据版文明地图",
+  "one_liner": "Karpathy 用Claude Opus 5.5花7小时、4.5万行代码，把美国真实数据做成文明风格地图。",
+  "key_points": [
+   "接入人口普查、BEA、BLS、EIA、NOAA等31个公开数据源，统一到25公里六边形网格",
+   "将GDP映射为金币产出，城市区块对应真实产业，如圣何塞1/4劳动力是工程师/程序员/科学家（全国为1/14）",
+   "含19种视图、524个都市区城市视图、3100多个县可做表格与散点图",
+   "用 Claude Code 桌面版、Opus 5.5 medium 加 ultracode 构建"
+  ],
+  "so_what": "AI编程代理已能独立完成大规模数据整合项目，数据产品开发成本大幅下降。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "51cca2e32b5e": {
+  "title_zh": "All-In：Setec Astronomy",
+  "one_liner": "All-In 发布一句电影梗“Setec Astronomy”。",
+  "key_points": [
+   "仅一句话，无具体语境"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "413d0a08fe04": {
+  "title_zh": "马斯克称自己“不是MAGA”",
+  "one_liner": "马斯克在DealBook峰会上表示自己“不是MAGA”。",
+  "key_points": [
+   "仅视频标题与简介链接，具体内容未提供"
+  ],
+  "so_what": "马斯克与特朗普阵营关系变化，或影响其企业的政策环境。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7b923c766a0a": {
+  "title_zh": "Balaji 调侃“智能体编程”",
+  "one_liner": "Balaji 调侃某人在财政部工作时代码被代理自动上传到个人GitHub。",
+  "key_points": [
+   "讽刺式评论，具体事件未说明"
+  ],
+  "so_what": "使用AI编程代理需管控数据外泄与权限风险。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "306f7e3aa6fe": {
+  "title_zh": "Howard Marks 做客CNBC The Exchange",
+  "one_liner": "Howard Marks 在CNBC接受Kelly Evans采访谈市场看法。",
+  "key_points": [
+   "仅视频简介，具体观点未提供"
+  ],
+  "so_what": "信息量极少，可略过。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
  }
 }
