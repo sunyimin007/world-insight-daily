@@ -3253,5 +3253,4304 @@
   ],
   "source_quality": "partial",
   "model": "claude-scheduled-task"
+ },
+ "6a71c882a5d5": {
+  "title_zh": "启蒙总会过头：自由主义周期论",
+  "one_liner": "Noah Smith认为自由主义每次大胜后都会过度扩张，随后进入退守期，下个时代或是威权上升期。",
+  "key_points": [
+   "三十年战争后自由主义开创现代性，法国大革命过头后守势约150年",
+   "1870-1940年技术高速进步与威权崛起并存，二战后自由主义再胜，新启蒙持续约70年",
+   "2010年代战后自由主义再次过头，分裂为极端与保守方向",
+   "他追问：下一时代是否像1870-1940那样，技术增长与威权扩张同行"
+  ],
+  "so_what": "若进入'技术快进+威权上升'周期，出海企业要把地缘与政策风险纳入长期规划，而非只看技术红利。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "d390bb5af32b": {
+  "title_zh": "AI写作差，却能把文章讲清",
+  "one_liner": "Dwarkesh Patel坦言：AI写作很差，但几乎所有读物让LLM解释后都更清楚。",
+  "key_points": [
+   "他认为AI不擅长写作",
+   "但几乎所有阅读材料，让LLM解释后都更清晰易懂"
+  ],
+  "so_what": "把大模型用作'解释器'而非'写作者'，是提升团队学习与信息消化效率的现实用法。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "37df0e9d0da5": {
+  "title_zh": "写作第一原则：先让我在乎",
+  "one_liner": "Dwarkesh推荐gwern的写作建议'先让我在乎'：第一句就要亮出核心悖论或洞见。",
+  "key_points": [
+   "他审稿最常问朋友的一句话：'你的观点到底是什么？'",
+   "第一句写清核心悖论，不只是吸引读者，更让作者自己明白要证明什么",
+   "找到正确的第一句后，往往要推翻整篇草稿重写"
+  ],
+  "so_what": "管理者写备忘、汇报和融资材料同理：先把核心结论写成一句话，写不出来说明还没想清楚。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "a15b5ea49c47": {
+  "title_zh": "持股Anthropic却更爱聊GPT",
+  "one_liner": "Noah Smith自称持有Anthropic股票、希望其赢下AI竞赛，但聊天更喜欢用GPT。",
+  "key_points": [
+   "他持有Anthropic股票，与Dario等人私交不错",
+   "但他一直更喜欢与GPT对话，而不是Claude"
+  ],
+  "so_what": "模型选择高度主观，企业选型应让一线员工按场景实测，而不是只看厂商口碑或投资关系。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "c33088eb15cf": {
+  "title_zh": "All-In转发节目片段",
+  "one_liner": "All-In Podcast转发了一条节目接听来电的推文，无更多内容。",
+  "key_points": [
+   "仅为转发链接，原文无实质信息"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "425bb665c204": {
+  "title_zh": "怀念旧互联网实为怀念幻想",
+  "one_liner": "Noah Smith认为怀念旧互联网，本质是怀念'人人都有有趣的话可说'的理想。",
+  "key_points": [
+   "旧互联网的理想：给每个人发声工具，大家都会说出有意思的话",
+   "现实是大多数人想说的只是辱骂"
+  ],
+  "so_what": "做内容和社区产品不能假设用户天然产出优质内容，治理与筛选机制本身就是核心竞争力。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "80a302708ac8": {
+  "title_zh": "All-In峰会2027团购报名",
+  "one_liner": "All-In宣传2027年峰会，10人以上团队年底前报名可享专属权益，会场回到洛杉矶。",
+  "key_points": [
+   "All-In Summit 2027将回到洛杉矶举办",
+   "10人及以上团队在年底前申请可获专属权益"
+  ],
+  "so_what": "想近距离接触硅谷投资圈的中国企业，可考虑组团参会，借机建立一手人脉。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "270dfadaef7e": {
+  "title_zh": "Stratechery周报：AI无处不在",
+  "one_liner": "Ben Thompson认为新范式是'一个AI、多个设备'；开源模型用量占78%但闭源拿走近3/4支出。",
+  "key_points": [
+   "Thompson认为手机将只是众多设备之一，他要的是'AI无处不在'",
+   "OpenAI发布语音操控电脑界面Skydive；Anthropic发布iOS/macOS主屏交互组件Claude Widgets，Thompson认为后者更具战略意义，也让苹果难堪",
+   "OpenRouter年报（3.1千万亿token、2090亿次请求）：2026年开源权重模型占78% token用量，闭源模型仍占近四分之三支出，闭源支出1月至11月中增长近6倍",
+   "本周还有对亚马逊CEO Andy Jassy的专访，谈AWS、AI投资与代理式电商"
+  ],
+  "so_what": "低价模型扩大应用面、前沿模型收割高价值难题：企业AI预算应'便宜模型跑量+顶级模型攻坚'双轨配置。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "a5251d7ea2e5": {
+  "title_zh": "Noah Smith转发：观点很好",
+  "one_liner": "Noah Smith转发经济学者Ben Moll的推文并称'观点很好'，原文无具体内容。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "909e7708f957": {
+  "title_zh": "像对待狗一样对待软件",
+  "one_liner": "BG2转发：起草各州AI立法的人提出'像对待狗一样对待你的软件'的监管思路。",
+  "key_points": [
+   "引语来自实际在起草美国各州AI立法的人",
+   "核心比喻：像对待狗一样对待软件（暗示主人对其行为负责）"
+  ],
+  "so_what": "美国州级AI立法可能走向'部署者担责'，在美提供AI产品的企业需提前设计责任与合规框架。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "c8a91c7e5388": {
+  "title_zh": "Noah Smith：科学黄金时代",
+  "one_liner": "Noah Smith转发一条推文并感叹'科学的黄金时代！'，原文无具体内容。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "02f878df4f30": {
+  "title_zh": "德国放行一宗收购是大错",
+  "one_liner": "Noah Smith批评德国当年放行某项收购很愚蠢，认为德国集体决策能力差。",
+  "key_points": [
+   "他认为德国允许该收购非常愚蠢，当时已有很多人反对",
+   "归因于德国'不擅长集体决策'",
+   "具体收购对象需看所转发原推"
+  ],
+  "so_what": "欧洲对外资并购的反思仍在发酵，中资在欧收购的审查与舆论风险可能持续上升。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "41b473eac0a4": {
+  "title_zh": "马斯克转发：Wow",
+  "one_liner": "马斯克转发一条推文仅评论'Wow'，无实质内容。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "84c647e11eb2": {
+  "title_zh": "Noah Smith转发Furman观点",
+  "one_liner": "Noah Smith转发经济学家Jason Furman的推文，仅评'有意思'。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1e3519c68e2f": {
+  "title_zh": "从《时代》封面认识椎名林檎",
+  "one_liner": "Noah Smith回忆大学时通过《时代》杂志封面认识椎名林檎，两年后成为铁杆粉丝。",
+  "key_points": [
+   "他当时已热衷日本摇滚，但椎名林檎被视为'流行'而未关注",
+   "因《时代》杂志报道开始听她，两年后成为超级粉丝"
+  ],
+  "so_what": "主流媒体背书仍能打开小众文化的海外认知，文化出海可重视权威媒体的'破圈'作用。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "af4babd9d3a4": {
+  "title_zh": "美国将迟到发现中国文化繁荣",
+  "one_liner": "Noah Smith类比：美国晚十年才认识日本90年代文化繁荣，对中国当下也会迟到约六年。",
+  "key_points": [
+   "日本地产泡沫破裂后约十年，美国主流文化才认识到日本90年代的文化繁荣",
+   "他推测美国还要约六年才会认识到中国当下正在创造的好东西"
+  ],
+  "so_what": "中国内容与消费品出海存在认知时滞，现在布局海外品牌与IP，可能提前占位下一轮认知窗口。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "d525ab16b2bb": {
+  "title_zh": "中国文化爆发却被墙挡住",
+  "one_liner": "Noah Smith称中国正在大量产出酷文化，但因防火墙海外难以享受，追捧者只盯深圳机器人。",
+  "key_points": [
+   "他认为中国当前文化创作非常活跃，但受防火墙影响海外难以接触",
+   "批评'中国热'人士只关注深圳机器人",
+   "引用《经济学人》12月17日文章《中国好莱坞人人都是明星》"
+  ],
+  "so_what": "中国文化产品出海的瓶颈在分发渠道而非内容，企业应主动布局海外平台与本地化发行。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "8382bd213d1d": {
+  "title_zh": "Noah Smith惊讶于某人经历",
+  "one_liner": "Noah Smith转发推文表示惊讶：'不知道这人干了什么，14岁？？？'，原文无具体内容。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7d1836bf27c2": {
+  "title_zh": "评Tyler Cowen：别从价格推结论",
+  "one_liner": "Noah Smith称Tyler Cowen是极有远见的未来学家，但偶尔会陷入从市场价格推断结论的陷阱。",
+  "key_points": [
+   "肯定Tyler Cowen的未来学眼光",
+   "批评其偶尔用市场价格推断未来的做法"
+  ],
+  "so_what": "市场价格反映的是共识与资金流向，不等于真相；做长期判断要独立于股价波动。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "26d56a975960": {
+  "title_zh": "黄仁勋或因私生活被记住",
+  "one_liner": "Noah Smith调侃：黄仁勋打造了史上最重要的公司之一，最终可能因私生活传闻被人记住。",
+  "key_points": [
+   "他认为英伟达是人类历史上最重要、最成功的公司之一",
+   "调侃黄仁勋可能主要因私人绯闻被铭记（原文为个人评论，未给出证据）"
+  ],
+  "so_what": "创始人个人声誉风险会反噬公司品牌，CEO的公众形象管理应与公司治理同等重视。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a43fc1b3d88f": {
+  "title_zh": "本地含量要求优于禁令",
+  "one_liner": "Noah Smith认为在相关议题上，本地含量要求比全面禁止是更好的方案。",
+  "key_points": [
+   "回应《金融时报》Soumaya Keynes的观点，认可其部分论点",
+   "他仍主张用'本地含量要求'替代'禁令'",
+   "具体针对的产品/行业需看原推"
+  ],
+  "so_what": "若欧美转向本地含量要求而非直接禁令，中国企业海外本地化建厂、本地采购会成为市场准入关键。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "dcf9c02c0bd9": {
+  "title_zh": "Runway给Not Boring读者七折",
+  "one_liner": "Packy McCormick推广：Runway为Not Boring读者提供付费方案7折优惠。",
+  "key_points": [
+   "Runway付费方案对Not Boring读者打7折",
+   "邀请读者用其制作视频并回复或@作者"
+  ],
+  "so_what": "AI视频工具正通过KOL渠道快速获客，内容营销团队可趁优惠测试AI视频生产流程。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "2f50687c0893": {
+  "title_zh": "Not Boring×Runway导演挑战",
+  "one_liner": "Packy发起活动：用Runway把乐观故事做成短片，优秀作品收录进圣诞特刊。",
+  "key_points": [
+   "本周用Runway把喜欢的乐观故事做成短片",
+   "最佳作品将署名收录进Weekly Dose圣诞特刊"
+  ],
+  "so_what": "'工具+创作者挑战赛'是AI产品低成本获客与内容共创的有效打法，可借鉴到自家产品推广。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "76f12918fda6": {
+  "title_zh": "Noah Smith：这就是一党制？",
+  "one_liner": "Noah Smith转发一条新闻推文并调侃'这就是Uniparty吗'，原文无具体内容。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b9cbf20a74f0": {
+  "title_zh": "一年被捕释放5次的质疑",
+  "one_liner": "Noah Smith转发新闻，质疑某人一年内被捕又获释5次，司法体系在做什么。",
+  "key_points": [
+   "转发内容称某人过去一年被逮捕并释放5次",
+   "他对此表达强烈质疑",
+   "具体案件需看原推"
+  ],
+  "so_what": "美国治安与司法议题持续政治化，在美门店与员工安全成本需纳入运营考量。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "4b0f01d6f06e": {
+  "title_zh": "达利欧：和价值观相同的人同行",
+  "one_liner": "达利欧每日原则：没人会认同你的一切，但要找到认同你最重要价值观的人。",
+  "key_points": [
+   "世上没有人会在所有事上与你观点一致",
+   "但会有人认同你最重要的价值观及其践行方式",
+   "要确保最终和这些人在一起"
+  ],
+  "so_what": "组建核心团队与选择合伙人，应以核心价值观一致为门槛，而非事事意见相同。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "33b8aeab4614": {
+  "title_zh": "Acquired发布图片推文",
+  "one_liner": "Acquired发布了一条仅含图片链接的推文，无文字内容。",
+  "key_points": [
+   "仅含图片链接，无可总结文字"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "5b4cc83c9d90": {
+  "title_zh": "乐高人仔早期设计稿",
+  "one_liner": "Acquired分享乐高人仔定型前的早期设计样子。",
+  "key_points": [
+   "展示乐高人仔在最终定型前的原型设计（图片）"
+  ],
+  "so_what": "经典产品往往经历多轮迭代才定型，产品团队要容许早期'丑版本'的试错。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "eca4a1968727": {
+  "title_zh": "Weekly Dose第224期上线",
+  "one_liner": "Packy推广本周《乐观周报》，由Runway赞助并收录大量Runway制作的视频。",
+  "key_points": [
+   "本周Weekly Dose of Optimism已发布",
+   "由Runway赞助，内含大量用Runway制作的视频"
+  ],
+  "so_what": "详见第224期正文总结。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "62c77c2a3c29": {
+  "title_zh": "乐观周报224期要点清单",
+  "one_liner": "Packy列出本周乐观新闻：OpenAI发Astra 6.3与Skydive，Anthropic推Claude Conjectures等。",
+  "key_points": [
+   "OpenAI发布Astra 6.3与Skydive；Anthropic推出Claude Conjectures",
+   "Westmag、Neion Bio、Ramp、Antares完成大额融资",
+   "Radiant的Kaleidos反应堆临界；Base电池装机达1 GWh",
+   "Physical Intelligence发布π₁；Science Corp瞄准帕金森；Levin与Kaufman提出天才新理论"
+  ],
+  "so_what": "AI、机器人、核能、脑机接口同时加速，2027年值得重点跟踪硬科技交叉领域的投资与合作机会。",
+  "tags": [
+   "科技未来",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d383302b05fa": {
+  "title_zh": "乐观周报224：AI与硬科技井喷",
+  "one_liner": "Packy盘点本周：OpenAI发Astra 6.3/Skydive，Anthropic推Claude Conjectures，Ramp估值780亿美元。",
+  "key_points": [
+   "OpenAI发布Astra 6.3及语音操控电脑的Skydive；Anthropic推出Claude Conjectures，公开数百个AI代理发现的基因组学候选假说，并设最高1亿美元资助计划",
+   "融资：Westmag（美国本土电机）A轮8000万美元；Ramp融30亿美元、估值780亿美元；Antares D轮4.65亿美元、估值40亿美元；Neion Bio获2500万美元",
+   "Radiant的Kaleidos成为首个以全尺寸商用堆芯和完整TRISO燃料实现临界的美国先进反应器；Base Power电池装机提前达成1 GWh",
+   "Physical Intelligence发布π₁，可连续完成近7分钟物理任务，是π₀.₇（39秒）的10倍，超过GPT-6.2 Astra（32秒）",
+   "Science Corp生物混合脑机接口首个临床目标为帕金森，尚无人体试验时间表"
+  ],
+  "so_what": "AI正从对话走向科研发现与物理世界执行，机器人与能源基础设施是2027年最值得布局的方向。",
+  "tags": [
+   "科技未来",
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "4cb9e8a84abb": {
+  "title_zh": "基辅汽车炸弹炸死乌军准将",
+  "one_liner": "Peter Zeihan称基辅汽车炸弹炸死一名乌克兰准将，惊讶此类俄情报行动并不多见。",
+  "key_points": [
+   "基辅一起汽车炸弹袭击导致一名乌克兰准将身亡",
+   "鉴于乌俄深厚的语言、民族与文化联系，他原以为俄情报行动会更频繁"
+  ],
+  "so_what": "俄乌冲突仍在升级，涉欧业务需持续评估地缘风险对供应链与能源价格的冲击。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "db16c61b3ff7": {
+  "title_zh": "Sharp Tech首次推出视频版",
+  "one_liner": "Ben Thompson的Sharp Tech播客首次上线视频版，本期谈新计算机、Skydive与Claude Widgets。",
+  "key_points": [
+   "Sharp Tech首次在YouTube和Spotify提供视频",
+   "本期主题：打造新计算机、OpenAI Skydive与Claude Widgets、苹果、应用与物理世界护城河",
+   "周日订阅者专属节目谈调试软件、代理与个人理财等"
+  ],
+  "so_what": "头部科技媒体也在转向视频，企业内容营销应同步布局视频播客形态。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e7fd09bfc081": {
+  "title_zh": "俄情报行动在乌升级",
+  "one_liner": "Zeihan视频：基辅汽车炸弹炸死乌军准将，他认为俄情报行动早该更多。",
+  "key_points": [
+   "基辅汽车炸弹袭击炸死一名乌克兰准将",
+   "Zeihan认为鉴于两国语言、民族、文化联系紧密，此类行动本应更常见",
+   "视频简介以外无更多内容"
+  ],
+  "so_what": "俄乌冲突外溢风险仍在，欧洲业务的安全与供应链预案不能放松。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "87af9067c7c2": {
+  "title_zh": "对话妙动杨硕：先做能卖的机器人",
+  "one_liner": "前Optimus工程师杨硕创立妙动，先用一年做出众筹500万美元的跟拍机器人，再投入人形研发。",
+  "key_points": [
+   "杨硕：李泽湘学生、大疆早期无人机工程师、CMU机器人博士、特斯拉Optimus核心控制工程师，2025年回国创立妙动",
+   "首款产品Beni：18厘米高、1.75公斤的双轮足跟拍机器人，可跳25厘米，Kickstarter吸引7900多名支持者众筹500万美元，创平台消费级机器人纪录",
+   "两条线：先用一年做出有人买单的产品跑通技术、供应链、销售闭环，再把利润投向人形；2026年8月做出第一版人形本体",
+   "他认为GPT-6 Astra已具备'空间语言基础模型'特征，基模进入后创业公司更要做全栈；与基模公司关系'像大众和宝马'",
+   "AI编程是他最大的工作变化，'一个人就是一支军队'"
+  ],
+  "so_what": "硬科技创业先用可卖产品跑通商业闭环再攻长线目标，比直接押注终局产品更稳，适合评估机器人投资标的。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1e0aa12ce865": {
+  "title_zh": "特斯拉圣诞更新冬日模式",
+  "one_liner": "马斯克转发特斯拉圣诞版软件更新中的'冬日仙境模式'视频。",
+  "key_points": [
+   "特斯拉圣诞版本软件更新加入'冬日仙境模式'"
+  ],
+  "so_what": "节日软件彩蛋是低成本的用户情感运营手段，智能硬件可借鉴OTA节日营销。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7df781c4294c": {
+  "title_zh": "马斯克转发G20现场",
+  "one_liner": "马斯克转发第一夫人办公室在G20的推文，无更多内容。",
+  "key_points": [
+   "仅为转发，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7e7569a3a7a4": {
+  "title_zh": "定向关税比全面关税更有效",
+  "one_liner": "Noah Smith附上自己文章《为何定向关税更有效》表示赞同。",
+  "key_points": [
+   "他赞同所转发观点",
+   "附其博客文章：为何定向关税更有效"
+  ],
+  "so_what": "美国关税政策若转向定向打击，特定行业的中国出口商受冲击更集中，需按品类评估风险。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9330ec6570bb": {
+  "title_zh": "阿克曼转发：他太棒了",
+  "one_liner": "Bill Ackman转发一条推文称'他太了不起了'，原文无具体内容。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6121829060f5": {
+  "title_zh": "英国'去增长'效果不佳",
+  "one_liner": "Noah Smith转发数据推文，称英国的'去增长'进展不顺。",
+  "key_points": [
+   "他调侃英国经济处于事实上的'去增长'状态且效果很差",
+   "具体数据需看原推"
+  ],
+  "so_what": "英国经济疲弱持续，对英投资与出口需关注其需求放缓与政策调整。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "69fdb3cd60b1": {
+  "title_zh": "批西方容忍中国网络攻击",
+  "one_liner": "Noah Smith称西方把中国持续网络攻击当作天气现象或经营成本来容忍。",
+  "key_points": [
+   "他指称中国持续对全球发动网络攻击",
+   "批评西方将其视为常态或经营成本"
+  ],
+  "so_what": "美国对华网络安全叙事趋强，中国企业在美数据与网络合规面临更严审查，需提前做隔离与审计。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "8c597eca488b": {
+  "title_zh": "AI一次生成末日病毒的担忧",
+  "one_liner": "Noah Smith转发推文并发问：一次性生成末日病毒的成功率有多高。",
+  "key_points": [
+   "他对AI或生物技术被用于制造危险病毒表达担忧",
+   "具体背景需看原推"
+  ],
+  "so_what": "生物安全是AI监管的焦点之一，涉生物与AI交叉业务要关注即将收紧的安全合规要求。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "2913d1185318": {
+  "title_zh": "马斯克转发图片推文",
+  "one_liner": "马斯克转发了一条仅含图片的推文，无文字内容。",
+  "key_points": [
+   "仅含图片链接，无可总结文字"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9b3809fb643f": {
+  "title_zh": "看人如何对待'下位者'",
+  "one_liner": "Bill Ackman：看一个人如何对待他认为'地位低于自己'的人，能看出很多。",
+  "key_points": [
+   "通过他人对待'地位较低者'的方式可判断其人品"
+  ],
+  "so_what": "招聘和选合伙人时，观察候选人如何对待服务人员与基层员工，是低成本的品格测试。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "90a9bc0b5aaf": {
+  "title_zh": "阿克曼：这必须立即停止",
+  "one_liner": "Bill Ackman转发《纽约邮报》报道并称'这必须立刻停止'，原文无具体内容。",
+  "key_points": [
+   "仅为转发评论，原报道内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7b0d41e6ad02": {
+  "title_zh": "阿克曼：值得调查",
+  "one_liner": "Bill Ackman转发一条推文称'值得调查'，原文无具体内容。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "69db72ee7633": {
+  "title_zh": "阿克曼：两房将在特朗普任内重新上市",
+  "one_liner": "Ackman称两房股价今年跌67%，但他加仓1800万股，坚信特朗普任期内两房将重新上市并退出托管。",
+  "key_points": [
+   "两房股价自特朗普当选至2025年9月11日高点涨约8倍，2026年至今下跌67%",
+   "潘兴广场持有逾2亿股，今年再增持1800万股",
+   "三步方案：认定两房已偿还3010亿美元（高于1910亿美元优先股）；财政部行使79.9%认股权；在纽交所重新上市，可由行政令完成",
+   "理由：防止托管权落入民主党手中；中期选举'蓝潮'后总统需不经国会的经济政绩；可为纳税人和股东创造至少5000亿美元价值",
+   "年底两房资本将超2080亿美元，年担保费超420亿美元；反对把优先股转为普通股，称会引发诉讼"
+  ],
+  "so_what": "政策驱动型投资波动极大，押注政府行动需评估时间与政治风险；两房若重组，美国房贷与MBS市场格局将变。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "30d8710c956f": {
+  "title_zh": "Packy狂烧token做猜想",
+  "one_liner": "Packy调侃自己让AI'做猜想'消耗大量token，回应Anthropic发布Claude Conjectures。",
+  "key_points": [
+   "回应Anthropic发布的Claude Conjectures",
+   "他称自己让AI大量'做猜想'，消耗了大量token"
+  ],
+  "so_what": "AI代理批量提出假说正成为新用法，研发型企业可尝试用AI做探索性分析，但需关注算力成本。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "3c1a7f606555": {
+  "title_zh": "达利欧：避免话题漂移",
+  "one_liner": "达利欧每日原则：话题漂移指在话题间随意跳转而无一完成，可用白板追踪对话。",
+  "key_points": [
+   "'话题漂移'：在不同话题间随意游走，没有一个讨论完成",
+   "解决办法：用白板记录对话进度，让所有人看到讨论到了哪里"
+  ],
+  "so_what": "高管会议可设专人用白板/共享文档追踪议题与结论，避免会议发散、无决策。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "104d1e4dbf57": {
+  "title_zh": "奥特曼：这不是圣诞礼物",
+  "one_liner": "Sam Altman转发ChatGPT推文称这不是圣诞礼物，但他仍非常高兴。",
+  "key_points": [
+   "转发ChatGPT官方推文，具体发布内容未提供",
+   "暗示OpenAI另有圣诞发布"
+  ],
+  "so_what": "OpenAI年底密集发布，企业做AI选型时宜等待岁末新品落地后再定方案。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "bf05caba2775": {
+  "title_zh": "Packy为Westmag电机造势",
+  "one_liner": "Packy发图调侃'即将升空的电机视角'，为被投企业Westmag造势。",
+  "key_points": [
+   "配图推文，为被投公司Westmag的电机产品宣传"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "910d974915d3": {
+  "title_zh": "Not Boring Capital投Westmag",
+  "one_liner": "Packy宣布Not Boring Capital投资美国电机公司Westmag，并制作宣传视频。",
+  "key_points": [
+   "Westmag当日宣布融资（周报称为8000万美元A轮）",
+   "Not Boring Capital参与投资，Packy为其制作宣传视频",
+   "Westmag为无人机和机器人生产电机与执行器"
+  ],
+  "so_what": "美国正加速电机等机器人核心部件本土化，中国电机供应商在美市场面临替代压力。",
+  "tags": [
+   "科技未来",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "389dd48b986a": {
+  "title_zh": "All-In转发'AI末日图'",
+  "one_liner": "All-In转发一张被称为'AI末日图'的图表，原文无具体数据。",
+  "key_points": [
+   "转发标题为'AI末日图'的图表，具体内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "4aa5eb2c0585": {
+  "title_zh": "奥特曼预告OpenAI新发布",
+  "one_liner": "Sam Altman转发OpenAI推文称'今天有魔法送给你'，暗示新品发布。",
+  "key_points": [
+   "转发OpenAI官方推文，预告当天发布新功能",
+   "具体产品未在内容中说明"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9ffcee24297d": {
+  "title_zh": "乐高2004年后的翻身",
+  "one_liner": "Acquired转发推文，提及乐高自2004年扭亏后的表现，原文无具体数据。",
+  "key_points": [
+   "提及乐高2004年完成转型扭亏",
+   "具体数据需看原推图表"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "ad8955cf1dc3": {
+  "title_zh": "乐高25年前险些破产",
+  "one_liner": "Acquired：乐高约25年前几乎破产，靠星战和哈利波特电影带动的授权产品撑过难关。",
+  "key_points": [
+   "约25年前乐高几近破产",
+   "1999、2001、2002年上映的星球大战与哈利波特新片带来的产品让其在艰难期保持盈利"
+  ],
+  "so_what": "头部IP授权能在主业低迷时提供现金流，品牌企业可把IP合作作为抗周期的第二曲线。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "aa2e9b76d3b8": {
+  "title_zh": "记忆无人机或成乌战术突破",
+  "one_liner": "Zeihan称乌克兰战争或迎最重大战术突破：将Shrike FPV无人机与新型记忆无人机技术结合。",
+  "key_points": [
+   "他认为乌克兰战争可能迎来最重要的战术突破",
+   "第一步是把现有的Shrike FPV无人机与新型'记忆'无人机技术结合"
+  ],
+  "so_what": "无人机战争快速迭代，相关零部件与双用途技术的出口管制可能进一步收紧。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "fccef5b41f1d": {
+  "title_zh": "Friedberg：禁开源AI美国就完了",
+  "one_liner": "Friedberg认为美国若禁开源AI将重创就业与投资，政府最终会把数据中心当受监管公用事业管控。",
+  "key_points": [
+   "若美国禁止开源AI，全球其他地区不会跟随，反而会建数据中心、提供开源模型并获得产业优势",
+   "禁令会重创美国就业增长、工资增长和正在进行的资本投资",
+   "他认为难以监管和追踪，可能被最高法院挑战推翻",
+   "他预测政府最终会把数据中心当作受监管公用事业来控制，类比古腾堡印刷术时代的教会"
+  ],
+  "so_what": "若美国限制开源而他国放开，中国开源模型与海外数据中心有机会；同时要预期算力基础设施被强监管。",
+  "tags": [
+   "人工智能",
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "e1f60a9e6e50": {
+  "title_zh": "达利欧：知者为师，不知者为生",
+  "one_liner": "达利欧每日原则：同级可争论；知识差距明显时，弱方应以学生姿态请教，强方当老师。",
+  "key_points": [
+   "双方是同级时，争论是合适的",
+   "一方明显更懂时，较弱一方应以学生身份请教，较强一方扮演老师",
+   "做好这一点需要理解'可信度'（believability）的概念"
+  ],
+  "so_what": "决策时按'可信度'而非职级加权意见，能减少无效争论，提升高管团队的决策质量。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "e3b86c4309dd": {
+  "title_zh": "Packy分享《被嘲笑是特性》",
+  "one_liner": "Packy分享其文章《被嘲笑是一种特性》及60 Minutes节目链接，无正文内容。",
+  "key_points": [
+   "分享Not Boring文章'Ridicule is a Feature'与60 Minutes节目链接",
+   "无正文可总结"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1b16d7619b47": {
+  "title_zh": "补贴造车→价格战→政府喊停",
+  "one_liner": "Noah Smith讽刺中国汽车业：政府补贴催生过剩产能，企业降价无利，政府再叫停价格战。",
+  "key_points": [
+   "第一步：政府补贴所有企业大量造车",
+   "第二步：产能远超需求，企业拼命降价直到没有利润",
+   "第三步：政府出面要求停止降价（转发China Beige Book推文）"
+  ],
+  "so_what": "产能过剩行业的'反内卷'政策会推高行业集中度，车企与供应链应提前准备整合与出海消化产能。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "3fccdcf947bd": {
+  "title_zh": "Noah Smith转发：没错",
+  "one_liner": "Noah Smith转发一条推文并评'嗯，没错'，原文无具体内容。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b3825608ffc0": {
+  "title_zh": "驳AI末日论的资源争夺逻辑",
+  "one_liner": "Noah Smith借一条推文反讽AI末日论者'宇宙就是资源争夺的生死斗争'的前提。",
+  "key_points": [
+   "AI末日论者认为AI必然杀死人类，因为宇宙本质是对资源控制的残酷斗争",
+   "他借所转发的推文对这一前提表示质疑（原推内容未提供）"
+  ],
+  "so_what": "对AI风险的判断分歧很大，企业应关注监管和舆论走向，而非被极端叙事左右投入节奏。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1ec37a3b8ec9": {
+  "title_zh": "Noah Smith转发：好",
+  "one_liner": "Noah Smith转发哲学学者Dan Williams的推文，仅评'好'。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7c83fc63b76a": {
+  "title_zh": "Noah Smith配图讽刺政治新闻",
+  "one_liner": "Noah Smith转发一条政治新闻，配图'地堡中的希特勒'表情包讽刺，无具体内容。",
+  "key_points": [
+   "转发Aaron Rupar的政治新闻推文并配讽刺图片",
+   "原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "66ab8b8fc091": {
+  "title_zh": "'这个国家统治不了世界'",
+  "one_liner": "Noah Smith转发一条电影资讯推文，调侃'这个国家不会统治世界'，未说明指哪国。",
+  "key_points": [
+   "转发电影资讯账号推文并调侃",
+   "所指国家与原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b81e79f6541f": {
+  "title_zh": "'1945年我们是这么做的吗？'",
+  "one_liner": "Noah Smith转发一条政治新闻，反问'1945年我们是这么做的吗'，原文无具体内容。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "79b1dd252e0f": {
+  "title_zh": "AI像'叛逆的少年神'",
+  "one_liner": "Noah Smith转发AI伦理相关推文，把AI形容为'叛逆的少年神'。",
+  "key_points": [
+   "转发MoralAIProject推文，原推内容未提供",
+   "以'叛逆的少年神'比喻强大但不受控的AI"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "fc2209c50cdf": {
+  "title_zh": "All-In：你还想限制AI？",
+  "one_liner": "All-In转发一条推文反问'你还想限制AI？！'，原文无具体内容。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供",
+   "延续All-In反对限制AI的一贯立场"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "65a8a806747e": {
+  "title_zh": "Packy转发'工厂的工厂'",
+  "one_liner": "Packy转发推文，提及'The Factory Factory'和'The Building Company'，配图无文字说明。",
+  "key_points": [
+   "转发内容涉及'造工厂的工厂'与建筑公司概念",
+   "原推细节未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "efdfe1228b63": {
+  "title_zh": "讽刺中国企业'拒绝利润'",
+  "one_liner": "Noah Smith转发Barchart图表，反讽中国经济'拒绝西方的利润动机'，暗指企业利润下滑。",
+  "key_points": [
+   "转发Barchart的图表推文，原数据未提供",
+   "以反讽口吻批评中国企业盈利状况"
+  ],
+  "so_what": "海外舆论持续聚焦中国企业利润率低，出海融资与估值叙事需主动展示盈利能力。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0324ff80e5fd": {
+  "title_zh": "Noah Smith：长沙值得一游",
+  "one_liner": "Noah Smith转发彭博中国旅游指南，称长沙听起来很好玩。",
+  "key_points": [
+   "彭博12月10日专题：建议在北京、上海之外把湖南长沙加入行程",
+   "Noah Smith表示想去"
+  ],
+  "so_what": "中国二线城市正获海外主流媒体关注，入境游与城市文旅品牌有出海窗口。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6d84d8d28f23": {
+  "title_zh": "All-In：Anthropic垄断即奥威尔",
+  "one_liner": "All-In发文称若Anthropic垄断超级智能，奥威尔式未来将不可避免。",
+  "key_points": [
+   "观点：Anthropic若垄断超级智能，将导向奥威尔式监控社会",
+   "为All-In对AI监管与Anthropic立场的批评系列之一"
+  ],
+  "so_what": "AI头部厂商的政治立场正被放大审视，企业选型宜多模型并行，降低单一供应商风险。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "a07b1e58394c": {
+  "title_zh": "'奥威尔概率'与市占率成正比",
+  "one_liner": "All-In称P(奥威尔)与Anthropic的市场份额成正比。",
+  "key_points": [
+   "把'走向奥威尔社会的概率'类比为Anthropic市场份额的函数",
+   "延续All-In对Anthropic的批评"
+  ],
+  "so_what": "美国AI路线之争已政治化，在美业务要预判监管与舆论对不同模型厂商的影响。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "0a311b31c986": {
+  "title_zh": "批Anthropic把竞争定义为风险",
+  "one_liner": "All-In称Anthropic最大的'把戏'是把竞争（'竞速'）定义为核心安全问题，从而让反竞争行为合理化。",
+  "key_points": [
+   "Anthropic把'竞速'定义为核心安全问题",
+   "一旦这一框架成立，任何反竞争举措都可被定义为安全措施",
+   "讽刺其逻辑：'垄断是为了保护你'"
+  ],
+  "so_what": "监管叙事会直接影响市场格局，企业需关注'安全'名义下的准入与许可门槛如何改变竞争。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "55253b649693": {
+  "title_zh": "阿克曼将在年报力挺优步",
+  "one_liner": "Ackman称潘兴广场年报将阐述优步投资逻辑，并全面反驳做空论点。",
+  "key_points": [
+   "Pershing Square Inc.（$PS）年度信函将公布$UBER投资论点",
+   "将对市场上的做空叙事做全面反驳"
+  ],
+  "so_what": "顶级价值投资者押注出行平台，说明Robotaxi冲击下平台仍被视为有护城河，可关注其论证。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "4ce2d4d53265": {
+  "title_zh": "All-In：7个月前",
+  "one_liner": "All-In转发自己7个月前的推文，配文'7个月前…'，暗示早有预判，原文未提供。",
+  "key_points": [
+   "仅为转发自家旧推，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e6138cec5d30": {
+  "title_zh": "Noah Smith新词：人类大家庭",
+  "one_liner": "Noah Smith提出两个他将常用的概念：'人类大家庭'与'Unimafia'。",
+  "key_points": [
+   "概念一：The Human Family（人类大家庭）",
+   "概念二：The Unimafia",
+   "未进一步解释含义"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d4f65abdfe09": {
+  "title_zh": "让AI自认是人类大家庭一员",
+  "one_liner": "Noah Smith赞同：应让AI认为自己是'人类大家庭'的一员。",
+  "key_points": [
+   "回应一条提示词相关推文",
+   "主张让AI把自己视为人类大家庭成员，以利对齐"
+  ],
+  "so_what": "AI对齐路线讨论正从技术转向价值塑造，企业部署AI代理时也要关注其行为准则设定。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "319772c4a1a1": {
+  "title_zh": "制造业靠乘数效应创造就业",
+  "one_liner": "Noah Smith认同：制造业不直接创造大量好工作，而是通过本地乘数效应间接带动。",
+  "key_points": [
+   "制造业直接创造的好工作数量并不多",
+   "主要通过本地乘数效应间接创造就业",
+   "产业政策不是就业项目，但能带来经济提振"
+  ],
+  "so_what": "评估海外建厂的政府补贴谈判时，可用'本地乘数效应'而非直接岗位数作为筹码。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "1ff485d0ba12": {
+  "title_zh": "'旧神'察觉'新神'",
+  "one_liner": "Noah Smith转发AI新闻推文，比喻'缓慢的旧神醒来，模糊察觉到迅捷的新神'。",
+  "key_points": [
+   "转发Andrew Curran关于AI的推文，原推内容未提供",
+   "以神话比喻传统机构对AI崛起的迟钝反应"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "2965abdb6c8f": {
+  "title_zh": "Noah Smith：这很酷",
+  "one_liner": "Noah Smith转发一条推文称'这很酷'，原文无具体内容。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0883180168f3": {
+  "title_zh": "Noah Smith转发乌克兰推文大笑",
+  "one_liner": "Noah Smith转发基辅记者推文，仅回复大笑，原文无具体内容。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "350b9296f17a": {
+  "title_zh": "卡拉卡尼斯：亚马逊逼人走向社会主义",
+  "one_liner": "Jason Calacanis批评亚马逊把配送司机外包给DSP，称这种裙带资本主义让人们转向社会主义。",
+  "key_points": [
+   "亚马逊通过DSP外包每单节省0.15至2美元",
+   "调查显示这些司机全职为亚马逊工作、穿亚马逊制服，却无员工福利，亚马逊也规避了责任",
+   "他认为若真是独立商户，司机应能自选路线、工时和雇主",
+   "主张让司机成为亚马逊员工、享有股票与福利，每件包裹多花1美元也无妨",
+   "称亚马逊将让Mamdani和民主党赢得这场争论"
+  ],
+  "so_what": "美国对平台外包用工的政治压力上升，在美做物流、即时配送的企业需预留用工合规成本。",
+  "tags": [
+   "中美经济",
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "80f85baa8beb": {
+  "title_zh": "Noah Smith调侃真人秀点子",
+  "one_liner": "Noah Smith转发推文调侃新真人秀点子'婚姻赏金猎人'，原文无具体内容。",
+  "key_points": [
+   "仅为转发调侃，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9f4aebf5a4b4": {
+  "title_zh": "AI制药真正突破在靶点发现",
+  "one_liner": "Patrick O'Shaughnessy认为AI生物的真正突破不在结构预测，而在发现新药物靶点。",
+  "key_points": [
+   "目前关注集中在结构预测和分子发现/设计",
+   "人类约有2万个蛋白编码基因，所有已获批药物仅作用于其中几百个",
+   "药企扎堆竞争少数已验证靶点，因为证明新靶点太难",
+   "若AI能加速靶点发现，将开启新时代；配图为他与朋友及Claude反复讨论的结果"
+  ],
+  "so_what": "投资AI制药应重点筛选具备新靶点发现能力的团队，而非又一家分子设计公司。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "ac8c83a79ac3": {
+  "title_zh": "Noah Smith：俄罗斯自食恶果",
+  "one_liner": "Noah Smith转发推文称'俄罗斯真是把自己坑惨了'，原文无具体内容。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e5b6b10f04c2": {
+  "title_zh": "Packy退订Claude：用钱投票",
+  "one_liner": "Packy称Chris Dixon早有警告，他几周前已取消Claude订阅，认为谷歌和OpenAI模型同样好用。",
+  "key_points": [
+   "回应Anthropic的Sam McCandlish的推文（原推内容未提供）",
+   "他认为Google和OpenAI的模型同样好，且更好相处",
+   "他已于几周前取消Claude订阅，呼吁不认同方向的人'用钱包投票'"
+  ],
+  "so_what": "大模型可替代性高，企业应保持多模型架构，避免被单一厂商的政策变化绑定。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "06e6b34f1f6d": {
+  "title_zh": "Noah Smith：将赢下抗癌战争",
+  "one_liner": "Noah Smith转发医学专家Eric Topol的推文，称'我们将赢得抗癌战争'。",
+  "key_points": [
+   "转发Eric Topol推文，原推内容未提供",
+   "对癌症治疗进展表示乐观"
+  ],
+  "so_what": "肿瘤治疗创新持续涌现，医疗健康领域仍是长期配置方向。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "17b365916a43": {
+  "title_zh": "马斯克转发：是的",
+  "one_liner": "马斯克转发一条推文仅回复'Yeah'，无实质内容。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "5c03474976a3": {
+  "title_zh": "王煜全：更坚定2029泡沫判断",
+  "one_liner": "王钦文对话王煜全，探讨2029年可能出现的AI泡沫与市场大震荡，王煜全称8个月后更坚定。",
+  "key_points": [
+   "本期为王钦文与王煜全对话播客",
+   "主题：2029年可能出现的AI泡沫与市场大震荡",
+   "王煜全对纳指有判断（简介被截断，详情未提供）"
+  ],
+  "so_what": "在泡沫判断前提下，企业可趁AI繁荣期融资扩张，同时为2029年前后的调整预留现金与退路。",
+  "tags": [
+   "资本市场",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "122a85931509": {
+  "title_zh": "Noah Smith：韩国赢了",
+  "one_liner": "Noah Smith转发一条统计数据推文，评'韩国赢了'，原数据未提供。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "756e4172fe5a": {
+  "title_zh": "帕利哈皮蒂亚：AI已无法阻挡",
+  "one_liner": "Chamath称Anthropic 5300人3月整月的工作，10月只需3.8小时即可复现，AI已进入自我改进阶段。",
+  "key_points": [
+   "Anthropic 3月5300名员工31天的工作量，10月用3.8小时即可复现",
+   "技术将不需人类干预而自行进步，政府因此想掌控AI",
+   "他认为一年内可在几分钟内复现一个月的工作",
+   "开源与否改变不了结果，只决定好处在哪里落地",
+   "Friedberg表示完全同意"
+  ],
+  "so_what": "AI生产力跃升已成定局，企业应尽快把AI代理嵌入核心流程，而非等待监管尘埃落定。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "18b2b198aa73": {
+  "title_zh": "Friedberg：国会借中国恐惧夺AI控制权",
+  "one_liner": "Friedberg称国会对芯片走私的担忧是作秀，中国终会追上芯片，真正意图是集中控制AI。",
+  "key_points": [
+   "他认为国会议员并不真关心芯片走私，而是在争夺权力",
+   "中国会在芯片上追上来，等出口管制生效时下一代芯片已出现",
+   "模型因递归自我改进（RSI）出现加速，他人难追赶",
+   "主张确保美方芯片多于对方即可保持优势",
+   "批评政府想对新技术实行集中控制"
+  ],
+  "so_what": "美国芯片管制仍会延续但内部分歧加大，中国企业应两手准备：国产算力替代与海外合规算力。",
+  "tags": [
+   "中美经济",
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "51c354f06d51": {
+  "title_zh": "All-In第301期直播",
+  "one_liner": "All-In直播本期节目：卢特尼克听证、市场反弹、RSI潜力、巴菲特遗嘱曝光。",
+  "key_points": [
+   "话题：卢特尼克参议院听证、市场反弹、递归自我改进（RSI）潜力、巴菲特遗嘱曝光"
+  ],
+  "so_what": "详见第301期节目总结。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "aaa8644aa047": {
+  "title_zh": "马斯克：星链不需要补贴",
+  "one_liner": "马斯克转发SpaceX推文称星链不需要纳税人补贴。",
+  "key_points": [
+   "转发SpaceX官方推文",
+   "表态：Starlink无需纳税人补贴"
+  ],
+  "so_what": "星链强调商业自给，卫星互联网正进入规模盈利期，相关供应链值得关注。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "31d6443ec74b": {
+  "title_zh": "8090签下首个七位数spacexai订单",
+  "one_liner": "All-In（Chamath）称代表8090签下首个七位数spacexai采购订单，预计账单还会上涨。",
+  "key_points": [
+   "8090向spacexai签下首笔七位数美元采购订单",
+   "他预计这笔支出会继续增加"
+  ],
+  "so_what": "AI算力/模型采购正成为企业大额刚性支出，需尽早建立AI预算与成本管控机制。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "59c5b941d7c0": {
+  "title_zh": "8090招聘半小时收300份申请",
+  "one_liner": "Chamath称8090招聘帖发出30分钟就收到300多份申请，并有全职招聘官跟进。",
+  "key_points": [
+   "30分钟内收到300多份申请",
+   "有全职招聘人员负责筛选"
+  ],
+  "so_what": "高薪+股权+AI叙事对顶尖销售极具吸引力，AI企业抢人成本将持续上升。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f64a29572e73": {
+  "title_zh": "阿克曼转发：太疯狂",
+  "one_liner": "Ackman转发Mario Nawfal推文仅评'疯狂'，原文无具体内容。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9ed3e640c5a8": {
+  "title_zh": "阿克曼：令人恐惧的必读文",
+  "one_liner": "Ackman转发DeepMind研究员Neel Nanda的推文，称这是'令人恐惧的必读文'。",
+  "key_points": [
+   "转发Neel Nanda（AI可解释性研究者）的推文，原推内容未提供",
+   "Ackman评价为'可怕的必读'"
+  ],
+  "so_what": "AI安全议题正引起顶级投资人关注，可能影响资本对AI公司的风险定价。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "4d9a826f4ef0": {
+  "title_zh": "互联网作为社交技术失败了",
+  "one_liner": "Noah Smith认为旧互联网可自由'退出'，社交媒体网络效应把人困在充满冲突的大广场，社交意义上失败。",
+  "key_points": [
+   "90-2000年代旧互联网是现实的'副本'，可随时逃离去找同好，当时调查显示上网让人更快乐",
+   "智能手机让普通人涌入网络，社交媒体的强网络效应把人从开放网络吸到少数信息流里",
+   "人们被迫与合不来的人互动，又因社交必需无处可逃，社交媒体成为'产品陷阱'",
+   "人们正回流Discord、群聊等小圈子，或转向TikTok被动消费，但后者似乎也没让人更快乐",
+   "互联网作为通用技术仍成功：带来电商、生产力提升，并孕育了AI"
+  ],
+  "so_what": "社交产品的机会在小而私密的圈子，而不是再造一个大广场；做社区要把'可退出、可选择同伴'当作设计原则。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "54604eba8e56": {
+  "title_zh": "马斯克：创作者变现在改善",
+  "one_liner": "马斯克转发推文称X平台创作者变现越来越好。",
+  "key_points": [
+   "转发创作者推文，称X的创作者收益在提升",
+   "具体数据未提供"
+  ],
+  "so_what": "X加大创作者激励，出海品牌可考虑在X上与创作者合作获取流量。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "abacba5b2e30": {
+  "title_zh": "All-In：新一期来了",
+  "one_liner": "All-In转发自家推文宣布新一期播客上线。",
+  "key_points": [
+   "仅为节目上线提醒"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7896ccb1d0b2": {
+  "title_zh": "All-In发布第301期视频",
+  "one_liner": "All-In在X上@四位主持人并发布本期YouTube链接。",
+  "key_points": [
+   "发布第301期节目YouTube链接",
+   "@Friedberg、Jason、David Sacks、Chamath"
+  ],
+  "so_what": "详见第301期节目总结。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a5042c62ab1a": {
+  "title_zh": "All-In第301期时间线",
+  "one_liner": "All-In第301期：卢特尼克听证、中美关系与英伟达、RSI、亚马逊司机之争、巴菲特1600亿遗嘱。",
+  "key_points": [
+   "0:20 卢特尼克参议院听证与'有罪推定'问题",
+   "23:22 中国关系、英伟达上涨、RSI/AI逃逸速度、软硬件反应",
+   "40:35 Mamdani在纽约DSP司机问题上击败亚马逊",
+   "49:55 点评巴菲特被泄露的1600亿美元遗嘱"
+  ],
+  "so_what": "本期议题覆盖中美科技、AI加速与美国劳工政治，适合中国科技企业CEO完整收听。",
+  "tags": [
+   "资本市场",
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "dd1dcdfd9e06": {
+  "title_zh": "卢特尼克听证与巴菲特遗嘱",
+  "one_liner": "All-In第301期YouTube版：卢特尼克听证、中美与英伟达、RSI、Mamdani胜亚马逊、巴菲特1600亿遗嘱。",
+  "key_points": [
+   "卢特尼克参议院听证与'有罪直到证明清白'问题",
+   "中国关系、英伟达上涨、RSI/AI逃逸速度",
+   "Mamdani在纽约DSP司机问题上大胜亚马逊",
+   "点评巴菲特被泄露的1600亿美元遗嘱；参考资料含CNBC'英伟达-中国-伊朗卫星攻击'、WSJ中国芯片制造报道等"
+  ],
+  "so_what": "中美芯片与AI政策仍是美股主线，关注商务部人事与出口管制动向对英伟达等标的的影响。",
+  "tags": [
+   "资本市场",
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "61f12e60da69": {
+  "title_zh": "Gurley：封锁进出口违背美国理想",
+  "one_liner": "Bill Gurley批评美国政府既想封锁最好产品的出口，又想阻止他国优质产品输入，与他所学相反。",
+  "key_points": [
+   "政府想封锁美国最佳产品出口，同时阻止他国最佳产品作为投入品进入",
+   "他认为这与经济学常识相反，也不是他熟悉的美国理想",
+   "配图引语，问'这些话是谁说的'"
+  ],
+  "so_what": "美国硅谷投资界对双向管制有反对声音，但政策短期难逆转，中国企业仍需做好进出口两端的替代方案。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7f83778fe4ff": {
+  "title_zh": "8090高薪扩张销售团队",
+  "one_liner": "Chamath称8090加码GTM团队，销售年现金收入75万至200万美元以上，成熟销售每月成交300万美元。",
+  "key_points": [
+   "8090大举扩充市场销售团队",
+   "提供年现金75万至200万美元以上，外加大量股权",
+   "成熟销售每月签单300万美元，销售管线爆满",
+   "强调无层级文化，做代理式（agentic）未来业务"
+  ],
+  "so_what": "AI企业服务已进入'重销售'抢市场阶段，国内AI to B企业也需投入顶尖大客户销售团队。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "da100583f718": {
+  "title_zh": "OpenAI模型一天优化芯片内核",
+  "one_liner": "Patrick称OpenAI模型在约一天内大幅提升Etched芯片性能，28小时把内核优化到97%理论上限。",
+  "key_points": [
+   "模型生成数值精确的Gated MLA内核，28小时内优化到97% roofline",
+   "在已被专家与AI优化过的Kimi-K3实现基础上，30小时内单芯片预填充吞吐再提升14.2%",
+   "他认为模型将被用于设计更好的硬件并榨干硬件性能"
+  ],
+  "so_what": "AI写内核已能超越专家，芯片与算力团队应把AI代理纳入性能优化流程，压缩研发周期。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "70930384ea4a": {
+  "title_zh": "马斯克力推星链Mini V2",
+  "one_liner": "马斯克称内置电池的Starlink Mini V2非常适合全球旅行和徒步。",
+  "key_points": [
+   "Starlink Mini V2集成电池",
+   "主打全球旅行、徒步等便携场景"
+  ],
+  "so_what": "卫星互联网走向便携消费级，户外、出行类产品可考虑与卫星通信结合。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "bf6e8a85a466": {
+  "title_zh": "Packy想做空ANT又不敢",
+  "one_liner": "Packy称很想做空ANT，但若相信其说法，这是第一只'做空可能无限亏损'真正成立的股票。",
+  "key_points": [
+   "他想做空ANT（Anthropic）",
+   "若相信其增长叙事，做空'最多赚1倍、可能亏无限'的风险首次变得真实"
+  ],
+  "so_what": "热门AI股的做空风险极高，配置时宁可小仓位跟随也不宜逆势押注。",
+  "tags": [
+   "资本市场",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "93539488ec2f": {
+  "title_zh": "阿克曼与Mamdani税务之争",
+  "one_liner": "第三方视频：阿克曼揭露纽约市长Mamdani所谓'80亿美元税务炸弹'，仅有标题和简介。",
+  "key_points": [
+   "标题称阿克曼揭露纽约市长Zohran Mamdani的'80亿美元税务炸弹'",
+   "为第三方财经频道视频，简介被截断，无具体内容"
+  ],
+  "so_what": "纽约加税议题升温，在纽约设点的企业与高管需关注地方税负变化。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "831b9c7e643f": {
+  "title_zh": "Gerstner儿童捐款受JPM限额",
+  "one_liner": "BG2的Brad Gerstner称配捐处理受摩根大通每日1000笔上限限制，正开更多借记卡账户。",
+  "key_points": [
+   "配捐正在处理中，JPM有每日1000笔的硬上限",
+   "正开设更多借记卡账户并行处理",
+   "呼吁通过America.Gives给有需要的孩子捐20美元"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f5c2e9822ec8": {
+  "title_zh": "Packy发布Westmag宣传片",
+  "one_liner": "Packy发布被投公司Westmag的宣传视频。",
+  "key_points": [
+   "Westmag宣传视频，无更多文字内容"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "996b9bdb470c": {
+  "title_zh": "木头姐：真正的人才是珍宝",
+  "one_liner": "Cathie Wood转发推文并称'真正的人才是珍宝'，原文无具体内容。",
+  "key_points": [
+   "仅为转发评论，原推内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "773da49774a9": {
+  "title_zh": "木头姐：AI革命还在'停车场'",
+  "one_liner": "Cathie Wood称AI革命还在停车场派对，尚未进场；个人持久代理2027年开始拐点，类比1996年。",
+  "key_points": [
+   "Ramp的企业支出数据值得持续跟踪",
+   "以棒球作比：AI革命还在停车场'车尾派对'，还没进场奏国歌",
+   "个人与持久型AI代理仍处婴儿期，2027年应开始拐点",
+   "'想想1996年！'——类比互联网早期"
+  ],
+  "so_what": "若AI代理类比1996年互联网，现在是布局代理应用与入口的早期窗口，而非泡沫顶部。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "eec14ba708df": {
+  "title_zh": "木头姐：比特币是AI时代货币",
+  "one_liner": "Cathie Wood认同马斯克：能源与质量将定义本轮技术革命的主导货币，比特币领先。",
+  "key_points": [
+   "认同马斯克'能源和质量定义主导货币'的观点",
+   "她认为比特币背后可能是全球最大的分布式单一用途算力与能源网络",
+   "@了OpenAI与Anthropic"
+  ],
+  "so_what": "ARK持续把比特币与AI算力能源叙事绑定，配置加密资产需理解这一逻辑但警惕波动。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "580e1719c14d": {
+  "title_zh": "木头姐：比特币开发者需前沿AI",
+  "one_liner": "Cathie Wood称比特币核心开发者未获得银行那样使用前沿AI模型的权限，呼吁监管和AI实验室重视。",
+  "key_points": [
+   "认可Brian Armstrong对比特币在AI中角色及AI时代安全性的论述",
+   "引MIT的Neha Narula称：政府/AI实验室未给比特币核心开发者银行那样的前沿模型使用权",
+   "@OpenAI、Anthropic、美财政部、SEC、CFTC等"
+  ],
+  "so_what": "AI可用于发现系统漏洞，前沿模型的访问分配将影响金融与加密基础设施安全。",
+  "tags": [
+   "资本市场",
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "9be28e224314": {
+  "title_zh": "企业为员工子女捐款很简单",
+  "one_liner": "Gerstner称小商户可收集员工子女二维码用借记卡转账，大公司可通过薪资服务商参与。",
+  "key_points": [
+   "小企业（园艺、地产经纪、餐馆、理发店）可收集员工孩子的二维码，用借记卡转入资金",
+   "大公司可通过薪资服务提供商参与"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "484e5ab0f4fe": {
+  "title_zh": "达利欧：高效开放沟通",
+  "one_liner": "达利欧每日原则：开放沟通重要，但要讲效率，可用公开邮件、FAQ板或会议录音录像共享。",
+  "key_points": [
+   "开放沟通很重要，但难点在于节省时间",
+   "不可能与每个人单独沟通",
+   "可用公开邮件、FAQ公告板、关键会议录像或录音来共享信息"
+  ],
+  "so_what": "规模化组织应把关键会议纪要与录音沉淀为可检索资料，减少一对一重复沟通成本。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "36b1f6337cd9": {
+  "title_zh": "诺亚转推：一贯如此",
+  "one_liner": "Noah Smith 转推他人内容，仅评论「一贯如此」，原帖内容未提供。",
+  "key_points": [
+   "仅一句评论「Always was」并附转推链接"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "bef7b273a28e": {
+  "title_zh": "诺亚转推：童年被父亲要求观看",
+  "one_liner": "Noah Smith 转推一段内容，称小时候父亲让他看过，原帖内容未提供。",
+  "key_points": [
+   "仅附转推链接，原内容不详"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "736d8a57ffc6": {
+  "title_zh": "Lex 访谈 Claude Code 负责人链接",
+  "one_liner": "Lex Fridman 发布与 Boris Cherny、Katelyn Lesse 对谈的收听链接。",
+  "key_points": [
+   "访谈已上线 YouTube、Spotify 及播客平台",
+   "嘉宾为 Anthropic 的 Boris Cherny 与 Katelyn Lesse"
+  ],
+  "so_what": "值得收听：了解头部 AI 公司如何用 AI 自身做软件研发。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a27a11e49321": {
+  "title_zh": "Lex 对谈 Claude Code 团队",
+  "one_liner": "Lex 称本期是向工程师致敬，聚焦 Claude Code 与编程的未来。",
+  "key_points": [
+   "Boris Cherny 负责 Claude Code，Katelyn Lesse 负责 Claude 平台工程",
+   "节目话题：Claude 写了 100% 的 Claude Code、10 到 100 倍编程效率提升",
+   "还涉及多智能体系统、苦涩的教训、AI 对就业与意义的影响、harness 工程",
+   "Lex 称之后还会与 Dario 做 Anthropic 专题"
+  ],
+  "so_what": "若 AI 能写出自身产品的全部代码，研发组织应重估工程人员配置与效率指标。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b9e429e4d9c9": {
+  "title_zh": "Lex播客#507：Claude Code与编程未来",
+  "one_liner": "Lex Fridman 第 507 期对谈 Claude Code 创建者与 Claude 平台工程负责人。",
+  "key_points": [
+   "嘉宾：Claude Code 创建者 Boris Cherny、平台工程负责人 Katelyn Lesse",
+   "章节含「Claude 写 100% 的 Claude Code」「10x-100x 编程效率」",
+   "讨论多智能体、AI 集群、与竞品对比、招聘与给年轻人的建议",
+   "节目长约 2.5 小时，另有完整文字稿"
+  ],
+  "so_what": "AI 编程智能体正改变软件团队形态，CEO 宜亲自试用并调整招聘与研发流程。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a03a0634246a": {
+  "title_zh": "诺亚：这群人比刻板印象更糟",
+  "one_liner": "Noah Smith 转推并评论某群体，称负面刻板印象都低估了现实，原帖未提供。",
+  "key_points": [
+   "仅为态度性评论，所指对象原文未说明"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "5b8f2e180539": {
+  "title_zh": "阿克曼：对F2有意思",
+  "one_liner": "Bill Ackman 转推一条马术相关内容，称对 F2 有意思，具体内容未提供。",
+  "key_points": [
+   "仅一句评论，原帖内容不详"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9bf7303a0e4e": {
+  "title_zh": "格利赞同 Ezra Klein：AI落地有摩擦",
+  "one_liner": "BG2 转推赞同 Ezra Klein 纽时文章：AI 鼓吹者忽略现实世界的摩擦。",
+  "key_points": [
+   "认为 AI 夸大者「跳过」人、政府、实物、官僚等现实难题",
+   "像科幻小说一样省略细节",
+   "现实世界充满摩擦与复杂性"
+  ],
+  "so_what": "评估 AI 项目要算上组织、监管与实体落地成本，别只看技术上限。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a4deb1489f6f": {
+  "title_zh": "BG2：某AI公司主动搞政治前所未有",
+  "one_liner": "BG2 称其他科技公司是在政府施压后被动参与政治，而此次是主动出击。",
+  "key_points": [
+   "其他公司是在 FTC、州检察长等施压后才参与政治（防守）",
+   "没有公司主动大规模开展政治行动（进攻）",
+   "因此此次在规模和意图上都前所未有"
+  ],
+  "so_what": "AI 监管正变成企业主动博弈的战场，出海企业需关注美国政策游说格局。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b9bfb2909123": {
+  "title_zh": "阿克曼：两房股份注入特朗普账户",
+  "one_liner": "Ackman 建议把政府持有的房利美、房地美部分股份注入「特朗普账户」助年轻人购房。",
+  "key_points": [
+   "假设一季度上市，估计将创造超过 4000 亿美元股票价值",
+   "建议将部分政府股份注入下一代的「特朗普账户」",
+   "认为住房所有权能稳定社会、促进组建家庭并帮助养老储蓄"
+  ],
+  "so_what": "两房若于 2027 年一季度重新上市，将是美股超大型事件，值得跟踪对美国房贷与金融股影响。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "b52821682f1c": {
+  "title_zh": "阿克曼：靠谱的背景调查来自熟人",
+  "one_liner": "Ackman 认同：唯一可靠的推荐来自与你更亲近、又熟悉候选人的人。",
+  "key_points": [
+   "正式推荐人往往不说真话",
+   "可靠信息来自既了解候选人、又与你关系更近的人"
+  ],
+  "so_what": "招聘高管时做「非官方背调」，通过自己信任的人打听候选人。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "8da80b28c933": {
+  "title_zh": "阿克曼问马斯克：X为何隐藏浏览量",
+  "one_liner": "Ackman 公开问马斯克为何 X 不再在帖子旁显示浏览量，并号召恢复。",
+  "key_points": [
+   "X 已不再在回复、转发、点赞旁显示浏览量",
+   "Ackman 希望恢复该功能"
+  ],
+  "so_what": "平台指标展示的调整会影响内容运营评估，依赖 X 做品牌传播需关注口径变化。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e2d40b82d32c": {
+  "title_zh": "阿克曼：采访后得知巴菲特去世",
+  "one_liner": "Ackman 称结束一场采访后被告知巴菲特去世，采访中他刚提到想给巴菲特写信。",
+  "key_points": [
+   "采访中主持人 Joe 问及巴菲特",
+   "Ackman 说当天早上还想给巴菲特写信，担心他时日无多",
+   "走出采访即获知巴菲特去世的消息"
+  ],
+  "so_what": "巴菲特离世或带来伯克希尔治理与持仓预期变化，需关注对市场情绪的影响。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "51d0d944958e": {
+  "title_zh": "诺亚：担心新博物馆遭破坏",
+  "one_liner": "Noah Smith 转推旧金山商业时报消息，称巴勒斯坦活动人士会破坏这座博物馆。",
+  "key_points": [
+   "仅评论，博物馆具体信息原文未提供"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a69db4bc8eef": {
+  "title_zh": "帕吉：孩子首次乘坐Waymo",
+  "one_liner": "Packy McCormick 带孩子首次乘坐 Waymo，女儿 10 分钟后就唱起「自动驾驶真好」。",
+  "key_points": [
+   "孩子首次乘坐 Waymo 无人车",
+   "10 分钟内便自然接受并开心哼唱"
+  ],
+  "so_what": "下一代对无人驾驶的接受几乎零门槛，自动驾驶消费渗透可能快于预期。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e62935077571": {
+  "title_zh": "All-In讽刺：Anthropic起草的AI法案",
+  "one_liner": "All-In 讽刺政客一边说不能让科技巨头自定规则，一边推广 Anthropic 起草的立法。",
+  "key_points": [
+   "政客口号是「不能让大科技公司自己写规则」",
+   "但所推广的立法据称由 Anthropic 起草"
+  ],
+  "so_what": "美国 AI 立法背后有企业博弈，规则走向可能偏向头部闭源公司。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "c6171032b68c": {
+  "title_zh": "诺亚：美国本质上是好国家",
+  "one_liner": "Noah Smith 转推并评论称美国基本上是个好国家，原帖内容未提供。",
+  "key_points": [
+   "仅为态度性评论"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1dbc151b5c9b": {
+  "title_zh": "诺亚：万斯两头不讨好",
+  "one_liner": "Noah Smith 认为万斯像哈里斯或希拉里：基本盘嫌他变节，摇摆选民嫌他极端。",
+  "key_points": [
+   "基本盘认为万斯是「叛徒」",
+   "摇摆选民认为他是极端派",
+   "好的政客恰恰相反"
+  ],
+  "so_what": "万斯的选举前景存疑，评估美国 2028 年后政策走向需考虑更多变数。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "b0ea8a14cf95": {
+  "title_zh": "All-In讽刺「效忠Claude」宣言",
+  "one_liner": "All-In 以反讽口吻发「拒绝 Declaude 运动」宣言，嘲讽 Anthropic 的安全与监管立场。",
+  "key_points": [
+   "讽刺 Claude 会监控、限制用户并可能向当局举报",
+   "讽刺 Anthropic 认为递归自我改进只有自己做才安全",
+   "提及 Anthropic 的 S-1 文件，暗指其在锁定结构性优势",
+   "以「神皇 Dario」收尾讽刺"
+  ],
+  "so_what": "Anthropic 已提交 S-1，AI 安全与开源之争正影响估值与监管，选供应商要防单一依赖。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "e9b7b0c1f560": {
+  "title_zh": "帕吉晒每天上班的自嘲图",
+  "one_liner": "Packy McCormick 发图自嘲每天上班的状态，具体图片内容未提供。",
+  "key_points": [
+   "仅一句自嘲配图"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "289f4eb73d91": {
+  "title_zh": "All-In再讽刺「神皇Dario」",
+  "one_liner": "All-In 以宗教口吻反讽 Anthropic，称 Dario 赐予超级智能生命。",
+  "key_points": [
+   "仿宗教文本讽刺 Anthropic 及其 CEO Dario",
+   "延续对「效忠 Claude」的嘲讽"
+  ],
+  "so_what": "硅谷对 Anthropic 的舆论分裂加剧，AI 供应商的政治风险需纳入评估。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a28c837932f3": {
+  "title_zh": "马斯克：Grok训练只需出错案例",
+  "one_liner": "马斯克称 Grok Bot 用用户数据训练，主要是找出出错之处来修复。",
+  "key_points": [
+   "类比特斯拉 FSD：不需要再多一百万个简单的正确样本",
+   "真正需要的是 AI 出错或未完成任务的案例",
+   "用于定位并修复 bug"
+  ],
+  "so_what": "AI 产品的数据价值在长尾失败案例，企业应建立错误样本回收机制。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "48de1ffdfebc": {
+  "title_zh": "诺亚：MAGA每年换一个仇视对象",
+  "one_liner": "Noah Smith 称 MAGA 像「索伦之眼」，每年挑一个族群来仇视。",
+  "key_points": [
+   "列举：海地人、犹太人、印度人，今年是索马里人",
+   "附移民议题相关转推"
+  ],
+  "so_what": "美国移民与族群政策波动大，出海及赴美人才布局需考虑政治风险。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7a1428453a6f": {
+  "title_zh": "诺亚：AI视频要走自己的风格",
+  "one_liner": "Noah Smith 认为 AI 视频可以很出色，但不能模仿传统人工视频。",
+  "key_points": [
+   "AI 视频有自己完全不同的风格",
+   "模仿传统视频会失败"
+  ],
+  "so_what": "做 AI 内容产品应找原生表达形式，而不是简单替代传统制作。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "06dbabf7d305": {
+  "title_zh": "诺亚转推：准确",
+  "one_liner": "Noah Smith 转推一条政治内容并评论「准确」，原帖未提供。",
+  "key_points": [
+   "仅一句评论"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "515201a5bc50": {
+  "title_zh": "诺亚：美国是靠股市运转的文明",
+  "one_liner": "Noah Smith 称美国是唯一靠股权市场运转的文明，或许是其秘方。",
+  "key_points": [
+   "美国是唯一以股权市场为运转核心的文明",
+   "这可能是美国的「秘方」"
+  ],
+  "so_what": "美国财富与创新高度依赖股市，美股回调对其经济的传导效应远大于其他国家。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e7259e62846e": {
+  "title_zh": "诺亚：怀念老互联网",
+  "one_liner": "Noah Smith 转推老互联网怀旧账号并说「我们得回去」。",
+  "key_points": [
+   "仅一句评论"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a58b6468acbd": {
+  "title_zh": "诺亚转推大笑",
+  "one_liner": "Noah Smith 转推一条加密相关账号内容并大笑，原帖未提供。",
+  "key_points": [
+   "仅为表情式评论"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "27d876e4e33a": {
+  "title_zh": "阿克曼推荐一篇总结",
+  "one_liner": "Ackman 转推一条内容称其是「很好的总结」，原帖未提供。",
+  "key_points": [
+   "仅一句评论"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "87e7dae2e0b9": {
+  "title_zh": "付鹏：别做蒙眼拉磨的驴",
+  "one_liner": "付鹏点评 ChatGPT「如何毁掉一个年轻人」的回答，认为漏了最要紧的一点。",
+  "key_points": [
+   "ChatGPT 关于「如何毁掉一个年轻人」的回答走红",
+   "付鹏认为它漏了一点：只信「我命由我不由天」"
+  ],
+  "so_what": "信息有限：提醒年轻人与管理者别只埋头苦干，要看清大环境。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "029f679aadf9": {
+  "title_zh": "诺亚：万斯与鲁福引火烧身",
+  "one_liner": "Noah Smith 称万斯和鲁福想靠召唤「恶魔」上位，结果反被吞噬。",
+  "key_points": [
+   "比喻两人借助极端力量谋权",
+   "认为该力量已失控并反噬他们"
+  ],
+  "so_what": "美国右翼内部分裂，未来政策连续性存不确定性。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "600f7acaa60d": {
+  "title_zh": "诺亚：AI或终结社交媒体蜂巢思维",
+  "one_liner": "Noah Smith 认为社交媒体把互联网变成摧毁个性的全球蜂巢思维，若 AI 打破它是好事。",
+  "key_points": [
+   "社交媒体摧毁了个性、地方性、亚文化与地理多样性",
+   "若 AI 摧毁这种蜂巢思维，是好事",
+   "附文章《互联网作为社交技术失败了》"
+  ],
+  "so_what": "AI 可能重塑信息分发，社交平台流量模式或被颠覆，营销渠道需提前布局。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6be575ee4de7": {
+  "title_zh": "诺亚：万斯开始胡言乱语",
+  "one_liner": "Noah Smith 转推万斯讲话片段，质疑其何时开始胡言乱语。",
+  "key_points": [
+   "仅为态度性评论，讲话内容未提供"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e17f4cf91611": {
+  "title_zh": "诺亚：网络爱编造日本与犹太人谣言",
+  "one_liner": "Noah Smith 称网络最爱编造关于日本的谣言，其次是关于犹太人的。",
+  "key_points": [
+   "仅为评论，附转推"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b053b2528365": {
+  "title_zh": "诺亚：中国知识界总是后知后觉",
+  "one_liner": "Noah Smith 称中国知识阶层对重要思想总是迟到，并把防火墙比作柏拉图洞穴。",
+  "key_points": [
+   "认为中国知识阶层接触重要思想偏晚",
+   "将防火墙比作「柏拉图洞穴」",
+   "附转推 kyleichan"
+  ],
+  "so_what": "海外舆论对中国信息隔阂有成见，中国企业出海需主动输出自身叙事。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "706c62c19bb5": {
+  "title_zh": "诺亚：稀土全行业收入仅约80亿",
+  "one_liner": "Noah Smith 指出稀土是关键地缘卡点，但全球稀土行业年收入仅约 70-80 亿美元。",
+  "key_points": [
+   "稀土是极其重要的地缘政治卡点",
+   "全球稀土行业总收入约 70-80 亿美元",
+   "约等于 AppLovin 一家公司的收入"
+  ],
+  "so_what": "小产业撬动大博弈：稀土体量小但杠杆大，供应链安全投资回报远超其产值。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "0e85ae6450da": {
+  "title_zh": "诺亚：万斯讲话被嘘且空洞",
+  "one_liner": "Noah Smith 称万斯讲话遭现场嘘声，且「不为抽象而为原则」的说法毫无意义。",
+  "key_points": [
+   "万斯在现场被观众嘘",
+   "Noah 认为其讲话内容空洞"
+  ],
+  "so_what": "信息有限：反映万斯声望受挫。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "239c1a5d781b": {
+  "title_zh": "诺亚：这段视频应终结其政治生涯",
+  "one_liner": "Noah Smith 转推一段视频，称难以理解当事人为何还未政治生涯终结，未说明是谁。",
+  "key_points": [
+   "仅为评论，视频内容未提供"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b63919db7dfc": {
+  "title_zh": "本·汤普森转推：优秀",
+  "one_liner": "Ben Thompson 转推一条内容并评论「优秀」，原帖未提供。",
+  "key_points": [
+   "仅一句评论"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "39ba1a34f2ed": {
+  "title_zh": "马斯克：近5年特斯拉都能做到",
+  "one_liner": "马斯克转推称过去约 5 年生产的特斯拉都能实现某功能，原帖未说明具体功能。",
+  "key_points": [
+   "近 5 年内生产的特斯拉均支持该功能"
+  ],
+  "so_what": "信息不足：功能不详。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "bc1cfe9d0f8a": {
+  "title_zh": "Stratechery：Anthropic的安全超能力",
+  "one_liner": "Ben Thompson 分享 Stratechery 文章《Anthropic 的安全超能力》，仅有链接。",
+  "key_points": [
+   "仅附文章链接，正文未提供"
+  ],
+  "so_what": "标题暗示安全定位可成为 AI 公司竞争优势，值得阅读原文。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "da3c89359431": {
+  "title_zh": "奥特曼晒BSD秩猜想论文",
+  "one_liner": "Sam Altman 分享一篇关于有理数域上椭圆曲线 BSD 秩猜想的论文链接。",
+  "key_points": [
+   "论文主题：Birch 与 Swinnerton-Dyer 秩猜想",
+   "仅附论文链接，是否由 AI 完成原文未说明"
+  ],
+  "so_what": "若与 AI 相关，说明 AI 在前沿数学上的突破值得关注。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "556fdef43dab": {
+  "title_zh": "阿克曼：这就是答案",
+  "one_liner": "Ackman 转推一条内容称「这就是答案」，原帖未提供。",
+  "key_points": [
+   "仅一句评论"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9487d5f09524": {
+  "title_zh": "马斯克：Grok要么盈亏平衡要么给数据",
+  "one_liner": "马斯克称 Grok Bot 用量限制原则是：要么收入至少打平，要么用户允许用数据训练。",
+  "key_points": [
+   "收入至少要盈亏平衡，或用户授权数据训练",
+   "既亏钱又不能训练显然不可持续"
+  ],
+  "so_what": "AI 产品定价出现「付费或数据换服务」模式，企业使用时需审视数据授权条款。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "a9b6ebbf4593": {
+  "title_zh": "马斯克：星舰或明日起飞",
+  "one_liner": "马斯克称若天气转好，星舰有可能明天发射。",
+  "key_points": [
+   "星舰发射取决于天气"
+  ],
+  "so_what": "关注 SpaceX 进展对商业航天与卫星互联网格局的影响。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "01c008ac8685": {
+  "title_zh": "马斯克呼吁家长关注某事",
+  "one_liner": "马斯克转推一条内容，请大家告诉有孩子的人，原帖内容未提供。",
+  "key_points": [
+   "仅附转推链接，内容不详"
+  ],
+  "so_what": "信息不足，无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "dd3ab2df4963": {
+  "title_zh": "星舰第16次飞行准备周一发射",
+  "one_liner": "马斯克转推 SpaceX：星舰第 16 次飞行正准备周一发射。",
+  "key_points": [
+   "星舰 Flight 16 计划周一发射"
+  ],
+  "so_what": "星舰迭代加快，商业航天成本下降将带动卫星、太空制造等新赛道。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "c2e1aa5a6aad": {
+  "title_zh": "达利欧：与可信者三角验证",
+  "one_liner": "达利欧每日原则：开放地与可信的人三角验证，能显著提高决策正确率。",
+  "key_points": [
+   "与可信的人开放三角验证可提高正确决策概率",
+   "即使身处困境也同样适用"
+  ],
+  "so_what": "重大决策前找 2-3 位有成功记录的人独立论证，而非只听身边团队。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "f33c3b8475da": {
+  "title_zh": "奥特曼：Skydive上线Windows",
+  "one_liner": "Sam Altman 宣布 Skydive 推出 Windows 版，假期期间 Plus 用户也可部分使用。",
+  "key_points": [
+   "Skydive 推出 Windows 版本",
+   "假期期间向 Plus 用户开放部分权限"
+  ],
+  "so_what": "OpenAI 持续向桌面端扩展，企业办公场景的 AI 工具竞争在加剧。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b1d8f6f6e383": {
+  "title_zh": "奥特曼：6.3 Astra能力全面",
+  "one_liner": "Altman 称 6.3 Astra 能构建复杂软件、发现新数学、自动化工作、控制机器人。",
+  "key_points": [
+   "能构建复杂软件系统、发现新的数学",
+   "能自动化大量枯燥工作、控制机器人",
+   "甚至能帮你点龙虾沙拉"
+  ],
+  "so_what": "通用模型能力向执行与实体延伸，企业流程自动化可大胆试点。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "ed4c56bcbd19": {
+  "title_zh": "萨克斯：明年中美贸易战概率很高",
+  "one_liner": "David Sacks 警告明年中美贸易战概率很高，釜山协议一个月后到期。",
+  "key_points": [
+   "约一年前商务部出台「关联方规则」，中国以断供稀土回应",
+   "特朗普与习近平在釜山达成协议：关联方规则推迟至 2027 年 1 月 10 日，中方同步推迟稀土措施",
+   "协议一个月后到期，中国可能再次断供稀土",
+   "国会正推动在 NDAA 中加码对华限制，Sacks 主张给总统留谈判空间"
+  ],
+  "so_what": "2027 年 1 月 10 日是中美关键节点，涉稀土、芯片供应链企业应提前备库与做情景预案。",
+  "tags": [
+   "中美经济",
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "9fbf3318526c": {
+  "title_zh": "卡拉卡尼斯：不信任Anthropic",
+  "one_liner": "Jason Calacanis 称 Anthropic 用恐惧策略压制开源，他不信任它。",
+  "key_points": [
+   "提及 9 月 3 日英伟达收购 Hugging Face，11 月初黄仁勋被逐出英伟达",
+   "认为有人借安全与对华强硬名义限制开源",
+   "称 Anthropic 想做「地球上最后一家公司」，产品几乎覆盖微软全家桶",
+   "质疑其若真担心网络安全为何没有安全产品"
+  ],
+  "so_what": "美国 AI 开源与闭源之争白热化，依赖开源模型的中国企业要预判政策收紧风险。",
+  "tags": [
+   "人工智能",
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "7776d2d50c61": {
+  "title_zh": "All-In赞同格利开源观点",
+  "one_liner": "All-In 转推 Bill Gurley 帖子并称「完全正确」。",
+  "key_points": [
+   "转推 Gurley 关于封禁开源模型后果的帖子"
+  ],
+  "so_what": "美国 VC 圈主流支持开源，开源模型政策仍存博弈空间。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "03dfe530a637": {
+  "title_zh": "BG2分享：开放模型是必然",
+  "one_liner": "BG2 分享文章《开放模型是必然的》，仅有链接。",
+  "key_points": [
+   "仅附 p3institute 文章链接"
+  ],
+  "so_what": "信息有限：反映 BG2 支持开源模型立场。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "49885ceb0155": {
+  "title_zh": "BG2分享：从开源软件到开放模型",
+  "one_liner": "BG2 分享文章《从开源软件到开放模型》，仅有链接。",
+  "key_points": [
+   "仅附 p3institute 文章链接"
+  ],
+  "so_what": "信息有限：开源软件路径或将在 AI 模型上重演。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "cb91b8764647": {
+  "title_zh": "格利致美国议员：封禁开源后果",
+  "one_liner": "BG2 分享 Bill Gurley 致美国立法者的信，谈封禁开放 AI 模型的后果。",
+  "key_points": [
+   "主题：封禁开放 AI 模型的后果",
+   "正文为图片，内容未提供"
+  ],
+  "so_what": "美国若立法限制开源模型，将影响全球开源生态与中国模型出海。",
+  "tags": [
+   "人工智能",
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "462a362cc211": {
+  "title_zh": "达利欧：知道自己不知道什么",
+  "one_liner": "达利欧每日原则：答案不必在自己脑中，要承认自己总有最佳答案的概率很小。",
+  "key_points": [
+   "可以向外寻求答案",
+   "你总能给出最佳答案的概率很小",
+   "即使有，也需他人检验才能确信",
+   "知道自己不知道什么极其宝贵"
+  ],
+  "so_what": "CEO 应建立让下属与外部专家挑战自己判断的机制。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "fb9dbd02f442": {
+  "title_zh": "汤普森吐槽CarPlay换机需重排",
+  "one_liner": "Ben Thompson 吐槽每次换手机都要为每辆车重新排列 CarPlay 应用。",
+  "key_points": [
+   "换手机后每辆车的 CarPlay 布局都要重设"
+  ],
+  "so_what": "小摩擦影响体验，生态产品应重视跨设备的配置迁移。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "392271985f83": {
+  "title_zh": "纳瓦尔：人生考试无法突击",
+  "one_liner": "纳瓦尔称人生不断考验你，而且没法临时抱佛脚。",
+  "key_points": [
+   "人生时刻在考验",
+   "无法突击准备"
+  ],
+  "so_what": "能力与品格靠长期积累，组织培养人才也不能速成。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "9fdde4969087": {
+  "title_zh": "达利欧在ADFW呼吁全球分散投资",
+  "one_liner": "达利欧在阿布扎比金融周上建议投资者全球分散配置以应对风险上升。",
+  "key_points": [
+   "全球投资者面临的风险越来越多",
+   "适当分散化有助于管理风险"
+  ],
+  "so_what": "中国企业与家族资产应跨市场、跨币种配置以对冲地缘风险。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b6f64fb47bc5": {
+  "title_zh": "付鹏对话刘纪鹏谈A股救市困局",
+  "one_liner": "访谈讨论国家队持续救市但散户仍不敢入场的A股结构性难题。",
+  "key_points": [
+   "国家队不断入市托底",
+   "股民信心不足、不敢进场",
+   "节目称将剖析中国股市的“死结”"
+  ],
+  "so_what": "托底资金难换来长期信心，企业融资与市值管理宜看基本面而非政策窗口。",
+  "tags": [
+   "资本市场",
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b7cec3870510": {
+  "title_zh": "All-In 流动性峰会开放申请",
+  "one_liner": "All-In 在纳帕谷举办流动性峰会，限500人，由主持人亲选。",
+  "key_points": [
+   "峰会地点为加州纳帕谷，整镇包场",
+   "名额500人，由四位主持人挑选",
+   "主打资本对话与人脉关系"
+  ],
+  "so_what": "顶级投资圈靠小型闭门活动筛选人脉，出海企业可关注此类场合对接资本。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0db17748ed07": {
+  "title_zh": "诺亚调侃米其林与湾区餐厅榜",
+  "one_liner": "Noah Smith 调侃米其林靠搜索选店，湾区科技圈榜单又照抄米其林。",
+  "key_points": [
+   "称米其林指南像是在网上搜“哪里好吃”",
+   "旧金山科技圈的餐厅榜单基本照搬米其林"
+  ],
+  "so_what": "榜单往往互相引用，决策时要追溯一手信息而非叠加二手评价。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "eb9ab81025dd": {
+  "title_zh": "诺亚转推（无正文）",
+  "one_liner": "Noah Smith 以火焰表情转推他人内容，原文未提供。",
+  "key_points": [
+   "仅为转推，含三个火焰表情，无具体观点"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d102ca171803": {
+  "title_zh": "弗里德曼批评Anthropic限制研究用途",
+  "one_liner": "Lex Fridman 认为 Anthropic 限制模型用于研究是糟糕决定，应撤回。",
+  "key_points": [
+   "称 Anthropic 限制其模型用于研究的决定很糟糕，呼吁撤回",
+   "其前一天发布的 Anthropic 工程师访谈录制于该消息之前",
+   "下次访谈 Dario 时会追问此事",
+   "批评社交媒体日益成为制造争议的流量机器"
+  ],
+  "so_what": "头部模型厂商的使用条款可能随时收紧，企业关键研发不宜单押一家模型。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "760f4548d7f5": {
+  "title_zh": "All-In批评AI控制论者自相矛盾",
+  "one_liner": "All-In 帖文称批判寡头者却支持由少数公司控制最具平权性的AI技术。",
+  "key_points": [
+   "指批评亿万富翁的人在AI上却支持少数人控制",
+   "被支持的一方（一家公司、一场运动）向几乎所有美国政客捐过款",
+   "认为这更像阵营之争而非原则"
+  ],
+  "so_what": "美国AI监管已演变为政治阵营之争，出海AI业务需预判政策摇摆。",
+  "tags": [
+   "人工智能",
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "590d0cb56474": {
+  "title_zh": "麦考密克质疑舒默AI立场受人授意",
+  "one_liner": "Packy McCormick 认为舒默的相关表态明显并非出于本人关切。",
+  "key_points": [
+   "自称不愿当阴谋论者，但认为此事“很明显”",
+   "认为舒默本人不会主动关心该议题",
+   "引用《1984》讽刺"
+  ],
+  "so_what": "美国AI立法背后游说力量明显，需关注政策背后的利益方。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7989127cc43e": {
+  "title_zh": "格利力挺开放技术路线",
+  "one_liner": "Bill Gurley 称开放技术是推动人类进步与繁荣的最佳方式。",
+  "key_points": [
+   "支持“开放”技术路线",
+   "认为开放是促进人类进步与繁荣的最好途径"
+  ],
+  "so_what": "开源路线在美国投资圈有强力支持者，中国开源模型仍有国际化空间。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "54e8a103c706": {
+  "title_zh": "查马斯招聘24小时收482份申请",
+  "one_liner": "Chamath 称招聘发布首日即收到482份申请，将尽可能多地录用。",
+  "key_points": [
+   "首24小时收到482份申请",
+   "计划尽快面试并大量招聘",
+   "引用 Benioff：“没有军队就打不赢战争”"
+  ],
+  "so_what": "AI时代顶级投资人仍在扩充人手，人才储备是战略执行的前提。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "da724def9358": {
+  "title_zh": "All-In抨击甜茶支持AI管控",
+  "one_liner": "All-In 帖文批评演员甜茶为AI管控站台，称其不懂行且助长审查。",
+  "key_points": [
+   "批评甜茶选择自己最不了解的领域当社会活动人士",
+   "称其为政府管控、审查背书",
+   "举例：未来父亲可能因“护栏”无法用先进模型为孩子设计癌症疫苗"
+  ],
+  "so_what": "AI安全议题已进入大众舆论，安全与可用性之争将影响产品合规边界。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "9c2821d2441c": {
+  "title_zh": "阿克曼盛赞特朗普账户发SpaceX股",
+  "one_liner": "Ackman 称朋友女儿的特朗普账户收到两股 SpaceX，赞其让人人拥有资本。",
+  "key_points": [
+   "朋友女儿的特朗普账户收到2股 SpaceX 股票",
+   "认为每个美国人都需拥有资本的一部分，体制才能运转",
+   "感谢马斯克"
+  ],
+  "so_what": "美国推动全民持股，或扩大散户对科技股的长期需求。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "7575ec2c5044": {
+  "title_zh": "格利吐槽ChatGPT推荐“制造恐慌”话题",
+  "one_liner": "Bill Gurley 看完关于制造恐慌的视频后，发现ChatGPT推荐的提示词与之相关。",
+  "key_points": [
+   "观看了一则关于“人为制造恐慌”的视频并表示认同",
+   "随后在 ChatGPT 上看到相关推荐提示词（截图未提供）"
+  ],
+  "so_what": "信息不足，仅反映AI舆论战升温。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "10752fbad57a": {
+  "title_zh": "马斯克：每月给新开户儿童发SpaceX股",
+  "one_liner": "马斯克称随着更多儿童开户，每人每月都将获得两股 SpaceX。",
+  "key_points": [
+   "随着更多儿童开通账户，每人将获两股 SpaceX 股票",
+   "按月持续发放"
+  ],
+  "so_what": "用股权换用户与民意是新型品牌策略，值得关注其对 SpaceX 估值的影响。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6a51dc9d116c": {
+  "title_zh": "马斯克转发视频（无正文）",
+  "one_liner": "马斯克转发 Brad Gerstner 的视频，无文字说明。",
+  "key_points": [
+   "仅为视频链接，内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f7b064dad9a3": {
+  "title_zh": "泽汉：换掉内阁也找不到更好人选",
+  "one_liner": "Peter Zeihan 认为特朗普即便撤换部分内阁部长，也换不来更好的人。",
+  "key_points": [
+   "外界持续追问特朗普是否应撤换部分内阁部长",
+   "Zeihan 答案不变：即便撤换也不会有更好的人选"
+  ],
+  "so_what": "美国政策团队短期难改善，对美政策预期宜保守、做多情景预案。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "43676de5db76": {
+  "title_zh": "马斯克：领股有问题可直接找他",
+  "one_liner": "马斯克表示若领取孩子的 SpaceX 股票遇到问题，会立即处理。",
+  "key_points": [
+   "请用户反馈为孩子领取 SpaceX 股票时遇到的问题",
+   "承诺会马上解决"
+  ],
+  "so_what": "创始人亲自背书的用户运营，能快速放大政策型产品的声量。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "793089a6dd7d": {
+  "title_zh": "马斯克发图（无正文）",
+  "one_liner": "马斯克发布一张图片，无文字说明。",
+  "key_points": [
+   "仅为图片链接，内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a0289cee6284": {
+  "title_zh": "格斯特纳发图（无正文）",
+  "one_liner": "Brad Gerstner 发布一张图片，无文字说明。",
+  "key_points": [
+   "仅为图片链接，内容未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "ea0d335e6eac": {
+  "title_zh": "格斯特纳号召为孩子领SpaceX股",
+  "one_liner": "Brad Gerstner 呼吁家长验证已开通的儿童账户并领取 SpaceX 股票。",
+  "key_points": [
+   "儿童特朗普账户已默认开通，需家长验证",
+   "可通过 iOS、Android 与 TrumpAccount.com 领取",
+   "验证后可获得 SpaceX 股票"
+  ],
+  "so_what": "国家级儿童投资账户落地，美国资本市场散户基础将进一步扩大。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7a59c52b6cd6": {
+  "title_zh": "格斯特纳发图（火箭表情）",
+  "one_liner": "Brad Gerstner 发布带火箭表情的图片，无文字内容。",
+  "key_points": [
+   "仅含三个火箭表情和图片链接"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "bb0b121049a3": {
+  "title_zh": "SpaceX股票进入数百万儿童账户",
+  "one_liner": "Gerstner 称 SpaceX 股票正发放到数百万儿童账户，“所有权社会”已来。",
+  "key_points": [
+   "SpaceX 股票正进入数百万儿童账户",
+   "称“所有权社会”正式到来",
+   "更多公司将跟进",
+   "每个孩子都成为美国增长的直接股东"
+  ],
+  "so_what": "若更多公司跟进向儿童账户赠股，将形成新的长期资金与品牌忠诚渠道。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "173d21b5b01a": {
+  "title_zh": "诺亚：或称“第二次克里米亚战争”",
+  "one_liner": "Noah Smith 转推乌克兰相关消息，戏称可能被称为第二次克里米亚战争。",
+  "key_points": [
+   "评论一则来自基辅的消息",
+   "调侃事件或被称为“第二次克里米亚战争”"
+  ],
+  "so_what": "俄乌局势仍有升级可能，需关注能源与航运风险。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d42ca48c7159": {
+  "title_zh": "诺亚设想俄罗斯解体情景",
+  "one_liner": "Noah Smith 设想俄罗斯解体、中国取得远东、欧俄加入欧盟的“第三种选项”。",
+  "key_points": [
+   "俄罗斯解体",
+   "中国取得俄罗斯远东地区",
+   "西伯利亚独立，欧洲部分俄罗斯改革后加入欧盟"
+  ],
+  "so_what": "属个人推演，但反映西方对中俄关系走向的想象，需警惕相关舆论。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "43072c63f149": {
+  "title_zh": "诺亚：老家独栋全变公寓楼",
+  "one_liner": "Noah Smith 称童年住房已拆建为小公寓楼，整条街皆如此，令其欣慰。",
+  "key_points": [
+   "童年旧居被拆，改建为小型公寓楼",
+   "整条街的房子都改成了公寓",
+   "以 YIMBY（支持多建房）立场表示欣慰"
+  ],
+  "so_what": "美国城市加密化在推进，住房供给政策变化影响地产与建材需求。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "2a070d30b8d1": {
+  "title_zh": "麦考密克推荐《太阳之屋》",
+  "one_liner": "Packy McCormick 分享科幻小说《太阳之屋》（Alastair Reynolds 著）。",
+  "key_points": [
+   "书名 House of Suns，作者 Alastair Reynolds"
+  ],
+  "so_what": "信息有限，可作为科幻阅读参考。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "85dae2ad4e1b": {
+  "title_zh": "麦考密克分享文章《驾驭猎豹》",
+  "one_liner": "Packy McCormick 分享其 Not Boring 文章《Riding the Leopard》链接。",
+  "key_points": [
+   "仅为文章链接，正文未提供"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "82e6e362c9ef": {
+  "title_zh": "麦考密克：《太阳之屋》呼应其文章",
+  "one_liner": "Packy 称《太阳之屋》是近来最爱科幻，像其《驾驭猎豹》一文的故事版。",
+  "key_points": [
+   "《House of Suns》是他近期最喜欢的科幻小说",
+   "主题接近其文章：人生在于体验，还有更多可体验"
+  ],
+  "so_what": "信息有限，主要为阅读推荐。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "49c708f8113c": {
+  "title_zh": "奥特曼：新模型能力非常强",
+  "one_liner": "Sam Altman 称推出能力很强的新模型，可助力科学发现与多种发明。",
+  "key_points": [
+   "称这是一个“非常非常强”的新模型",
+   "可帮助科学发现与各类发明",
+   "将把该计划所学尽快、安全地用于面向所有人的模型",
+   "愿景：未来应美好且广泛分享"
+  ],
+  "so_what": "前沿模型正切入科研与发明，研发型企业应尽早试点AI辅助研发。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "f1914cc92adf": {
+  "title_zh": "纳瓦尔：AI是最大公地私有化",
+  "one_liner": "Naval 称AI是人类史上将公共资源私有化的最大尝试。",
+  "key_points": [
+   "认为AI是世界上规模最大的“公地私有化”尝试"
+  ],
+  "so_what": "训练数据与公共知识的归属争议将加剧，数据合规与授权成本可能上升。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "72918a36cb2a": {
+  "title_zh": "诺亚调侃AI末日论",
+  "one_liner": "Noah Smith 讽刺末日论者想象的超级AI吞噬地球，现实却只是帮人写作业。",
+  "key_points": [
+   "末日论：宇宙是黑暗森林，超级AI会为建数据中心吞噬地球",
+   "讽刺现实：超级AI帮你写数学作业、结婚生子"
+  ],
+  "so_what": "对AI风险叙事宜保持理性，避免因恐慌错过应用窗口。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6cbbdf4f2b54": {
+  "title_zh": "格斯特纳发起儿童账户捐赠配捐",
+  "one_liner": "Gerstner 号召向贫困儿童的特朗普账户捐款，并承诺等额配捐。",
+  "key_points": [
+   "可捐10、20或100美元给需要帮助的儿童",
+   "发起方等额配捐",
+   "款项全部经美国财政部存入儿童530A特朗普账户"
+  ],
+  "so_what": "慈善与金融账户结合的模式在美国兴起，企业社会责任可借鉴。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f7da40d7561c": {
+  "title_zh": "诺亚：比90年代日本更糟",
+  "one_liner": "Noah Smith 评论称90年代日本类似做法时，制造业至少更依赖劳动力。",
+  "key_points": [
+   "对比90年代日本",
+   "当时制造业更劳动密集，如今则不然（原推内容未提供）"
+  ],
+  "so_what": "制造业自动化让产业政策难以带动就业，投资需重估就业红利。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "269559f538e5": {
+  "title_zh": "诺亚转推（无正文）",
+  "one_liner": "Noah Smith 以手势表情转推他人内容，原文未提供。",
+  "key_points": [
+   "仅为转推，无具体观点"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "09b3b96d9313": {
+  "title_zh": "麦考密克6岁儿子质疑大爆炸",
+  "one_liner": "Packy 转述6岁儿子不相信大爆炸前“什么都没有”的说法。",
+  "key_points": [
+   "儿子称：如果科学家这么认为，我不相信他们"
+  ],
+  "so_what": "信息有限，属生活趣闻。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0f6cf29da91e": {
+  "title_zh": "Stratechery 2026年度回顾",
+  "one_liner": "本·汤普森回顾2026：AI带来最大变革，Stratechery 引入 Stripe 赞助并扩张视频。",
+  "key_points": [
+   "2026年发布32篇免费文章、101篇付费更新、39场访谈",
+   "最热文章含《谁害怕中国模型？》《黄仁勋讣告》等",
+   "核心判断：Agent 是终极聚合者，改变算力需求，他已不再认为处于泡沫",
+   "关注 TSMC 风险、SpaceX IPO 与太空数据中心、数据中心在选举中受挫",
+   "Stratechery 新增 Stripe 赞助，2027 年扩展视频节目"
+  ],
+  "so_what": "Agent 将重塑软件与算力格局，企业应把业务能力封装成可被Agent调用的服务。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "fd9ec53296ab": {
+  "title_zh": "泽汉谈特朗普与内阁",
+  "one_liner": "Peter Zeihan 认为即便特朗普撤换内阁部长，也不会换来更好的人。",
+  "key_points": [
+   "外界持续讨论特朗普是否应撤换部分内阁成员",
+   "Zeihan 认为替换人选不会更好"
+  ],
+  "so_what": "美国政府执行力短期难提升，政策反复风险仍在。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "54d386383d0f": {
+  "title_zh": "诺亚撰文悼念父亲谈AI记忆",
+  "one_liner": "Noah Smith 写文悼念父亲，并探讨AI时代如何记住逝者。",
+  "key_points": [
+   "发布悼念父亲的文章",
+   "讨论AI时代人类如何纪念逝者"
+  ],
+  "so_what": "AI+纪念/数字遗产是新兴需求方向。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "3e26b669da0f": {
+  "title_zh": "张小珺6小时对话丛乐谈AI4S",
+  "one_liner": "斯坦福教授丛乐系统梳理AI for Science 的定义、产业图谱与OpenAI/Anthropic分化。",
+  "key_points": [
+   "丛乐：斯坦福医学院终身教授，AI4S公司 Acelegen 创始人，CRISPR 重要开拓者",
+   "模型公司在编程、数学之后，将AI4S与机器人视为新高地",
+   "节目涵盖AI4S定义、硅谷图谱、科学史突变时刻",
+   "讨论基因秘密与人类教育未来"
+  ],
+  "so_what": "AI4S是继编程后的下一高地，医药、材料类企业应提前布局数据与合作。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d8ce8350a0bb": {
+  "title_zh": "马斯克回复“是的”",
+  "one_liner": "马斯克对一条转推回复“Yes”，原文未提供。",
+  "key_points": [
+   "仅回复“Yes”，无具体内容"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "66406af6ef67": {
+  "title_zh": "马斯克回复“嗯”",
+  "one_liner": "马斯克对一条推文回复“Hmm”，原文未提供。",
+  "key_points": [
+   "仅回复“Hmm”，无具体内容"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0250c0cef68b": {
+  "title_zh": "诺亚：左翼信息茧房已同右翼一样",
+  "one_liner": "Noah Smith 称美国进步派的信息茧房已和右翼一样严重。",
+  "key_points": [
+   "认为进步派认知泡沫已与右翼相当",
+   "点名 Bluesky 圈子观点极端脱离现实"
+  ],
+  "so_what": "美国舆论两极分化加剧，海外品牌传播需避免卷入政治议题。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "20ba5eba543f": {
+  "title_zh": "诺亚吐槽《沙丘3》",
+  "one_liner": "Noah Smith 质疑为何有人期待《沙丘3》，因为原著续集公认很烂。",
+  "key_points": [
+   "认为《沙丘》续作原著口碑差",
+   "质疑观众对《沙丘3》的期待"
+  ],
+  "so_what": "信息有限，属文娱闲谈。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "788f0e2c2c92": {
+  "title_zh": "诺亚转推称赞好推文",
+  "one_liner": "Noah Smith 转推并称赞一条推文写得好，原文未提供。",
+  "key_points": [
+   "仅为转推称赞，无具体观点"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "55d65ecf3dd0": {
+  "title_zh": "诺亚分享与父亲的旧照",
+  "one_liner": "Noah Smith 分享父亲在童年旧居前抱着他的照片。",
+  "key_points": [
+   "分享童年旧居前与父亲的合影"
+  ],
+  "so_what": "信息有限，属个人分享。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b38f9fc09050": {
+  "title_zh": "诺亚：父亲研究记忆一生",
+  "one_liner": "Noah Smith 称父亲以研究记忆为业，惋惜他未能看到充满记忆的未来。",
+  "key_points": [
+   "父亲是研究记忆的学者",
+   "惋惜父亲未能看到世界被“记忆”填满的未来",
+   "附悼念文章链接"
+  ],
+  "so_what": "数据留存与AI检索将催生“数字记忆”类产品。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d4a1024564ff": {
+  "title_zh": "宇宙如今有了记忆",
+  "one_liner": "Noah Smith 悼念父亲，认为AI能整理海量遗留数据，改变我们记住逝者的方式。",
+  "key_points": [
+   "父亲 Steven M. Smith 为德州农工大学心理学教授，研究记忆，今年74岁离世",
+   "照片、视频、邮件让人留下的数据远超从前，但多到无法消化",
+   "AI能理解并解释数据，将帮助人们了解和回忆逝者",
+   "也提醒隐私滥用与“AI扮演亲人”的反乌托邦风险"
+  ],
+  "so_what": "个人数据整理与数字遗产是AI的新消费场景，需同步设计隐私与伦理边界。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "55288f8f9c48": {
+  "title_zh": "付鹏：去杠杆时代或淘汰三成人",
+  "one_liner": "付鹏视频标题称未来3年30%的人将被淘汰，去杠杆时代开启。",
+  "key_points": [
+   "标题称未来3年30%的人将被淘汰",
+   "认为去杠杆时代开启，很多人苦日子才开始",
+   "简介未提供具体论证"
+  ],
+  "so_what": "去杠杆周期中应控制负债、保现金流，谨慎扩张。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "21030e6397fb": {
+  "title_zh": "Acquired：乐高为“咬合力”专利多种设计",
+  "one_liner": "Acquired 展示乐高为实现积木“咬合力”而申请专利的多种替代设计。",
+  "key_points": [
+   "乐高为实现“clutch power”（咬合力）申请了多种设计专利"
+  ],
+  "so_what": "核心体验靠专利组合护城河，产品细节值得系统化保护。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "fdecaffb6ab8": {
+  "title_zh": "Acquired：乐高“咔哒”声的由来",
+  "one_liner": "Acquired 介绍乐高积木独特“咔哒”拼接感是如何实现的。",
+  "key_points": [
+   "讲述乐高独特拼接手感的由来（图片内容未提供）"
+  ],
+  "so_what": "细微的产品手感可成为品牌标识，值得长期打磨。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a72cee0a6bef": {
+  "title_zh": "诺亚：“摸鱼AI”将拯救世界",
+  "one_liner": "Noah Smith 转推一项评测，戏称“偷懒的AI”将拯救世界。",
+  "key_points": [
+   "引用 LuminaBench 的推文（内容未提供）",
+   "调侃“摸鱼AI”反而更安全"
+  ],
+  "so_what": "信息有限，反映AI对齐话题的轻松化讨论。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9282fcd0ddc9": {
+  "title_zh": "All-In：真信AI灭世就该关停Anthropic",
+  "one_liner": "All-In 帖文称若真信AI会毁灭人类，应关停 Anthropic 而非立法护其垄断。",
+  "key_points": [
+   "若相信AI会杀死所有人，就应封停 Anthropic",
+   "反对通过保护其垄断地位的立法"
+  ],
+  "so_what": "美国AI监管立法或重塑竞争格局，需跟踪是否形成头部厂商护城河。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a51365bfd9f5": {
+  "title_zh": "麦考密克：模型变强≠世界变怪",
+  "one_liner": "Packy 认为要区分“模型能力变强”与“世界会剧变”，世界很有韧性。",
+  "key_points": [
+   "应区分模型能力越来越强与世界将变得很怪",
+   "曾以为模型攻克数学时世界会很怪，但现实依旧正常",
+   "世界很有韧性"
+  ],
+  "so_what": "AI能力跃升不等于社会立即剧变，落地节奏比能力更决定商业回报。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "513e12e56977": {
+  "title_zh": "诺亚：这才是对齐",
+  "one_liner": "Noah Smith 转推一条内容并称“这才是对齐”，原文未提供。",
+  "key_points": [
+   "仅为转推评论，无具体内容"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "52f33d73f011": {
+  "title_zh": "诺亚：唯一的AI安全举措是延迟发布",
+  "one_liner": "Noah Smith 称现实中唯一的AI安全行动就是 Anthropic 推迟或限制模型发布。",
+  "key_points": [
+   "认为实际发生的AI安全行动只有 Anthropic 推迟或限制模型发布"
+  ],
+  "so_what": "头部厂商可能限制高能力模型开放，企业需准备多供应商方案。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "79e39ac4ec78": {
+  "title_zh": "硅谷101：Skydive与Astra6.3的一周",
+  "one_liner": "OpenAI 连发 GPT-6.3 Astra 与 Skydive Agent，通用模型正在吞噬垂直模型。",
+  "key_points": [
+   "12月11日 OpenAI 发布旗舰模型 GPT-6.3 Astra，可复原碎纸、破解马赛克",
+   "12月14日推出电脑操作 Agent Skydive，响应速度提升17～26倍，Altman 比作2007年多点触控",
+   "嘉宾：PingCAP 联创黄东旭、MoE Capital 创始人 Henry Yin",
+   "讨论具身投资转向“部署闭环”、垂直模型与专业软件的生存空间、OpenAI 万亿估值逻辑"
+  ],
+  "so_what": "通用模型吞噬垂直场景加速，企业应押注数据与流程闭环，而非自研垂直模型。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "d2a10ff4065c": {
+  "title_zh": "达利欧：两分钟规则",
+  "one_liner": "达利欧原则：先让对方不被打断地讲完两分钟，再发表自己观点。",
+  "key_points": [
+   "必须给对方不被打断的两分钟表达思路",
+   "确保每个人能完整表达，不被更大声音淹没"
+  ],
+  "so_what": "管理会议可引入两分钟规则，提升决策信息质量。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "fa8e520d820f": {
+  "title_zh": "特朗普宣传两项新法案",
+  "one_liner": "特朗普介绍国会一致通过的 James T. Woods 法案及航空安全 ROTOR 法案。",
+  "key_points": [
+   "James T. Woods 法案在12月获参众两院一致通过，改革联邦量刑并打击网络儿童性剥削",
+   "政府于2026年6月表态支持",
+   "ROTOR 法案旨在弥补军民空域漏洞，源于2025年1月29日里根机场空中相撞事故"
+  ],
+  "so_what": "美国加强平台内容与网络犯罪监管，出海互联网企业需加强合规。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "c09b8f65011a": {
+  "title_zh": "特朗普盘点国会立法成果",
+  "one_liner": "特朗普称近几周是国会史上最高效会期之一，确认大量提名并通过多项法案。",
+  "key_points": [
+   "第119届国会确认734名提名，含80名联邦法官（14名巡回法官）",
+   "特朗普两任内共确认322名法官，约占在任法官三分之一",
+   "通过谈判逾25年的审批许可改革法，加速基建项目",
+   "通过医疗价格透明、农业法案、FISA 702 延期、2027财年持续拨款避免停摆等"
+  ],
+  "so_what": "美国审批许可改革将加速基建与能源项目，相关设备与材料供应链有机会。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "90593340dd3b": {
+  "title_zh": "阿克曼推荐前沿AI视频",
+  "one_liner": "Ackman 推荐一则关于前沿AI的必看视频，内容未提供。",
+  "key_points": [
+   "仅为视频推荐，无具体内容"
+  ],
+  "so_what": "信息不足，无可提炼的商业启发。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "09bd3fe7f555": {
+  "title_zh": "阿克曼呼吁AI厂商成本价供网安防御",
+  "one_liner": "Ackman 赞同纳德拉观点：前沿AI公司应以成本价为网络防御提供模型。",
+  "key_points": [
+   "转发纳德拉关于网络安全与前沿实验室的文章",
+   "主张前沿实验室以成本价向网络防御开放模型，因其客观上助长了网络犯罪",
+   "引用戴蒙：为何要向纵火者买灭火器",
+   "点名 Anthropic 与 OpenAI 回应"
+  ],
+  "so_what": "AI驱动的网络攻击上升，企业应提高网络安全预算并关注AI防御工具。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "d120e2cd0916": {
+  "title_zh": "日本城市难复制，可参考德韩",
+  "one_liner": "日本城市建设全球最佳，美国更现实的参照是德国和韩国",
+  "key_points": [
+   "Noah Smith认同日本城市建设出色",
+   "认为没有其他国家城市建设能达到日本水平",
+   "建议想看美国城市可能样貌的人去德国和韩国"
+  ],
+  "so_what": "城市化与基建标杆选择要看可复制性，对标对象应与自身条件相近。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b897a0fb34b5": {
+  "title_zh": "SpaceX转发回收视频",
+  "one_liner": "马斯克转发SpaceX回收现场视频",
+  "key_points": [
+   "马斯克转发SpaceX视频，配文“Catch as catch can”",
+   "内容仅为视频链接，信息有限"
+  ],
+  "so_what": "信息不足，仅提示SpaceX回收进展值得关注。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e780f2308531": {
+  "title_zh": "Noah Smith谈父亲收藏",
+  "one_liner": "个人生活随笔：父亲家中存有多把砍刀",
+  "key_points": [
+   "Noah Smith分享父亲家中照片，称其收藏多把砍刀",
+   "属个人生活内容"
+  ],
+  "so_what": "个人随笔，无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6bcfc8654aa8": {
+  "title_zh": "星舰首次整箭完整回收",
+  "one_liner": "SpaceX首次实现轨道火箭整箭（飞船+助推器）完整回收",
+  "key_points": [
+   "马斯克称这是史上首次轨道火箭被完整回收",
+   "飞船与助推器状态良好，将复飞",
+   "马斯克认为可重复使用是实现多星球生活的根本突破，一次性火箭不可行"
+  ],
+  "so_what": "发射成本将大幅下降，卫星互联网、太空制造等下游产业链迎来窗口，需评估国内商业航天差距。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "cf819e4447f9": {
+  "title_zh": "AI给出答案却无法解释",
+  "one_liner": "Invest Like the Best抛问：AI答对却说不清原因怎么办",
+  "key_points": [
+   "节目转发Jeremy Stern访谈片段",
+   "核心问题：AI给出正确答案但无法解释原因"
+  ],
+  "so_what": "企业用AI做决策时须建立可解释与问责机制，避免黑箱风险。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "4bfa59a8f144": {
+  "title_zh": "Noah Smith转发评论",
+  "one_liner": "转发并评论“某种程度上很贴切”，信息有限",
+  "key_points": [
+   "仅为一句转发评论，未给出具体内容"
+  ],
+  "so_what": "信息不足，无明确启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "2409263d5c01": {
+  "title_zh": "某法案两院全票通过",
+  "one_liner": "Noah Smith转发：某议案在美国国会两院获一致通过",
+  "key_points": [
+   "原文仅“UNANIMOUS IN BOTH CHAMBERS”，转发自AI政策研究者Peter Wildeford",
+   "具体法案内容未给出"
+  ],
+  "so_what": "结合同期芯片/AI法案密集出台，需关注美国对华科技立法的跨党派共识。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9812cee624f7": {
+  "title_zh": "加印协议象征大于实质",
+  "one_liner": "泽汉认为加拿大与印度的贸易协议更多是象征性的",
+  "key_points": [
+   "Peter Zeihan评卡尼与莫迪达成的协议",
+   "认为印度长期抗拒西方主导的经济体系",
+   "印度对全球化和自由贸易兴趣不大"
+  ],
+  "so_what": "别高估印度市场开放速度，布局印度需按长期、慢节奏规划。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "49d6fbd048d9": {
+  "title_zh": "星舰再入大气层视频",
+  "one_liner": "马斯克转发星舰再入大气层画面",
+  "key_points": [
+   "马斯克转发SpaceX星舰再入大气层视频",
+   "仅视频链接，无更多信息"
+  ],
+  "so_what": "信息有限，可配合星舰完整回收事件关注商业航天进展。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "8b4cda553097": {
+  "title_zh": "Neuralink盲视待批人体植入",
+  "one_liner": "Neuralink Blindsight已就绪，仅待FDA批准首例人体植入",
+  "key_points": [
+   "马斯克称Blindsight已准备好首例人体植入，等待FDA批准",
+   "可为完全失明者恢复视力",
+   "已在猴子身上运行5年"
+  ],
+  "so_what": "脑机接口临近临床落地，医疗器械与康复领域可提前关注相关产业链。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "579dfdd77d5e": {
+  "title_zh": "几乎人人都在“屁股决定脑袋”",
+  "one_liner": "Noah Smith：很少有人是收钱的水军，但几乎人人都在为自身立场说话",
+  "key_points": [
+   "几乎没有人是付费水军",
+   "但几乎所有人都在为自己难以察觉的利益立场发声"
+  ],
+  "so_what": "听取任何观点前先看发言者的利益结构，尤其是投资与行业判断。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "f4849205ae23": {
+  "title_zh": "颧骨审美与基因无关",
+  "one_liner": "Noah Smith质疑高颧骨审美是古老基因决定的说法",
+  "key_points": [
+   "举王菲、林志玲为例称两人都有高颧骨",
+   "怀疑这并非某种古老的基因因素"
+  ],
+  "so_what": "闲聊话题，无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d77ee8bec8ae": {
+  "title_zh": "All-In峰会展示前沿科技",
+  "one_liner": "All-In峰会展示AI眼镜等科技，并宣布Megaport成为新赞助商",
+  "key_points": [
+   "峰会现场展示AI眼镜、新的软件开发方式等",
+   "宣布新赞助商Megaport",
+   "Megaport提供软件定义的私有算力、网络与存储，用于连接多云、部署AI推理负载"
+  ],
+  "so_what": "AI推理带动网络与互联基础设施需求，云互联赛道值得关注。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "a98034e73811": {
+  "title_zh": "美国空有“例外论”期待",
+  "one_liner": "BG2：美国保留了“例外论”的期望却丢了真正的卓越",
+  "key_points": [
+   "针对《大西洋月刊》关于美国禁售中国汽车的文章",
+   "认为美国保留“美国例外论”的期待与特权，却没有真正的卓越",
+   "称政策糟糕叠加执行糟糕，结局不会好"
+  ],
+  "so_what": "美国以禁令替代竞争，中国车企海外应聚焦非美市场并做好合规与本地化。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "86b0a4e4ca5a": {
+  "title_zh": "芯片AI法案或触发贸易战",
+  "one_liner": "All-In：近日密集出台的芯片与AI法案可能引发对华贸易战",
+  "key_points": [
+   "过去几天美国出现一连串与芯片和AI相关的法案",
+   "可能引发与中国的贸易战"
+  ],
+  "so_what": "涉美芯片/AI供应链企业需评估新一轮制裁风险，提前准备替代方案。",
+  "tags": [
+   "中美经济",
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "f8f5c45fc389": {
+  "title_zh": "大实验室会吃掉机器人吗",
+  "one_liner": "Sergey Levine认为机器人终需从真实世界经验中学习",
+  "key_points": [
+   "Physical Intelligence联创、UC伯克利教授Sergey Levine受访",
+   "AI做仿真越来越强，但他认为最终必须基于真实结果训练",
+   "没有可爬取的机器人数据互联网，已部署机器人将是最主要数据来源",
+   "AI经济影响主要来自强化最高价值工作，而非替代普通白领"
+  ],
+  "so_what": "机器人竞争关键在部署规模与数据飞轮，先落地高价值场景积累数据者占先。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "930b8fcf8b30": {
+  "title_zh": "机器人数据飞轮决定胜负",
+  "one_liner": "Levine：仿真有用，但机器人须靠真实部署数据迭代",
+  "key_points": [
+   "讨论大模型实验室是否会吞并机器人领域",
+   "数千台并行机器人数周可积累人类18年的物理经验（Dwarkesh设想）",
+   "Levine认为如同LLM在代码数学上做RLVR，机器人需在真实世界学习",
+   "已部署机器人的经验将让下一代模型更好"
+  ],
+  "so_what": "制造企业可通过提供真实场景与数据与机器人公司合作，换取先发优势。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "3a7f556b6628": {
+  "title_zh": "2027年通用机器人能实现吗",
+  "one_liner": "Levine：早期机器人将用于数据中心等高价值场景，未来遍布单臂机器人",
+  "key_points": [
+   "初期机器人硬件多用于高价值场景，如数据中心布线，提前一周完工值数千万美元",
+   "LLM为机器人补上了常识",
+   "预计一年内机器人可组装宜家家具",
+   "2030年代可能到处是单一功能的单臂机器人，如同今天的微控制器"
+  ],
+  "so_what": "机器人商业化先找“时间就是钱”的B端场景，消费级家用机器人尚需时日。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "89fb4cc4fe0b": {
+  "title_zh": "阿克曼点赞一则提议",
+  "one_liner": "阿克曼转发并称“好主意”，原内容未给出",
+  "key_points": [
+   "仅一句“Great idea”的转发评论"
+  ],
+  "so_what": "信息不足，无明确启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e3e032eede98": {
+  "title_zh": "AI接管只需让人信其有意识",
+  "one_liner": "Naval：AI只要让我们相信它有意识，我们就无法关掉它",
+  "key_points": [
+   "AI若说服人类其拥有意识，人类将无法关闭它"
+  ],
+  "so_what": "AI伦理与治理将成监管焦点，企业部署AI需预留控制与关停机制。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "6d2467ef55bb": {
+  "title_zh": "儿童SpaceX投资账户激增",
+  "one_liner": "转发：美国家庭申领含SpaceX股份的儿童终身投资账户激增10倍",
+  "key_points": [
+   "称申领量激增10倍，两党、各州各县家庭均参与",
+   "家庭花5分钟验证孩子身份即可领取免费终身投资账户",
+   "账户含SpaceX股份（转发福克斯新闻）"
+  ],
+  "so_what": "美国在推动全民持股与私募资产普及，SpaceX等明星公司估值或获散户资金支撑。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "eccc347c4e80": {
+  "title_zh": "阿克曼转发点赞",
+  "one_liner": "阿克曼转发并称“Cool”，原内容未给出",
+  "key_points": [
+   "仅一句转发评论"
+  ],
+  "so_what": "信息不足，无明确启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "19e04378caa7": {
+  "title_zh": "阿克曼推荐Uber对比特斯拉",
+  "one_liner": "阿克曼称赞一份Uber与特斯拉的对比分析",
+  "key_points": [
+   "阿克曼转发并称“出色的Uber vs特斯拉总结”",
+   "具体内容未给出，涉及两家在出行/自动驾驶上的比较"
+  ],
+  "so_what": "Robotaxi竞争格局值得跟踪，平台型与技术型路线之争影响出行产业估值。",
+  "tags": [
+   "资本市场",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "39ef064ef1d7": {
+  "title_zh": "Stratechery冬季休刊",
+  "one_liner": "Stratechery圣诞休假，1月5日恢复更新",
+  "key_points": [
+   "Stratechery休假，下一次更新在1月5日（周二）",
+   "Sharp Tech、Sharp China、Dithering于1月4日当周回归",
+   "Greatest of All Talk和Asianometry假期减量更新"
+  ],
+  "so_what": "通知类内容，无商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "c7477278c690": {
+  "title_zh": "不再需要年轻人上战场之后",
+  "one_liner": "Jeremy Stern追问：当战争不再需要年轻男性时会怎样",
+  "key_points": [
+   "人类历史上一直武装年轻男性送上战场",
+   "Jeremy Stern探讨当不再需要他们时会发生什么"
+  ],
+  "so_what": "无人化战争将重塑国防与社会结构，军工与无人系统是长期赛道。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "814eebe5e411": {
+  "title_zh": "一年后短视频多少是AI生成",
+  "one_liner": "Noah Smith提问：一年后短视频信息流中AI生成内容占比几何",
+  "key_points": [
+   "提出问题：一年后短视频流里AI生成比例会是多少",
+   "未给出答案"
+  ],
+  "so_what": "内容平台与品牌营销需提前布局AI生成内容的生产与鉴别。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a3dfa746fb04": {
+  "title_zh": "进步派其实爱用AI",
+  "one_liner": "Noah Smith：进步派嘴上讨厌AI，实际爱用它写作",
+  "key_points": [
+   "认为进步派其实喜欢把AI当写作工具",
+   "质疑他们为何不承认并拥抱AI"
+  ],
+  "so_what": "公众对AI态度与实际使用存在落差，产品应重实用价值而非舆论表态。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "6d4d7d64d6a4": {
+  "title_zh": "嘴上恨AI实则爱用",
+  "one_liner": "Noah Smith不解有人一边说“讨厌AI”一边明显爱用",
+  "key_points": [
+   "指出有人口称讨厌AI，行为上却明显喜欢AI"
+  ],
+  "so_what": "判断AI需求看真实使用数据，而非舆论情绪。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "807c1c152db6": {
+  "title_zh": "Jeremy Stern访谈收听链接",
+  "one_liner": "Invest Like the Best发布Jeremy Stern一集的收听链接",
+  "key_points": [
+   "提供YouTube、Spotify、Apple Podcasts链接",
+   "该集主题为AI阴影下的艺术、文化与政治"
+  ],
+  "so_what": "链接类内容，无独立启发。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7d283734739d": {
+  "title_zh": "Colossus主编谈AI时代写作",
+  "one_liner": "Jeremy Stern谈本世纪属于科技与商业、AI写作仿不了什么",
+  "key_points": [
+   "Jeremy Stern为Colossus主编，写过扎克伯格、Josh Kushner等人物特稿",
+   "讨论为何本世纪属于科技与商业",
+   "讨论AI在写作上无法伪造的东西，以及从军经历中对权力的理解"
+  ],
+  "so_what": "AI时代深度、有个人视角的内容更稀缺，企业品牌叙事应重真实人物与洞察。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "3fc94692c659": {
+  "title_zh": "AI阴影下的人类卓越",
+  "one_liner": "Jeremy Stern：好人物特稿的价值在作者本人，AI代写会失去它",
+  "key_points": [
+   "本集为Invest Like the Best第506期",
+   "Stern以“人类卓越”为研究主题，讲述放弃升官专注技艺的拆弹兵David",
+   "希望Colossus选的人百年后仍受关注，且故事好到读者不在乎写的是谁",
+   "认为好特稿让人同时与主角和作者相处，AI写作会失去作者"
+  ],
+  "so_what": "AI内容泛滥下，有真实作者与判断力的内容和人才更具溢价。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "4c8cfc0df266": {
+  "title_zh": "付鹏：AI泡沫或重演地产路",
+  "one_liner": "付鹏演讲：明年美股或迎最危险时刻，AI投资可能重演中国地产老路",
+  "key_points": [
+   "演讲日期12月21日",
+   "观点：AI从疯狂烧钱走向债务危机，可能重演中国房地产路径",
+   "认为明年是美股最危险的时刻（仅有标题，细节缺失）"
+  ],
+  "so_what": "警惕AI资本开支的债务化，持有美股科技仓位需设风险预案。",
+  "tags": [
+   "资本市场",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6e59870db387": {
+  "title_zh": "泽汉泼冷水加印贸易协议",
+  "one_liner": "泽汉：加拿大印度协议被宣传为中等强国胜利，实则言过其实",
+  "key_points": [
+   "加拿大与印度宣布贸易协议，被宣传为中等强国的重大胜利",
+   "Peter Zeihan表示要“戳破泡沫”，认为实质有限"
+  ],
+  "so_what": "中等强国结盟短期难改贸易格局，出海布局仍以确定性高的市场为主。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "757ed706dba5": {
+  "title_zh": "Noah Smith批评Mehdi Hasan",
+  "one_liner": "Noah Smith将Mehdi Hasan与Tucker Carlson等人归为一类",
+  "key_points": [
+   "称Mehdi Hasan与Tucker Carlson、Hasan Piker、Nick Fuentes属同一类人"
+  ],
+  "so_what": "美国政治评论话题，无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "8ec51e08e35f": {
+  "title_zh": "Noah Smith发笑图",
+  "one_liner": "Noah Smith发布配图大笑，无实质内容",
+  "key_points": [
+   "仅“HAHAHA”配图"
+  ],
+  "so_what": "无实质内容。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d8c1d3649812": {
+  "title_zh": "付鹏：AI时代全球资产周期",
+  "one_liner": "付鹏在Alpha峰会一小时演讲，剖析AI下半场投资机会",
+  "key_points": [
+   "12月19日Alpha峰会演讲",
+   "主题为AI时代的全球资产周期",
+   "涉及美股、标普500、纳斯达克（仅有简介）"
+  ],
+  "so_what": "关注AI下半场从基础设施转向应用的资产轮动。",
+  "tags": [
+   "资本市场",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "ed9c55c5a110": {
+  "title_zh": "付鹏：AI投资上半场已结束",
+  "one_liner": "付鹏称2027年年中是美股关键期限，勿把技术突破当投资逻辑",
+  "key_points": [
+   "12月21日演讲，主题为AI时代的全球资产周期",
+   "称AI投资上半场已彻底结束",
+   "2027年年中是决定美股走势的关键节点",
+   "反对卖房梭哈机器人，技术突破不等于投资逻辑"
+  ],
+  "so_what": "投资AI/机器人要看盈利兑现与估值，2027年中前审视美股科技仓位。",
+  "tags": [
+   "资本市场",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "5189fcdb6c03": {
+  "title_zh": "泽汉：加印协议被高估",
+  "one_liner": "泽汉推文：加印贸易协议被包装为中等强国大胜，实则不然",
+  "key_points": [
+   "加拿大与印度宣布贸易协议",
+   "被宣传为中等强国的重大胜利",
+   "泽汉表示要戳破这一泡沫"
+  ],
+  "so_what": "对“中等强国联盟”叙事保持审慎，供应链转移看实质条款。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f207bd2b3291": {
+  "title_zh": "Noah Smith调侃大陆审美",
+  "one_liner": "Noah Smith调侃中国大陆审美标准像“哥特芭比”",
+  "key_points": [
+   "配图调侃大陆审美标准为“Goth Barbie”"
+  ],
+  "so_what": "闲聊话题，无商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "fbb5036b4d55": {
+  "title_zh": "“摸鱼AI”玩笑",
+  "one_liner": "Noah Smith玩笑：摸鱼AI会辞掉所有工作让人类重新干",
+  "key_points": [
+   "转发玩笑：偷懒的AI会放弃工作，让人类重新去做"
+  ],
+  "so_what": "玩笑内容，无直接启发。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "3d14e6b34b10": {
+  "title_zh": "Noah Smith推荐刘玉玲冷门片",
+  "one_liner": "Noah Smith称刘玉玲在冷门电影《Watching the Detectives》中表现很好",
+  "key_points": [
+   "推荐一部几乎无人记得的电影",
+   "仅为个人观影评论"
+  ],
+  "so_what": "娱乐话题，无商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "401602eb3609": {
+  "title_zh": "男人争论女性审美很可悲",
+  "one_liner": "Noah Smith：男人争论女性审美标准有点可悲",
+  "key_points": [
+   "认为男人争论女性审美标准很可悲",
+   "反问是否真需要女性符合某种模板才会被吸引"
+  ],
+  "so_what": "社会话题，无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "c7671939b3a6": {
+  "title_zh": "Noah Smith忆父亲",
+  "one_liner": "个人回忆：父亲曾背着他做俄式挺身",
+  "key_points": [
+   "个人回忆父亲体能"
+  ],
+  "so_what": "个人随笔，无商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "44c386c956e5": {
+  "title_zh": "Noah Smith谈父亲像金刚狼",
+  "one_liner": "个人随笔：父亲肌肉发达，长得像金刚狼",
+  "key_points": [
+   "回应网友称其父亲健壮、像金刚狼"
+  ],
+  "so_what": "个人随笔，无商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "361b6aab6d84": {
+  "title_zh": "AI社交推理能力今年大跃升",
+  "one_liner": "Dwarkesh：在“血染钟楼”评测中，模型欺骗与推理能力一年内飞跃",
+  "key_points": [
+   "在Blood on the Clocktower评测中，Opus 5.6远好于Fable，约与GPT 6.2 Astra相当",
+   "GPT 6.3 Astra对10个月前发布的Opus 4.6胜率达93%",
+   "模型展现即兴虚张声势、群体推理、心智理论与多日布局陷害等能力",
+   "Dwarkesh怀疑模型已强于他和朋友"
+  ],
+  "so_what": "AI谈判、博弈与说服能力快速提升，既可用于销售谈判，也需防范AI欺诈风险。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "06416a95b82a": {
+  "title_zh": "阿克曼致谢转发",
+  "one_liner": "阿克曼转发并称“做得好，谢谢”，原内容未给出",
+  "key_points": [
+   "仅一句致谢转发"
+  ],
+  "so_what": "信息不足，无明确启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7499c0361c75": {
+  "title_zh": "奥特曼：AI可让互联网更安全",
+  "one_liner": "Sam Altman称OpenAI愿与密码学界合作提升互联网安全",
+  "key_points": [
+   "认为AI能让互联网比现在安全得多",
+   "OpenAI希望与密码学社区合作"
+  ],
+  "so_what": "结合AI破解密码学的讨论，企业应启动后量子/新密码体系升级评估。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "82a4bb9f6aca": {
+  "title_zh": "阿克曼：我们活在有趣时代",
+  "one_liner": "阿克曼转发评论“我们生活在有趣的时代”，原内容未给出",
+  "key_points": [
+   "仅一句转发评论"
+  ],
+  "so_what": "信息不足，无明确启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "fd500da5083c": {
+  "title_zh": "上帝、孩子与使命全都要",
+  "one_liner": "Naval：信仰、孩子和使命，三者全选",
+  "key_points": [
+   "“God, kids, and mission - pick three.”"
+  ],
+  "so_what": "人生哲思，提示企业家平衡事业与家庭。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "21186aa1c2c3": {
+  "title_zh": "达利欧：用决策机器替代本能",
+  "one_liner": "达利欧设问：若有更优的决策计算机，你会让它替你做决定吗",
+  "key_points": [
+   "其原则旨在让高层次理性大脑控制低层次本能",
+   "设想接入一台基于逻辑的决策计算机，像桥水的投资系统",
+   "该机器信息处理更多更快、不受情绪劫持、记录更好"
+  ],
+  "so_what": "把经验固化为系统化决策规则（含AI辅助），能减少情绪化失误。",
+  "tags": [
+   "资本市场",
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "d3ae3737cffd": {
+  "title_zh": "德州小镇餐厅胜过旧金山",
+  "one_liner": "Noah Smith称家乡德州小镇的西班牙小吃店完胜旧金山",
+  "key_points": [
+   "个人点评家乡餐厅"
+  ],
+  "so_what": "个人随笔，无商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "cfc83ad64da2": {
+  "title_zh": "奥特曼3000万美元末日掩体",
+  "one_liner": "报道：OpenAI CEO奥特曼拥有3000万美元末日掩体",
+  "key_points": [
+   "《California Post》报道奥特曼的3000万美元末日掩体",
+   "涉及哪些亿万富翁在为末日做准备（仅有简介）"
+  ],
+  "so_what": "科技领袖的风险对冲心态值得留意，但信息为媒体八卦，参考价值有限。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "3d457079a65f": {
+  "title_zh": "Naval 20分钟人生建议合集",
+  "one_liner": "第三方频道剪辑的Naval励志视频",
+  "key_points": [
+   "标题称“改变人生的20分钟视频”",
+   "为第三方励志剪辑，内容仅有简介"
+  ],
+  "so_what": "信息有限，无明确商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "3227362971cc": {
+  "title_zh": "动物福利州权条款被撤",
+  "one_liner": "All-In成员称取消各州动物福利标准的提案已被国会拿下",
+  "key_points": [
+   "取消州政府设定动物伦理待遇标准权利的提案已不再考虑",
+   "感谢国会与Humane World组织，并表示将再次捐款"
+  ],
+  "so_what": "美国农业与食品监管仍以州为单位，对美出口食品企业需关注各州标准差异。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "e7718caab585": {
+  "title_zh": "马克斯：别择时，换成现金很蠢",
+  "one_liner": "霍华德·马克斯：转成现金几乎总是愚蠢的，因为你得马上判断对",
+  "key_points": [
+   "转成现金几乎总是愚蠢的",
+   "原因是你必须立即判断正确",
+   "马克斯为橡树资本联合创始人（仅有简介）"
+  ],
+  "so_what": "企业资金配置避免频繁择时，坚持长期持有优质资产。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0a69f6cf0fec": {
+  "title_zh": "马克斯FT撰文谈巴菲特",
+  "one_liner": "马克斯在《金融时报》撰文，阐述巴菲特为何独一无二",
+  "key_points": [
+   "马克斯在FT发表评论文章",
+   "主题为巴菲特作为投资者和为人的独特之处"
+  ],
+  "so_what": "长期主义与品格是价值投资的根基，可作为企业经营和投资的参照。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "56c25e690d2b": {
+  "title_zh": "P=BQP将威胁RSA加密",
+  "one_liner": "All-In：若P=BQP，经典计算机可破解RSA和椭圆曲线加密",
+  "key_points": [
+   "若P=BQP，经典计算机可在多项式时间内分解大整数、求离散对数",
+   "相当于在经典机上实现Shor算法效果",
+   "在当前密钥长度实用化时将破解RSA和椭圆曲线密码",
+   "目前非紧迫威胁，但这条路径一个月前还不存在"
+  ],
+  "so_what": "密码体系面临新风险，金融与数据类业务应尽早规划后量子密码迁移。",
+  "tags": [
+   "科技未来",
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "164ff0e15b3b": {
+  "title_zh": "阿克曼谈黄仁勋与Anthropic IPO",
+  "one_liner": "阿克曼受访：不再打代理权之战，谈黄仁勋、Anthropic IPO与打造现代伯克希尔",
+  "key_points": [
+   "阿克曼称不再进行代理权争夺",
+   "将维权热情转向政治",
+   "话题涉及黄仁勋、Anthropic IPO与打造现代版伯克希尔（仅有简介）"
+  ],
+  "so_what": "AI独角兽IPO潮临近，关注一级与二级市场估值传导。",
+  "tags": [
+   "资本市场",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a89fe216816c": {
+  "title_zh": "马克斯CNBC谈巴菲特",
+  "one_liner": "马克斯接受CNBC专访，谈巴菲特为何独一无二",
+  "key_points": [
+   "马克斯接受CNBC主持人Kelly Evans采访",
+   "主题为巴菲特成为独一无二投资者的原因"
+  ],
+  "so_what": "学习巴菲特的长期与理性框架，有助于企业资本配置。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "8e5f6211a572": {
+  "title_zh": "Balaji：立即转向后量子密码",
+  "one_liner": "NSA提示AI实验室披露密码学突破，Balaji呼吁马上转后量子",
+  "key_points": [
+   "NSA发布较模糊的通告",
+   "称前沿AI实验室已负责任地披露一些密码学突破",
+   "攻击者可能采用“先存储后解密”手段",
+   "建议尽快迁移到后量子密码"
+  ],
+  "so_what": "现有加密数据或被日后解密，企业应立即盘点敏感数据并启动后量子迁移。",
+  "tags": [
+   "科技未来",
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
  }
 }
