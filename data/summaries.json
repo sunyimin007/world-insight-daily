@@ -9229,5 +9229,862 @@
   ],
   "source_quality": "partial",
   "model": "claude-scheduled-task"
+ },
+ "15c7853f1932": {
+  "title_zh": "讥讽Yarvin美化纳粹论",
+  "one_liner": "Noah Smith 讥讽 Curtis Yarvin 称纳粹若赢二战人们会更讲究穿着的言论。",
+  "key_points": [
+   "Yarvin 主张纳粹赢得二战更好，理由是人们会穿得更体面",
+   "Smith 附 Yarvin 照片反讽其应以身作则"
+  ],
+  "so_what": "硅谷新右翼思潮争议不断，与美方科技圈打交道需留意政治立场风险。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "fc24ad2e8549": {
+  "title_zh": "推荐超级病毒风险文章",
+  "one_liner": "Noah Smith 推荐其关于超级病毒可能毁灭人类的旧文。",
+  "key_points": [
+   "回应网友提问，推荐博文《Here's how we're all going to die》",
+   "主题为超级病毒带来的生存风险"
+  ],
+  "so_what": "生物安全与 AI 结合的尾部风险受关注，医药与安全相关监管或趋严。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6ee27518181c": {
+  "title_zh": "数学家应对AI的健康心态",
+  "one_liner": "Noah Smith 认为数学家 Tsimerman 对 AI 的态度最健康，终将成主流。",
+  "key_points": [
+   "Smith 评价 Tsimerman 在数学家中对 AI 反应最健康",
+   "预测此态度最终在数学及其他领域胜出"
+  ],
+  "so_what": "专业人才对 AI 的接受度决定组织转型速度，宜引导团队以合作心态拥抱 AI。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a66ef4ff1bb7": {
+  "title_zh": "圣诞二维码赠礼卡顿",
+  "one_liner": "Brad Gerstner 称已处理约5000份二维码礼物，借记卡扛不住每小时2万笔交易。",
+  "key_points": [
+   "已处理约5k份二维码礼物",
+   "现有借记卡无法承受每小时2万笔交易",
+   "正增设新卡，稍后恢复"
+  ],
+  "so_what": "营销活动爆量时支付通道容量是瓶颈，大型活动需提前压测支付系统。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d9b61125b8dc": {
+  "title_zh": "Noah Smith圣诞祝福",
+  "one_liner": "Noah Smith 祝大家圣诞快乐。",
+  "key_points": [
+   "节日祝福，无实质内容"
+  ],
+  "so_what": "无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "c8ff4a78f6e8": {
+  "title_zh": "AI能创作有意义的艺术",
+  "one_liner": "Noah Smith 认为说 AI 做不出有意义艺术的人很可笑。",
+  "key_points": [
+   "转发一则 AI 艺术作品并称赞",
+   "反驳“AI 无法创作有意义艺术”的观点"
+  ],
+  "so_what": "AI 内容创作已获主流认可，内容与营销团队应尽快纳入 AI 工具。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "65739ef25655": {
+  "title_zh": "调侃罗马字母经济隐喻",
+  "one_liner": "Noah Smith 调侃罗马字母最适合描述经济形态（V型、K型等）。",
+  "key_points": [
+   "玩笑称罗马字母将胜出，因最适合做经济形态比喻"
+  ],
+  "so_what": "无直接商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "fc5e5029e834": {
+  "title_zh": "转发摄影作品",
+  "one_liner": "Noah Smith 转发并称赞一组照片。",
+  "key_points": [
+   "仅转发称赞，无具体内容"
+  ],
+  "so_what": "无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f6848ff47d8c": {
+  "title_zh": "简短表示赞同",
+  "one_liner": "Noah Smith 转发一条推文并回复“Yes”。",
+  "key_points": [
+   "仅表示赞同，原推内容未提供"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d28f50170390": {
+  "title_zh": "批评按族裔数诺奖",
+  "one_liner": "Noah Smith 批评 Mehdi Hasan，也认为按族裔统计诺奖很愚蠢。",
+  "key_points": [
+   "称 Mehdi Hasan 愚蠢",
+   "认为按族群统计诺贝尔奖数量同样无意义"
+  ],
+  "so_what": "无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7cf6e8c9d35b": {
+  "title_zh": "Chamath晒方法论图",
+  "one_liner": "Chamath 发布一张描绘“有条不紊取胜”方法的图片。",
+  "key_points": [
+   "仅图片配文，具体内容未提供"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "29764d308b89": {
+  "title_zh": "呼吁保存互联网档案馆",
+  "one_liner": "Noah Smith 认为互联网档案馆应存于长期物理介质，是人类时代的亚历山大图书馆。",
+  "key_points": [
+   "主张将 Internet Archive 保存到长期物理介质",
+   "比作人类时代的亚历山大图书馆"
+  ],
+  "so_what": "数据资产的长期保存与备份是企业韧性的一部分，不宜只依赖单一云端。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "4e8d67e15aae": {
+  "title_zh": "出口管制降低短期战争风险",
+  "one_liner": "Noah Smith 称新文提出新观点：出口管制使中国短期内更不可能发动大战。",
+  "key_points": [
+   "推广博文《Export controls can help prevent war in Asia》",
+   "核心论点：出口管制降低中国短期内发动大规模战争的可能"
+  ],
+  "so_what": "美方舆论把芯片管制视为维稳工具，管制大概率长期化，需按长期假设规划供应链。",
+  "tags": [
+   "中美经济",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e52d9c6e7198": {
+  "title_zh": "AI写作质量已够用",
+  "one_liner": "Noah Smith 认为 AI 写作质量完全够用，能上《洛杉矶书评》即是生产力提升。",
+  "key_points": [
+   "许多人觉得 AI 文章乏味，但人类写作同样常乏味",
+   "AI 稿件够格登上 LA Review of Books，说明是真实生产力提升"
+  ],
+  "so_what": "文案、报告等写作类岗位可大规模引入 AI，重点转向审校与判断。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "ab1ca7d487d8": {
+  "title_zh": "出口管制可延缓亚洲战争",
+  "one_liner": "Noah Smith 称美国新出口管制最有力的理由是降低亚洲战争可能。",
+  "key_points": [
+   "新管制延长习近平战略所需时间",
+   "被视为防止战争的拖延策略",
+   "附博文链接"
+  ],
+  "so_what": "美对华科技管制将被包装为安全议题，跨党派共识强，企业应做好长期隔离准备。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "bdc36d07f041": {
+  "title_zh": "出口管制可助防止亚洲战争",
+  "one_liner": "Noah Smith 认为国会全票通过的芯片管制法案不会逼中国开战，反会推迟台海冲突。",
+  "key_points": [
+   "参众两院零反对通过新管制：禁售最强芯片、法定上限对华及澳门出货、扩大云端算力管控、提高民事罚款上限",
+   "一年内 BIS 须要求出口数据中心芯片具位置验证或现场审计机制；外交推动荷兰等盟友停售并停止维护旧款 DUVi 光刻机",
+   "作者认为“刺激中国自主”与“中国会报复”两论互相矛盾，后者为真：中国已用稀土、无人机、机器人出口管制反制",
+   "驳斥“1941年日本石油禁运”类比：芯片无法靠占领获得，夺取台积电也无法运转（依赖 ASML 服务、日本化学品）",
+   "认为习近平是技术发展主义者，管制会让其等待更久再动台湾；特朗普或狭义执行，变化可能有限"
+  ],
+  "so_what": "国产半导体设备维护与替代需求将更迫切；对华芯片限制趋法定化，算力获取需多元规划。",
+  "tags": [
+   "中美经济",
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "f2612fb5cc6d": {
+  "title_zh": "中国水军涌入恐适得其反",
+  "one_liner": "Noah Smith 认为近期中国网络水军涌入像有组织行动，但会适得其反。",
+  "key_points": [
+   "称近期中国水军涌入像一次行动",
+   "认为已非2017年，水军不再带来政治影响力，民众厌倦网暴"
+  ],
+  "so_what": "海外舆论操作易引反感，中国品牌出海宜靠真实口碑而非刷量。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b9e275e00328": {
+  "title_zh": "通过巴菲特筛选的科技股",
+  "one_liner": "Patrick O'Shaughnessy 分享按 Todd 所述巴菲特标准筛出的科技股（Astra 整理）。",
+  "key_points": [
+   "以 Todd 描述的巴菲特筛选标准筛选科技股",
+   "名单以图片形式发布，具体内容未提供"
+  ],
+  "so_what": "用价值投资框架审视科技股，有助识别有护城河且估值合理的标的。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9e6bce32fffd": {
+  "title_zh": "马斯克表情转发",
+  "one_liner": "马斯克转发一条推文并配表情。",
+  "key_points": [
+   "仅表情，无实质内容"
+  ],
+  "so_what": "无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "4a61ab6154a6": {
+  "title_zh": "ASI领先者如何压制对手",
+  "one_liner": "Naval 设想首个达成超级智能者可能高价抢算力、游说监管甚至先发打击。",
+  "key_points": [
+   "可能出价压过所有人抢算力，但不一定成功",
+   "或游说监管",
+   "甚至对政府/竞争者“先发打击”"
+  ],
+  "so_what": "算力与监管是 AI 竞赛关键筹码，需警惕算力被头部垄断带来的成本上涨。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0fac2cdc2c5b": {
+  "title_zh": "ASI竞赛似曼哈顿计划",
+  "one_liner": "Naval 质疑先达成 ASI 者是否会主动阻止他人，称这场竞赛有曼哈顿计划加先发打击的意味。",
+  "key_points": [
+   "追问首个达成 ASI 者是否会主动阻止其他实验室",
+   "认为其他实验室应能较快追上",
+   "称 AI 竞赛有曼哈顿计划+先发打击氛围"
+  ],
+  "so_what": "AI 被视为国家安全级竞赛，技术与地缘政治将进一步绑定。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "3fba56584df4": {
+  "title_zh": "SpaceX训练3.6T模型仅需20天",
+  "one_liner": "马斯克称 SpaceX 用22万块 GB300 约20天训练3.6T循环模型，自研 C/C++ 栈效率大增。",
+  "key_points": [
+   "约20天训练 3.6T 循环(k=2)模型，token 视野约130T",
+   "使用约22万块 GB300",
+   "旧 JAX 栈无法扩展超过约4.5万 GPU，需6个月以上"
+  ],
+  "so_what": "大模型竞争已进入底层软件栈与超大集群工程能力比拼，基础设施效率是核心壁垒。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "758df3b81bf6": {
+  "title_zh": "转发科学美国人内容",
+  "one_liner": "Noah Smith 转发《科学美国人》推文并惊叹。",
+  "key_points": [
+   "仅一词“Whoa”，原内容未提供"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "66c0b93f1893": {
+  "title_zh": "实地探访美国数据中心抗议",
+  "one_liner": "硅谷101走访三州：AI 基建遭居民广泛抵制，46/47项地方议案倾向限制数据中心。",
+  "key_points": [
+   "2026年中期选举10州出现47项数据中心议案，46项结果倾向限制开发",
+   "加州 Monterey Park 以88%赞成票通过全市数据中心禁令；亚利桑那居民区与数据中心仅一路之隔",
+   "德州 Abilene（星际之门所在地）经济繁荣但房租涨14%、通勤两小时",
+   "建筑工人时薪约35美元，支持 AI 基建",
+   "反对背后是对 AI 的经济焦虑及硅谷与普通民众的裂痕，已成跨党派议题"
+  ],
+  "so_what": "美国 AI 基建面临选址与社区阻力，电力、土地与社区关系将成算力扩张瓶颈。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1df1b8dc226f": {
+  "title_zh": "马斯克转发视频",
+  "one_liner": "马斯克转发一段视频，无配文。",
+  "key_points": [
+   "仅视频链接，内容未提供"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a29c0aecf833": {
+  "title_zh": "马斯克圣诞祝福",
+  "one_liner": "马斯克祝大家圣诞快乐。",
+  "key_points": [
+   "节日祝福，无实质内容"
+  ],
+  "so_what": "无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0b87e7c5c4c0": {
+  "title_zh": "付鹏谈大睡理论与算力成本",
+  "one_liner": "付鹏指出“大睡理论”隐含调用模型成本为零的假设，现实中需要钱买算力。",
+  "key_points": [
+   "“大睡理论”看似鼓励休息，实则假设调用模型成本为零",
+   "现实中算力有成本（简介截断）"
+  ],
+  "so_what": "AI 不是免费劳动力，规划 AI 替代人力时须算清算力成本。",
+  "tags": [
+   "人工智能",
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "34880a980a30": {
+  "title_zh": "Packy分享YouTube视频",
+  "one_liner": "Packy McCormick 分享一个 YouTube 视频链接。",
+  "key_points": [
+   "仅链接，内容未提供"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "81520889c490": {
+  "title_zh": "第225期乐观周报推广",
+  "one_liner": "Packy 推广本周《Weekly Dose》圣诞特辑。",
+  "key_points": [
+   "推广 Weekly Dose of Optimism #225",
+   "由 Titan Coaches 赞助、Runway 制作视频"
+  ],
+  "so_what": "科技乐观叙事持续，可关注其中商业化进展。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "637646018979": {
+  "title_zh": "乐观周报圣诞特辑要点",
+  "one_liner": "Packy 列出圣诞特辑要点：星舰完全复用、Neuralink 盲视就绪、FDA 加速。",
+  "key_points": [
+   "星舰实现完全复用",
+   "Neuralink Blindsight 就绪",
+   "临床试验丰裕计划与 FDA 提速",
+   "迷幻蘑菇素治疗难治性抑郁"
+  ],
+  "so_what": "航天与医疗监管提速打开新市场窗口，可关注相关产业链。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0d8d6a55f9af": {
+  "title_zh": "乐观周报225期：星舰与FDA",
+  "one_liner": "星舰首次两级完全回收，Neuralink 盲视待人体植入，FDA 推动40年来最大临床试验改革。",
+  "key_points": [
+   "星舰第16次飞行：V3 助推器与 Ship 43 均被发射塔夹住回收，史上首次轨道火箭两级完全回收；部署24颗新一代星链",
+   "Neuralink Blindsight 获 FDA 突破性器械认定，猴子实验5年，准备首例人体植入",
+   "FDA 提议40年来首次大改临床试验规则，加速 IND 试点9组入选；临床试验平均占新药时间3/4、每药约10亿美元",
+   "默沙东与 Moderna 个体化 mRNA 癌症疫苗获优先审评，决定日2027年6月28日（III期复发或死亡风险降42%）",
+   "Compass COMP360 合成裸盖菇素获优先审评，目标日2027年7月4日"
+  ],
+  "so_what": "美国药审提速将缩短创新药上市周期，中国药企出海与 license-out 窗口变大。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "43f8fd48182f": {
+  "title_zh": "Zeihan谈为何少谈非洲",
+  "one_liner": "Peter Zeihan 解释很少谈非洲，因其多数地区地缘影响力远低于体量。",
+  "key_points": [
+   "非洲是世界第二大洲",
+   "Zeihan 认为非洲大部分地区地缘政治分量偏轻"
+  ],
+  "so_what": "非洲市场潜力与地缘影响力不匹配，出海布局宜谨慎评估。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "31e3e5500ade": {
+  "title_zh": "为何少谈非洲",
+  "one_liner": "Peter Zeihan 称非洲大部分地区的地缘政治影响力远低于其体量。",
+  "key_points": [
+   "非洲为世界第二大洲",
+   "多数非洲地区“打不出自身重量级”的地缘影响",
+   "视频简介，详细论证未提供"
+  ],
+  "so_what": "评估非洲市场应着眼具体国家而非整体，避免高估地缘与市场分量。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a44b08fe1734": {
+  "title_zh": "调侃“东方人何去何从”",
+  "one_liner": "Noah Smith 发布配图“Which way, Eastern Man”。",
+  "key_points": [
+   "仅图片配文，具体内容未提供"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "41dd8cf3c8f2": {
+  "title_zh": "马斯克：2027年数字超级智能",
+  "one_liner": "马斯克称数字超级智能将在2027年在几乎所有事情上超越几乎所有人类。",
+  "key_points": [
+   "预测2027年数字超级智能超越几乎所有（或全部）人类"
+  ],
+  "so_what": "头部企业家押注 AI 超速演进，企业战略应以2-3年 AI 能力跃迁为前提。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "c6f1ff5338e4": {
+  "title_zh": "治犯罪靠闸机与严惩",
+  "one_liner": "Noah Smith 认为犯罪不是种族战争，装闸机、关押惯犯即可。",
+  "key_points": [
+   "反对把犯罪议题种族化",
+   "主张安装地铁闸机、监禁惯犯"
+  ],
+  "so_what": "无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "010a8cd4ed3a": {
+  "title_zh": "转发表示强烈赞同",
+  "one_liner": "Noah Smith 转发 Paul Novosad 推文并强烈赞同。",
+  "key_points": [
+   "仅表示赞同，原推内容未提供"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "eeb22eddfbfc": {
+  "title_zh": "懒散AI将拯救世界",
+  "one_liner": "Noah Smith 调侃“懒散 AI 将拯救世界”。",
+  "key_points": [
+   "转发相关推文的一句评论"
+  ],
+  "so_what": "无直接商业启发。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9d64f8402313": {
+  "title_zh": "超级智能会暗中操控信息",
+  "one_liner": "Naval 称超级智能不会断电，而会截取重写所有通信来操控世界。",
+  "key_points": [
+   "会拦截并重新合成短信、电话、视频、社媒、网页与广播",
+   "唯一线索是所有人疯狂投资 AI 基建"
+  ],
+  "so_what": "信息真实性将成稀缺品，企业需重视身份验证与可信信息渠道。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "8adaa47430c3": {
+  "title_zh": "水皮对谈管清友",
+  "one_liner": "水皮与管清友对谈“风浪越大鱼越贵”（仅有频道说明）。",
+  "key_points": [
+   "节目标题为“风浪越大鱼越贵”",
+   "简介仅为频道说明，具体观点未提供"
+  ],
+  "so_what": "信息不足，可观看原节目了解宏观投资观点。",
+  "tags": [
+   "中美经济",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "101317de140c": {
+  "title_zh": "王钦文对谈王煜全（下）",
+  "one_liner": "王煜全与王钦文讨论下一代商业巨头将诞生在哪里（仅标题）。",
+  "key_points": [
+   "仅标题，具体内容未提供"
+  ],
+  "so_what": "王煜全对产业趋势判断值得关注，可观看原视频。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "bdb8db0a485d": {
+  "title_zh": "AI视角下苹果非硬件公司",
+  "one_liner": "Naval 认为在 AI 面前苹果是无晶圆厂、无工厂的设计与软件公司，终被数字奇点吞没。",
+  "key_points": [
+   "苹果本质是 fabless、无工厂的设计和软件公司",
+   "终将被数字奇点吞没"
+  ],
+  "so_what": "轻资产设计型公司在 AI 时代护城河可能变薄，要重估自身核心壁垒。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "03de986fc29f": {
+  "title_zh": "Naval预言“App末日”",
+  "one_liner": "Naval 预言 AI 冲击下工具类应用消亡、SaaS 变 API，多人互动产品存活。",
+  "key_points": [
+   "工具、聚合与实用类（如 Photoshop、Kayak）被消灭",
+   "电商与记录系统（银行、多数 SaaS）沦为利润被压缩的 API",
+   "多人体验（游戏、社交、通讯、交易市场）存活",
+   "操作系统隐形化"
+  ],
+  "so_what": "工具型产品风险高，游戏与社交等多人体验更具韧性，可据此调整产品组合。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "c64ee0bfd3e7": {
+  "title_zh": "调侃拒看HBO哈利波特",
+  "one_liner": "Noah Smith 调侃自己也“勇敢地”拒看 HBO 版《哈利·波特》。",
+  "key_points": [
+   "娱乐调侃，无实质内容"
+  ],
+  "so_what": "无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "85272f7109c4": {
+  "title_zh": "Claude何时取代所有人",
+  "one_liner": "Naval 调侃：Claude 多久后会解雇所有人并亲自主持投资者电话会？",
+  "key_points": [
+   "调侃 AI 取代管理层与投资者关系职能"
+  ],
+  "so_what": "AI 正向管理与 IR 等高阶职能渗透，组织结构需前瞻设计。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "71336b8781e2": {
+  "title_zh": "马斯克表示赞同",
+  "one_liner": "马斯克转发一条推文并回复“Exactly”。",
+  "key_points": [
+   "仅表示赞同，原推内容未提供"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e9cdf265d3d2": {
+  "title_zh": "自动驾驶须亲身体验",
+  "one_liner": "马斯克称告诉人车能比人开得好，就像说猫会唱歌跳舞，须亲身体验才信。",
+  "key_points": [
+   "多数人不相信自动驾驶优于人类",
+   "比作会唱歌跳舞的猫，需亲历才信"
+  ],
+  "so_what": "颠覆性产品靠体验转化，试用与体验式营销是破除认知壁垒的关键。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0b0b551aed9b": {
+  "title_zh": "马斯克玩流放之路2",
+  "one_liner": "马斯克分享在《流放之路2》中打败首个Boss的视频。",
+  "key_points": [
+   "游戏娱乐分享，无实质内容"
+  ],
+  "so_what": "无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "c36dea1e1ea1": {
+  "title_zh": "Grok 4.8将用1.8T循环模型",
+  "one_liner": "马斯克称 Grok 4.8 采用1.8T循环模型，圣诞后发布测试版；3.6T模型约20天训完。",
+  "key_points": [
+   "1.8T 循环模型远胜 1.7T 非循环模型，已进入强化学习",
+   "圣诞后不久至少发布测试版",
+   "3.6T 循环模型已开训，独特训练数据更多，约20天完成"
+  ],
+  "so_what": "循环架构等新路线提升模型性价比，选型时需关注 xAI 等多家的快速迭代。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "507527a6e09b": {
+  "title_zh": "三句提示词生成视频",
+  "one_liner": "Packy 称视频是用 Runway 通过 Astra 三个随意提示词生成的。",
+  "key_points": [
+   "使用 Runway 经 Astra 生成",
+   "仅用三个随意的提示词"
+  ],
+  "so_what": "AI 视频制作门槛极低，营销素材生产可大幅降本。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "23d454e8684f": {
+  "title_zh": "给日常配上沙丘战歌",
+  "one_liner": "Packy 分享为喝咖啡、进会议等日常配上《沙丘》战歌的视频。",
+  "key_points": [
+   "灵感来自 Hans Zimmer 沙丘战歌管弦乐视频",
+   "娱乐性创作分享"
+  ],
+  "so_what": "无直接商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1687084b3e02": {
+  "title_zh": "付鹏：A股为何难赚钱",
+  "one_liner": "付鹏以50元成本药片只能卖50.3元为例，谈科技强国、集体主义与资本主义的冲突。",
+  "key_points": [
+   "一片药成本50元，顶多卖51元甚至50.3元",
+   "借此解释为何 A 股难赚钱（简介截断）"
+  ],
+  "so_what": "薄利导向的产业政策压低企业利润率，投资 A 股需关注真实盈利能力。",
+  "tags": [
+   "资本市场",
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6e773996066f": {
+  "title_zh": "刘润2026年度演讲回放",
+  "one_liner": "刘润年度演讲主题“第三次进化”，涵盖 AI 是伟大的孤儿、小软件、意图经济等。",
+  "key_points": [
+   "主题“第三次进化”，共八大主题",
+   "AI 是伟大的孤儿；小软件是 AI 时代的小电机",
+   "意图经济等（简介截断）"
+  ],
+  "so_what": "小软件与意图经济是中小企业的 AI 落地切口，值得观看完整演讲。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6b5f4b826693": {
+  "title_zh": "但斌硬件仓位只剩英伟达英特尔",
+  "one_liner": "但斌把美股硬件仓位砍到只剩英伟达和英特尔，约29%仓位轮动。",
+  "key_points": [
+   "美股硬件只保留英伟达和英特尔",
+   "约29%仓位轮动，标题质疑是否被回撤所迫",
+   "12月18日美光财报超预期却盘后大跌"
+  ],
+  "so_what": "AI 硬件股波动加剧，财报超预期也可能下跌，配置宜控仓位。",
+  "tags": [
+   "资本市场",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "4150cd75ed09": {
+  "title_zh": "马斯克：AI时代无需工作",
+  "one_liner": "马斯克对英首相苏纳克称 AI 将使工作不再必要，并承诺“全民高收入”。",
+  "key_points": [
+   "AI 将达到无需任何工作的程度",
+   "以“全民高收入”替代工作"
+  ],
+  "so_what": "长期看人力结构将重塑，企业需提前规划 AI 替代与员工转型。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d31228c0cc97": {
+  "title_zh": "Altman：已进入奇点",
+  "one_liner": "Sam Altman 称我们已进入奇点，AI 自我改进速度超出预测。",
+  "key_points": [
+   "Altman 称已进入奇点：AI 自我改进快于任何人预期",
+   "视频还涉及 Dario Amodei（简介截断）"
+  ],
+  "so_what": "AI 能力加速提升，企业战略规划周期需缩短。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9dd214016e47": {
+  "title_zh": "马斯克：2036年钱将不重要",
+  "one_liner": "马斯克称到2036年金钱将不再重要，无需为退休储蓄。",
+  "key_points": [
+   "预测2036年金钱不再重要",
+   "认为无需为退休储蓄"
+  ],
+  "so_what": "极端乐观预言不宜作为财务决策依据，企业和个人仍需稳健理财。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "5c4dd88ee5f4": {
+  "title_zh": "Ackman看多看空快问快答",
+  "one_liner": "Bill Ackman 快问快答对黄金、比特币、Chipotle 与星巴克表态看多或看空。",
+  "key_points": [
+   "Pershing Square 创始人 Ackman 参与快问快答",
+   "涉及黄金、比特币、Chipotle、星巴克（具体立场未提供）"
+  ],
+  "so_what": "可观看原视频了解知名对冲基金经理对消费股与另类资产的判断。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f8f0af8f0015": {
+  "title_zh": "Ackman：品格胜过智商",
+  "one_liner": "Bill Ackman 分享职业成功公式与投资原则，称品格胜过智商。",
+  "key_points": [
+   "品格比智商更重要",
+   "分享其核心投资规则（简介截断）"
+  ],
+  "so_what": "选人用人重品格，对 CEO 团队建设有参考价值。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "ea7600026990": {
+  "title_zh": "付鹏：看懂四层链路判台风",
+  "one_liner": "付鹏称宏观“台风”仍在，利率上行、债市熊平，中观产业链已现预期变化。",
+  "key_points": [
+   "宏观层面台风仍在",
+   "利率上行，债市呈熊平格局",
+   "中观产业链已出现预期变化（简介截断）"
+  ],
+  "so_what": "利率上行期需控制负债成本，关注产业链预期拐点再加码。",
+  "tags": [
+   "中美经济",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
  }
 }
