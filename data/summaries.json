@@ -10086,5 +10086,353 @@
   ],
   "source_quality": "partial",
   "model": "claude-scheduled-task"
+ },
+ "c2f3e6b22704": {
+  "title_zh": "前沿模型划分人类两层",
+  "one_liner": "Naval称人类正分成能用前沿模型和用不上的两类人。",
+  "key_points": [
+   "Naval Ravikant 转发并评论：人分两层",
+   "分界线是能否使用前沿AI模型"
+  ],
+  "so_what": "尽早让管理层和骨干都用上最强模型，AI使用差距会变成能力差距。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "17dc7c8e8892": {
+  "title_zh": "商业模式决定安全话术",
+  "one_liner": "Naval认为若前沿实验室靠普及赚钱，安全论调会被抛弃。",
+  "key_points": [
+   "Naval Ravikant 质疑前沿AI实验室的“安全”主张",
+   "观点：若商业模式需要大众普遍使用，安全讨论会消失"
+  ],
+  "so_what": "看AI公司表态要对照其商业模式，判断政策风向与竞争策略。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "d15d0b878c7e": {
+  "title_zh": "Noah主张关押840名惯犯",
+  "one_liner": "Noah Smith转发治安话题，主张把这840人关起来。",
+  "key_points": [
+   "Noah Smith 转发 Rob Henderson 推文",
+   "评论：应把这840人关押（原推细节未提供）"
+  ],
+  "so_what": "美国治安议题升温，关注其对城市零售与选址的影响。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "501521985fe6": {
+  "title_zh": "装聪明的维齐尼策略",
+  "one_liner": "Noah Smith称某种显得比实际聪明的话术源自《公主新娘》角色。",
+  "key_points": [
+   "Noah Smith 回应 Konstantin Kisin 推文",
+   "称该“装聪明”策略因《公主新娘》角色 Vizzini 而流行",
+   "附图，具体策略内容未在正文给出"
+  ],
+  "so_what": "警惕看似高深的话术，决策时要求对方给出可验证依据。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "59798a01c216": {
+  "title_zh": "Noah点名JD Vance",
+  "one_liner": "Noah Smith转发推文并配图点名副总统JD Vance。",
+  "key_points": [
+   "Noah Smith 仅写“JD Vance”并附图",
+   "转发自 ianbearden 推文，具体语境未提供"
+  ],
+  "so_what": "信息不足，仅提示持续关注美国副总统Vance的政策动向。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b430a5deb5ff": {
+  "title_zh": "Noah调侃日本街头主播",
+  "one_liner": "Noah Smith调侃日本应让暴走族去收拾骚扰街头的主播。",
+  "key_points": [
+   "Noah Smith 转发 mrjeffu 推文",
+   "调侃日本应“请回暴走族”对付街头主播"
+  ],
+  "so_what": "海外网红扰民引发反感，出海做直播内容需重视当地社会规范。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "74e5f8cf898a": {
+  "title_zh": "Noah抨击柯蒂斯·亚文",
+  "one_liner": "Noah Smith圣诞推文激烈批评新反动派思想家Curtis Yarvin。",
+  "key_points": [
+   "Noah Smith 以粗口贬斥 Curtis Yarvin",
+   "称这是他的“圣诞愿望”实现了"
+  ],
+  "so_what": "美国右翼思潮内部分歧加大，关注其对科技圈政治站队的影响。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "58f742d01006": {
+  "title_zh": "Noah呼吁关押暴力惯犯",
+  "one_liner": "Noah Smith主张监禁暴力惯犯而非释放。",
+  "key_points": [
+   "Noah Smith 转发芝加哥治安媒体 CWBChicago 报道",
+   "主张应监禁重复暴力犯罪者"
+  ],
+  "so_what": "美国城市治安政策可能收紧，影响在美门店和员工安全评估。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7a86f2a87f9c": {
+  "title_zh": "人人可用AI揭穿学术造假",
+  "one_liner": "All-In称人人能用顶尖AI后，可揭穿专家并问责研究造假。",
+  "key_points": [
+   "All-In Podcast 转发 liveancestral 推文",
+   "案例：用AI核查已发表研究、揭穿专家说法",
+   "观点：顶尖AI普及带来问责能力"
+  ],
+  "so_what": "可用AI核查行业报告与专家结论，降低决策中的信息不对称。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "159821eefdb6": {
+  "title_zh": "操作发明机器不等于发明",
+  "one_liner": "Naval称会用“发明机器”不等于自己做出了发明。",
+  "key_points": [
+   "Naval Ravikant 观点：操作发明机器≠做出发明",
+   "语境指向AI工具与原创能力之别"
+  ],
+  "so_what": "用AI提效之外，要保留团队真正的原创和判断能力。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "52ad52e9747a": {
+  "title_zh": "达利欧：开放心态可习得",
+  "one_liner": "达利欧称开放心态可以学习，心理痛苦是自己可能错了的信号。",
+  "key_points": [
+   "开放心态是可以后天学习的",
+   "心理痛苦常来自过度执着某个想法",
+   "被指出自身弱点时痛苦尤甚，这是需认真反思的线索"
+  ],
+  "so_what": "决策被挑战时先当作纠错信号，建立鼓励反对意见的机制。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "37ed50570377": {
+  "title_zh": "真正威胁是地价与能源价",
+  "one_liner": "Noah Smith称真正威胁是买不起的土地和能源。",
+  "key_points": [
+   "Noah Smith 转发《经济学人》推文",
+   "观点：住房土地与能源成本过高才是真正威胁"
+  ],
+  "so_what": "土地和能源成本是产业竞争力底层变量，选址与投资要重点测算。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "875c24dd198f": {
+  "title_zh": "程晓农谈高善文去世",
+  "one_liner": "程晓农节目讨论高善文去世，称可怕的是真话正在消失。",
+  "key_points": [
+   "节目标题称高善文去世震动中国",
+   "程晓农观点：令人害怕的是真话正在消失",
+   "仅有标题与简介，内容不完整"
+  ],
+  "so_what": "信息有限；宏观研究声音减少时需多源交叉验证经济判断。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7a0ae2181866": {
+  "title_zh": "特斯拉可语音对话驾驶",
+  "one_liner": "马斯克称现在可以像对专职司机一样跟特斯拉对话。",
+  "key_points": [
+   "马斯克转发 devinolsenn 推文",
+   "特斯拉支持像对专业司机一样语音交互"
+  ],
+  "so_what": "车载AI交互成卖点，关注语音大模型在智能座舱的商业化。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6dba6eb9b318": {
+  "title_zh": "Noah的圣诞饼干设计",
+  "one_liner": "Noah Smith晒出六款恶搞风圣诞饼干设计。",
+  "key_points": [
+   "设计包括眼球、勇者斗恶龙史莱姆、“核平旧金山”核弹",
+   "另有恶魔兔、卡巴拉图、西装男"
+  ],
+  "so_what": "生活类内容，无直接商业启示。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "11189a1b4004": {
+  "title_zh": "下一代商业巨头诞生地",
+  "one_liner": "王钦文对谈王煜全下集，探讨下一代商业巨头出自何处。",
+  "key_points": [
+   "节目：王钦文对谈王煜全（下）",
+   "仅有标题，无正文内容"
+  ],
+  "so_what": "仅有标题，建议观看原视频后再判断新巨头所在赛道。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e0b3688a9972": {
+  "title_zh": "把Grok当员工而非聊天",
+  "one_liner": "马斯克建议把Grok Bot当聪明敬业员工，交给最难问题。",
+  "key_points": [
+   "马斯克转发 jack_raines 推文",
+   "建议给 Grok Bot 最难的问题",
+   "定位：像新雇的超聪明专职员工，而非聊天机器人"
+  ],
+  "so_what": "把AI代理当岗位来设计任务和考核，而不只是问答工具。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "537069737c98": {
+  "title_zh": "SpaceX训练算力能效提升",
+  "one_liner": "马斯克称SpaceX团队每轮训练的算力能耗显著改善。",
+  "key_points": [
+   "SpaceX 团队提升训练算力的电力使用效率",
+   "每一轮后续训练都有显著改进",
+   "附图，具体数据未在正文给出"
+  ],
+  "so_what": "算力能效成AI竞争关键，关注电力与数据中心能效相关投资。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e94bb08252f6": {
+  "title_zh": "Noah圣诞问候",
+  "one_liner": "Noah Smith转发推文向大家致圣诞祝福。",
+  "key_points": [
+   "Noah Smith 发圣诞问候并转发他人推文"
+  ],
+  "so_what": "节日问候，无商业信息。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f2609f37bc8b": {
+  "title_zh": "保留AI，抛弃手机",
+  "one_liner": "Noah Smith称宁可保留AI、去掉手机。",
+  "key_points": [
+   "Noah Smith 转发 ooxllu_ 推文",
+   "观点：保留AI，摆脱手机"
+  ],
+  "so_what": "对AI与手机的态度分化，可留意减少屏幕依赖的新硬件形态。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1c3beed84ea6": {
+  "title_zh": "Noah批评左派",
+  "one_liner": "Noah Smith转发《每日邮报》报道并抨击左派。",
+  "key_points": [
+   "Noah Smith 转发 DailyMail 推文",
+   "发表对左派的强烈批评，具体事件未给出"
+  ],
+  "so_what": "信息不足；反映美国舆论极化，政策走向不确定性上升。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "97d15b18be2c": {
+  "title_zh": "卡帕西3分钟做出TristanTube",
+  "one_liner": "卡帕西用Claude Code三分钟把一份YouTube榜单做成视频站。",
+  "key_points": [
+   "Tristan 发布2026年YouTube频道分级榜单",
+   "卡帕西据此做出 TristanTube，收录4.7万个硬核视频",
+   "带“TV模式”，用 Claude Code 一次生成，耗时3分钟"
+  ],
+  "so_what": "AI编程让小工具几分钟落地，内部需求可先让员工自己用AI做原型。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "6a100c169081": {
+  "title_zh": "李录谈中国经济与政策风险",
+  "one_liner": "节目讨论李录对中国经济、股市与政策风险的看法。",
+  "key_points": [
+   "节目：你是目标还是代价？李录谈中国经济、股市与政策风险",
+   "新闻特写，2026年10月19日",
+   "简介仅为会员推广，无实质内容"
+  ],
+  "so_what": "仅有标题；配置中国资产时需同时评估政策风险。",
+  "tags": [
+   "中美经济",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "3f869d647bdc": {
+  "title_zh": "高善文谈失业统计缺口",
+  "one_liner": "节目标题称高善文指出4700万人从失业统计中消失。",
+  "key_points": [
+   "标题称4700万人从失业统计中消失",
+   "标题称官方未公布真实情况",
+   "无正文，仅有标题"
+  ],
+  "so_what": "仅有标题；判断国内消费与就业时应参考多种替代数据。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
  }
 }
