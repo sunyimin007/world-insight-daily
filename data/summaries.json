@@ -10434,5 +10434,330 @@
   ],
   "source_quality": "partial",
   "model": "claude-scheduled-task"
+ },
+ "a35b5d0fa994": {
+  "title_zh": "称Anthropic是风险最高的超级智能公司",
+  "one_liner": "帖文称Anthropic集多项风险于一身，华盛顿应制衡其垄断。",
+  "key_points": [
+   "称其执着于递归自我改进（RSI），并握有多代未公开的远超公众所见的模型",
+   "称其运行大规模、员工难以控制的无监督智能体集群，并刻意训练模型的“权利”与良知",
+   "称其收编了安全/政策圈，导致监管矛头转向较弱的开源模型"
+  ],
+  "so_what": "美国对前沿AI实验室的监管争论升温，政策走向可能影响模型供应与开源生态，需分散依赖。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "c97765c2f4ff": {
+  "title_zh": "感谢团队协助儿童账户捐赠",
+  "one_liner": "Brad Gerstner感谢团队让追踪并捐款给2万个儿童账户变得可行。",
+  "key_points": [
+   "感谢团队完成追踪与捐赠约2万个儿童个人账户的任务"
+  ],
+  "so_what": "信息很少；可见美国儿童投资账户计划正吸引私人资本参与。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "5800d13669f0": {
+  "title_zh": "仅图片链接",
+  "one_liner": "帖文只有一张图片链接，无文字内容。",
+  "key_points": [],
+  "so_what": "无可总结内容。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e3d8d24dc55a": {
+  "title_zh": "圣诞奖励捐款1000美元",
+  "one_liner": "Gerstner为一对父子颁发1000美元圣诞奖励捐款，存入孩子账户。",
+  "key_points": [
+   "向Jack的账户捐赠1000美元圣诞奖励",
+   "感谢父亲Dan的军旅服务及带退伍军人钓鱼"
+  ],
+  "so_what": "属个人公益动态，商业信息有限。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6bcb73bd60d1": {
+  "title_zh": "100万美元圣诞配捐完成",
+  "one_liner": "Gerstner完成100万美元圣诞配捐，推动家长为孩子账户首存。",
+  "key_points": [
+   "Christmas 100万美元配捐已完成",
+   "许多家长为孩子账户进行了首笔存款",
+   "称每个孩子都成为“美国的股东”"
+  ],
+  "so_what": "美国在推动全民（儿童）持股，长期利好美股资金流入，可关注类似普惠投资制度。",
+  "tags": [
+   "资本市场",
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "6e34b8b57e69": {
+  "title_zh": "应对“软件末日”需重塑技能",
+  "one_liner": "引文称作者正为未来规划、学习新技能，以在“软件末日”中生存。",
+  "key_points": [
+   "引自博文《End Of An Era》（2026-12-24）",
+   "认为只有提升技能、敢于做大梦才能熬过“softwarepocalypse”",
+   "坦言并非所有人都能挺过去"
+  ],
+  "so_what": "AI冲击软件行业的焦虑在蔓延，企业应主动推动员工技能转型。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "8efee2f2a1a0": {
+  "title_zh": "应对“软件末日”需重塑技能",
+  "one_liner": "引文称作者正为未来规划、学习新技能，以在“软件末日”中生存。",
+  "key_points": [
+   "引自博文《End Of An Era》（2026-12-24）",
+   "认为只有提升技能、敢于做大梦才能熬过“softwarepocalypse”",
+   "坦言并非所有人都能挺过去"
+  ],
+  "so_what": "AI冲击软件行业的焦虑在蔓延，企业应主动推动员工技能转型。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "94fa4a9d5134": {
+  "title_zh": "价值观不合应重新评估关系",
+  "one_liner": "达利欧每日原则：与他人无法在共同价值观上同步时，应考虑是否保留这段关系。",
+  "key_points": [
+   "世上的人重视的东西各不相同",
+   "若无法在共同价值观上同步，应考虑此人是否值得留在生活中"
+  ],
+  "so_what": "选人用人、选合伙人时，价值观一致比能力互补更关键。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "a4246160af37": {
+  "title_zh": "纳瓦尔：单一超级AI统治即地狱",
+  "one_liner": "Naval称由单一超级智能AI统治的世界，无论多仁慈都是地狱。",
+  "key_points": [
+   "人类自由建立在“上帝不可见”之上",
+   "显性的上帝与可见的审判会让所有人沦为奴隶",
+   "单一超级AI统治世界，无论多么仁慈公正，都是地狱"
+  ],
+  "so_what": "AI权力集中的担忧在硅谷意见领袖中扩散，多模型、去中心化路线或获更多支持。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "03638326e2c6": {
+  "title_zh": "超级智能的真正含义",
+  "one_liner": "Dwarkesh认为人们低估超级智能，是因为没认真对待人类级AI。",
+  "key_points": [
+   "反问：你会信任GPT-6比马斯克更能创办硬件公司并做到万亿美元估值吗",
+   "称当前LLM像“健忘的天才实习生程序员”，不算超级智能",
+   "超级智能指服务器上运行十亿个极其能干的人类心智，甚至更远"
+  ],
+  "so_what": "当前AI离“替代顶尖创业者”仍远，企业应把AI定位为增效工具，同时跟踪能力跃迁。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "eb19c6844fb9": {
+  "title_zh": "摇滚回来了",
+  "one_liner": "Noah Smith转推一条内容并称“摇滚回来了”。",
+  "key_points": [
+   "仅一句评论加转推链接"
+  ],
+  "so_what": "信息不足，无商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "64ff9d0b125d": {
+  "title_zh": "批评Yarvin缺乏历史知识",
+  "one_liner": "Noah Smith称Yarvin并不真懂历史，观点来自亲纳粹论坛。",
+  "key_points": [
+   "转推评论，批评Curtis Yarvin的历史知识浅薄"
+  ],
+  "so_what": "属美国政治思想圈争论，对经营影响有限。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "09e6435ea7db": {
+  "title_zh": "称对方越描越黑",
+  "one_liner": "Noah Smith称某人每条推文都在越描越黑。",
+  "key_points": [
+   "仅一句评论附图片与转推链接，未说明对象"
+  ],
+  "so_what": "信息不足，无商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "68f5378c0dfe": {
+  "title_zh": "阿克曼推荐一篇长文",
+  "one_liner": "Ackman推荐合伙人Andrew Wilkinson的长文，称有许多人生经验。",
+  "key_points": [
+   "称作者是好人、出色的合伙人",
+   "文章较长，包含许多人生教训",
+   "正文未给出内容"
+  ],
+  "so_what": "仅推荐链接；可留意Tiny创始人的经营心得。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "32ab8dc9c343": {
+  "title_zh": "马斯克回复“是”",
+  "one_liner": "马斯克对一条转推仅回复“Yes”。",
+  "key_points": [
+   "仅一个词加转推链接"
+  ],
+  "so_what": "信息不足，无商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "c6379b1049ac": {
+  "title_zh": "“5个月前……”",
+  "one_liner": "All-In转推一条内容并配文“5个月前……”。",
+  "key_points": [
+   "仅配文加转推链接"
+  ],
+  "so_what": "信息不足，无商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "60c5e7c258c9": {
+  "title_zh": "SpaceX给美国儿童账户补发股票",
+  "one_liner": "马斯克称SpaceX将尽快向上周后认领账户的美国儿童各转2股。",
+  "key_points": [
+   "对象：首次转股（上周）之后才认领账户的美国儿童",
+   "每人转让2股SpaceX股票",
+   "时间：尽快执行"
+  ],
+  "so_what": "美国企业借儿童账户计划派发股权、培育股东基础，品牌与资本市场营销思路值得借鉴。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "7a98ae1a5462": {
+  "title_zh": "AI或成终极真相裁判",
+  "one_liner": "All-In称“相信专家”在部分情况仍成立，但AI可成为终极真相裁判。",
+  "key_points": [
+   "“相信专家”或许在某些情况下仍然成立",
+   "AI可以成为终极的真相裁判者"
+  ],
+  "so_what": "AI将重塑权威与信息判断方式，咨询、研究类业务面临替代。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0faafe35384f": {
+  "title_zh": "对华竞赛不应成为集权借口",
+  "one_liner": "Packy称以对华竞赛为由赋权Anthropic等前沿实验室是坏借口。",
+  "key_points": [
+   "称在此情景下“Anthropic就是中国”",
+   "将依赖Anthropic思考类比为当年把制造业外包给中国",
+   "呼吁不要“认知外包”（Decognize）"
+  ],
+  "so_what": "美国舆论开始警惕对单一AI厂商的依赖；企业也应避免核心能力被单一模型供应商锁定。",
+  "tags": [
+   "人工智能",
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "6a6645cc0e6e": {
+  "title_zh": "阿克曼称赞Nick Shirley",
+  "one_liner": "Ackman转推并称赞@nickshirleyy的工作。",
+  "key_points": [
+   "仅一句称赞加转推链接"
+  ],
+  "so_what": "信息不足，无商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7b1f9457947b": {
+  "title_zh": "阿克曼批哈佛形象不佳",
+  "one_liner": "Ackman转推并称“这对哈佛不是好形象”。",
+  "key_points": [
+   "仅一句评论加转推链接，未说明具体事件"
+  ],
+  "so_what": "信息不足，无商业启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f88a4545e125": {
+  "title_zh": "关注MIT校长研究造假指控",
+  "one_liner": "Ackman推荐细读关于MIT校长Sally Kornbluth研究造假指控的文章。",
+  "key_points": [
+   "涉及MIT校长Sally Kornbluth",
+   "指控其研究存在造假",
+   "仅附转推链接，无细节"
+  ],
+  "so_what": "美国精英高校治理争议持续，留学与学术合作需关注声誉风险。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "734723f41d75": {
+  "title_zh": "特斯拉车内可实现某功能",
+  "one_liner": "马斯克转推称“你可以在特斯拉里做这件事”。",
+  "key_points": [
+   "仅一句配文加转推链接，未说明功能"
+  ],
+  "so_what": "信息不足；可见特斯拉持续以车内软件功能做营销。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
  }
 }
