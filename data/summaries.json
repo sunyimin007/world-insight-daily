@@ -10759,5 +10759,674 @@
   ],
   "source_quality": "partial",
   "model": "claude-scheduled-task"
+ },
+ "a816c602500d": {
+  "title_zh": "古巴对美国安全很重要",
+  "one_liner": "泽汉称古巴因地理位置关乎美国安全，但复制委内瑞拉模式会有麻烦。",
+  "key_points": [
+   "古巴地理位置决定其对美国国家安全的重要性",
+   "若特朗普政府想复制在委内瑞拉的做法，将遇到问题",
+   "正文为视频，仅有引子"
+  ],
+  "so_what": "美国对拉美强硬政策可能外溢，关注加勒比地区政治风险对航运与投资的影响。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "ce8d87c6f4ff": {
+  "title_zh": "精神痛苦是你可能错了的信号",
+  "one_liner": "达利欧：被挑战时的痛苦常源于过度执着某个观点，提示需高质量反思。",
+  "key_points": [
+   "精神痛苦常来自过于执着某个想法而遭遇挑战",
+   "被指出自身弱点时尤其明显",
+   "这种痛苦是可能出错的线索，应认真思考"
+  ],
+  "so_what": "决策者遇到反对意见时的不适感应当作复盘信号，而非防御理由。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "d4665ee76eee": {
+  "title_zh": "付鹏：AI革命与社会大洗牌",
+  "one_liner": "付鹏谈老龄化、移民收紧与AI冲击中产，探讨普通人出路。",
+  "key_points": [
+   "话题：人口老龄化、移民政策收紧",
+   "观点：AI将淘汰部分中产",
+   "仅有视频标题，无具体论证"
+  ],
+  "so_what": "关注AI对中产岗位的替代，企业需提前规划组织与人才结构。",
+  "tags": [
+   "人工智能",
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "692ec85be6e9": {
+  "title_zh": "宇宙是正和的猎鹿博弈",
+  "one_liner": "纳瓦尔转推：世界是正和的猎鹿博弈，而非零和的囚徒困境。",
+  "key_points": [
+   "把世界比作正和的“猎鹿博弈”",
+   "否定零和的“囚徒困境”视角"
+  ],
+  "so_what": "合作能做大蛋糕；商业上应优先寻找共赢合作而非零和竞争。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "716813c3c563": {
+  "title_zh": "AI竞赛取决于创新文化",
+  "one_liner": "纳瓦尔：AI竞赛提醒人们，国家成功源于培育创新文化。",
+  "key_points": [
+   "国家成功是培育创新文化的下游结果",
+   "身处前排令人焦虑，但落后更糟"
+  ],
+  "so_what": "企业同理：AI时代领先靠创新文化，落后代价更高，应尽早投入。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "a3933a2ee883": {
+  "title_zh": "人是环境中最有趣的存在",
+  "one_liner": "纳瓦尔：生活大多是背景，每个人都是无尽的谜。",
+  "key_points": [
+   "生活大部分只是背景和布景",
+   "环境中最有趣的是人，每个人都是无穷的奥秘"
+  ],
+  "so_what": "重视人才与人际连接，人比环境与资源更值得投入注意力。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "0fe233a6b787": {
+  "title_zh": "人想借计算机与人交流",
+  "one_liner": "纳瓦尔：人们不想和计算机说话，而是想通过计算机与人交流。",
+  "key_points": [
+   "人不想与计算机对话",
+   "人想通过计算机与他人交流"
+  ],
+  "so_what": "做AI产品需警惕：连接人与人的需求可能比纯人机对话更根本。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "af42028a8551": {
+  "title_zh": "聪明人最稀缺的是聪明人",
+  "one_liner": "纳瓦尔：对聪明人来说，环境中最稀缺的是其他聪明人。",
+  "key_points": [
+   "聪明人最缺的是同样聪明的同伴"
+  ],
+  "so_what": "吸引顶尖人才的关键之一是让他们与其他顶尖人才共事。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "355727244d2c": {
+  "title_zh": "All-In峰会2027年9月回归洛杉矶",
+  "one_liner": "All-In宣布下届峰会2027年9月12-14日在洛杉矶举办。",
+  "key_points": [
+   "下届All-In Summit：2027年9月12-14日，洛杉矶",
+   "将增加更多活动体验"
+  ],
+  "so_what": "可考虑参会以接触硅谷投资人与科技圈核心人脉。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "8f5bed50c023": {
+  "title_zh": "星舰日运力将超全球年运力",
+  "one_liner": "马斯克：约3-4年后，星舰一天入轨载荷将超地球其他所有发射一年。",
+  "key_points": [
+   "预计时间：约3到4年后",
+   "星舰单日入轨载荷超过世界其余一年总量"
+  ],
+  "so_what": "太空运力成本骤降将催生卫星、太空制造等新产业，值得跟踪布局。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "a3e47eabb0b0": {
+  "title_zh": "达利欧发布X长文",
+  "one_liner": "达利欧在X发布一篇文章，抓取内容仅有链接。",
+  "key_points": [
+   "仅有文章链接，无正文"
+  ],
+  "so_what": "信息不足，可点原文阅读。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "53be70ac9f97": {
+  "title_zh": "付鹏：人口决定国运时代结束",
+  "one_liner": "付鹏预言人口决定国运的时代结束，未来20年大量中产下滑。",
+  "key_points": [
+   "观点：人口决定国运的时代已结束",
+   "预言未来20年大量中产跌入底层",
+   "仅有视频标题"
+  ],
+  "so_what": "AI与人口变化重塑阶层结构，消费与人才策略需重新评估。",
+  "tags": [
+   "中美经济",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "5eed42c16789": {
+  "title_zh": "付鹏：AI把中产切成工字形",
+  "one_liner": "付鹏称劳动力供给曲线近乎垂直，经济放缓也不轻易裁员，AI分化中产。",
+  "key_points": [
+   "劳动力供给曲线几乎垂直，经济放缓企业也不轻易裁员",
+   "AI把中产切成“工字形”",
+   "发达国家筑高墙，只抢高端人才",
+   "仅有标题与简介"
+  ],
+  "so_what": "劳动力供给偏紧下，企业应用AI提效与争夺高端人才将并行。",
+  "tags": [
+   "中美经济",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a4922b7967a7": {
+  "title_zh": "诺亚·史密斯在台湾写许愿灯",
+  "one_liner": "诺亚·史密斯分享在台湾写许愿天灯的照片。",
+  "key_points": [
+   "个人生活照片，无经济观点"
+  ],
+  "so_what": "与商业无直接关联。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6bc79d321c2d": {
+  "title_zh": "稀土短缺并非想象中致命",
+  "one_liner": "泽汉：稀土短缺被炒作多年，但并非人们以为的那样难解。",
+  "key_points": [
+   "稀土短缺已是多年热点",
+   "泽汉认为它不是人们以为的“白鲸”难题",
+   "完整内容见其通讯"
+  ],
+  "so_what": "稀土供应风险或被高估，供应链布局可冷静评估替代来源。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "adb2a2790202": {
+  "title_zh": "稀土的未来",
+  "one_liner": "泽汉认为稀土短缺并非无解难题，涉及中国、马拉维、德国、荷兰等。",
+  "key_points": [
+   "稀土短缺多年来是热点议题",
+   "泽汉称其并非人们以为的那样难以解决",
+   "标签涉及中国、马拉维、德国、荷兰",
+   "仅有视频简介"
+  ],
+  "so_what": "中国稀土杠杆可能随替代供应增加而减弱，相关企业需关注。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "c2be33511bc4": {
+  "title_zh": "阿克曼：古巴是社会主义实证",
+  "one_liner": "阿克曼转引米莱，称古巴是社会主义的实证研究，提醒纽约注意。",
+  "key_points": [
+   "称古巴是“社会主义的实证研究”",
+   "喊话纽约市（暗指其左翼市政）引以为戒"
+  ],
+  "so_what": "美国政治极化影响城市政策，关注纽约营商环境变化。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "307ee5cc2b37": {
+  "title_zh": "马斯克转推Grok",
+  "one_liner": "马斯克仅回复“grok”并转推。",
+  "key_points": [
+   "仅一个词加转推链接"
+  ],
+  "so_what": "信息不足；马斯克持续推广Grok。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "109dc4b33dab": {
+  "title_zh": "阿克曼批评美国航空",
+  "one_liner": "阿克曼转推称“这很糟”，要求美国航空修复问题。",
+  "key_points": [
+   "点名@AmericanAir需修复问题",
+   "未说明具体事件"
+  ],
+  "so_what": "信息不足；名人公开批评可迅速放大品牌危机。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "904589d8cc74": {
+  "title_zh": "纳瓦尔：同意但我曾看错",
+  "one_liner": "纳瓦尔转推表示倾向同意，但承认自己此前判断错误。",
+  "key_points": [
+   "仅表态同意某观点",
+   "承认此前判断有误",
+   "未给出原观点内容"
+  ],
+  "so_what": "信息不足。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "231febd9cd6a": {
+  "title_zh": "纳瓦尔转推自己旧帖",
+  "one_liner": "纳瓦尔仅转发自己的推文链接，无正文。",
+  "key_points": [
+   "仅含链接"
+  ],
+  "so_what": "信息不足。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "fb3fbc9ef21f": {
+  "title_zh": "诺亚批评柯蒂斯·雅文",
+  "one_liner": "诺亚·史密斯称网上发现雅文不过是基础款纳粹辩护者。",
+  "key_points": [
+   "批评新反动派思想家柯蒂斯·雅文",
+   "附图，无更多论证"
+  ],
+  "so_what": "美国科技右翼思潮争议加剧，与硅谷政治生态相关。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1df29ae69cd7": {
+  "title_zh": "诺亚好奇某条支线剧情",
+  "one_liner": "诺亚转推称好奇“这段小插曲是怎么回事”。",
+  "key_points": [
+   "仅一句评论加转推"
+  ],
+  "so_what": "信息不足。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "2d2f0b9607e5": {
+  "title_zh": "纳瓦尔：ASI是一枚至尊魔戒",
+  "one_liner": "纳瓦尔：首个达成超级智能者会用它维持唯一地位。",
+  "key_points": [
+   "国家会用ASI阻止对手获得",
+   "安全实验室会用它阻止不安全者",
+   "ASI本身也会排斥未对齐的同类",
+   "ASI是单例，像至尊魔戒却无末日火山可销毁"
+  ],
+  "so_what": "AI可能出现赢家通吃格局，需关注头部模型集中度与依赖风险。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "6abc2b1c26d9": {
+  "title_zh": "美国阶层图仅对中产以下准确",
+  "one_liner": "诺亚转推：美国版本对中产及以下正确，对上层不准。",
+  "key_points": [
+   "评论某张阶层对比图",
+   "美国版本对中产以下准确，上层不准"
+  ],
+  "so_what": "信息不足。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "ade39fe70455": {
+  "title_zh": "乌克兰或成放大版以色列",
+  "one_liner": "诺亚：乌克兰未来可能成为面积4倍、道德争议更少的“以色列”。",
+  "key_points": [
+   "预测乌克兰成为军事化强国",
+   "比喻为“4倍大、道德争议更少的以色列”"
+  ],
+  "so_what": "乌克兰军工与国防科技可能长期兴起，关注战后重建与军工机会。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "01246f22e002": {
+  "title_zh": "MATCH法案象征意义大于实质",
+  "one_liner": "诺亚：MATCH法案较软、偏象征性，所以全票通过。",
+  "key_points": [
+   "MATCH法案相对无牙、偏象征",
+   "这是其获得全票的原因之一",
+   "称此事无论如何都会发生"
+  ],
+  "so_what": "美国对华芯片相关立法持续推进，半导体链企业须关注合规。",
+  "tags": [
+   "中美经济",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "61232e51ca9b": {
+  "title_zh": "AI是被预想最多的技术",
+  "one_liner": "诺亚：互联网、社交媒体都让人意外，但AI被讨论了数百年。",
+  "key_points": [
+   "AI几乎是人类最被预期和预先理论化的技术",
+   "Web、社交媒体、智能手机都曾令人意外",
+   "人们几百年来一直在问机器能否像人一样思考"
+  ],
+  "so_what": "AI影响早有充分讨论，企业不应以“意外”为由迟于布局。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "08406784af3a": {
+  "title_zh": "诺亚征询他人意见",
+  "one_liner": "诺亚在回复中问两位网友怎么看。",
+  "key_points": [
+   "仅一句提问，无内容"
+  ],
+  "so_what": "信息不足。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "4b8e12c2748a": {
+  "title_zh": "即将到来的科学黄金时代",
+  "one_liner": "诺亚：AI将分三波推动科学爆发，最终理解人类无法理解的自然规律。",
+  "key_points": [
+   "第一波：AI挖掘数据、跨领域组合，3年完成30年科学",
+   "第二波：自动化实验室以机器人速度提出并验证想法",
+   "第三波“云定律”：AI借遍布传感器理解自然底层",
+   "LLM本身可视为第一条“云定律”",
+   "可设计新材料、纳米系统、生物体"
+  ],
+  "so_what": "传感器、自动化实验室与AI for Science是长期主线，值得研发与投资布局。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "13aaed0dd9ac": {
+  "title_zh": "诺亚：像Number Girl就关注",
+  "one_liner": "诺亚调侃只要说像日本乐队Number Girl他就会关注。",
+  "key_points": [
+   "个人兴趣调侃"
+  ],
+  "so_what": "与商业无直接关联。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "3ea13b8b2525": {
+  "title_zh": "美国医疗自付支出并不突出",
+  "one_liner": "诺亚：按收入中位数衡量，美国自付医疗支出仅略高于英国、低于瑞士。",
+  "key_points": [
+   "以收入中位数为基准衡量自付医疗支出",
+   "美国只比英国略高",
+   "美国低于瑞士"
+  ],
+  "so_what": "美国医疗负担更多在保费与总支出，进入医疗赛道需细看结构。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f74b41484cce": {
+  "title_zh": "科学黄金时代",
+  "one_liner": "诺亚转推“科学黄金时代”相关内容。",
+  "key_points": [
+   "仅标题加链接"
+  ],
+  "so_what": "信息不足，详见其关于AI科学的长帖。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "3264303f37d0": {
+  "title_zh": "美国并非可被掠夺的衰败国",
+  "one_liner": "诺亚：出口管制说明，以为美国已失能任人掠夺的人要倒霉了。",
+  "key_points": [
+   "出口管制是一年来趋势的又一例",
+   "许多人以为美国作为民族国家已失能",
+   "诺亚认为这些人将吃苦头"
+  ],
+  "so_what": "不要低估美国政策执行力，对美业务须预判更严格管制。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "496ccabb290d": {
+  "title_zh": "彼得·沃茨被抢先百年",
+  "one_liner": "诺亚调侃科幻作家彼得·沃茨的创意被百年前作品抢先。",
+  "key_points": [
+   "仅一句玩笑加转推"
+  ],
+  "so_what": "与商业无直接关联。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1977470ea22f": {
+  "title_zh": "出口管制不等于战争",
+  "one_liner": "诺亚：中国必会以自身出口管制报复，但出口管制不是战争。",
+  "key_points": [
+   "中国显然会以出口管制报复",
+   "出口管制不等于战争",
+   "附其文章：出口管制有助于防止战争"
+  ],
+  "so_what": "中美管制将双向升级，企业需备好关键物料与芯片替代方案。",
+  "tags": [
+   "中美经济",
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "0b328a5bd1b1": {
+  "title_zh": "日本中产生活接近上层",
+  "one_liner": "诺亚：因公共品发达，日本中产生活方式不比上层差多少。",
+  "key_points": [
+   "转推日本阶层对比图",
+   "公共品让中产与上层生活差距小"
+  ],
+  "so_what": "公共服务好的社会消费分层较平，品牌策略需更重性价比。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0b34e75f75f1": {
+  "title_zh": "阿克曼：奇怪的巧合",
+  "one_liner": "阿克曼转推称“一个奇怪的巧合”。",
+  "key_points": [
+   "仅一句评论加转推"
+  ],
+  "so_what": "信息不足。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0866b9b5800d": {
+  "title_zh": "现有AI能力已足够变革经济",
+  "one_liner": "诺亚：经济变革靠现有AI能力即可，只是需要时间应用。",
+  "key_points": [
+   "变革性经济成果来自已有的能力",
+   "关键在于时间与落地应用"
+  ],
+  "so_what": "不必等更强模型，现在就推动AI在业务流程中落地。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "6adf9d0f79a3": {
+  "title_zh": "马斯克：有意思",
+  "one_liner": "马斯克转推并评论“有意思”。",
+  "key_points": [
+   "仅一词加转推"
+  ],
+  "so_what": "信息不足。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "cac3e0f186eb": {
+  "title_zh": "诺亚：特朗普或被美商人收买",
+  "one_liner": "诺亚：比起被中国收买，特朗普更可能被想向中国卖芯片的美国人收买。",
+  "key_points": [
+   "有可能被中国收买",
+   "更可能受益于对华卖芯片的美国商人影响",
+   "附图"
+  ],
+  "so_what": "美国对华芯片政策受利益集团左右，政策反复性大。",
+  "tags": [
+   "中美经济",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "39e6b316f789": {
+  "title_zh": "诺亚：出口管制战争论或系收买",
+  "one_liner": "诺亚称特朗普说“出口管制会引发战争”，可能是有人付钱让他这么说。",
+  "key_points": [
+   "批评特朗普“出口管制将引发战争”说法",
+   "认为背后有利益驱动"
+  ],
+  "so_what": "美国芯片出口政策可能松动但不稳定，相关业务需多情景预案。",
+  "tags": [
+   "中美经济",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "79374df3d42e": {
+  "title_zh": "出口管制反而延后战争",
+  "one_liner": "诺亚：特朗普称管制会引发对华战争，实际相反，管制推迟中国开战时间。",
+  "key_points": [
+   "特朗普称出口管制会挑起与中国的战争",
+   "诺亚认为恰恰相反",
+   "管制迫使中国等待芯片产业追赶后再考虑战争"
+  ],
+  "so_what": "美国对芯片管制存在路线分歧，政策可能摇摆，需持续跟踪。",
+  "tags": [
+   "中美经济",
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "916d9fa1006a": {
+  "title_zh": "日本企业可在AI时代崛起",
+  "one_liner": "诺亚：日本缺大模型与算力，但企业文化适合应用AI，有望捕获价值。",
+  "key_points": [
+   "日本无领先基础模型，算力建设少，计划8年内数据中心翻4倍",
+   "美国AI算力每年翻倍以上",
+   "类比铁路：价值终归使用者而非建设者",
+   "日本90年代IT应用失败：只降本、缺软件人才",
+   "AI缓解日本人才短缺，传统企业文化适合应用AI"
+  ],
+  "so_what": "AI价值或流向善用者；中国企业应聚焦用AI做新产品与重组流程。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "009b382cac85": {
+  "title_zh": "付鹏：科技强国离不开金融",
+  "one_liner": "付鹏谈科技强国为何离不开金融体系支持。",
+  "key_points": [
+   "主题：科技强国与金融的关系",
+   "仅有标题与频道说明"
+  ],
+  "so_what": "科技产业崛起依赖资本市场，关注国内科技融资政策。",
+  "tags": [
+   "中美经济",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "48583d567749": {
+  "title_zh": "阿克曼：别抵押股票借钱",
+  "one_liner": "阿克曼给新投资者的建议：不要以股票做抵押借款。",
+  "key_points": [
+   "潘兴广场创始人阿克曼的新手建议",
+   "核心：不要用股票抵押借钱",
+   "仅有视频简介"
+  ],
+  "so_what": "杠杆可在回撤中强制平仓，大股东股权质押需严控。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
  }
 }
