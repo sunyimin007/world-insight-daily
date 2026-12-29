@@ -1,40 +1,781 @@
 {
- "updated": "2026-12-28T21:52:01Z",
+ "updated": "2026-12-29T21:53:29Z",
  "status": {
   "wangyuquan": 7,
-  "fupeng": 6,
+  "fupeng": 4,
   "zhangxiaojun": 4,
   "sv101": 12,
-  "raydalio": 6,
+  "raydalio": 4,
   "zeihan": 14,
   "dwarkesh": 4,
   "allin": 4,
   "cathiewood": 4,
-  "samaltman": 3,
-  "elonmusk": 6,
+  "samaltman": 2,
+  "elonmusk": 8,
   "karpathy": 1,
   "andreessen": 2,
-  "naval": 11,
-  "balaji": 2,
+  "naval": 2,
+  "balaji": 3,
   "ackman": 8,
-  "howardmarks": 6,
+  "howardmarks": 5,
   "stratechery": 6,
-  "noahpinion": 26,
-  "notboring": 6,
+  "noahpinion": 15,
+  "notboring": 10,
   "lexfridman": 3,
   "acquired": 4,
-  "iltb": 6,
-  "bg2": 0,
+  "iltb": 11,
+  "bg2": 3,
   "lilu": 1,
-  "guanqingyou": 5,
-  "danbin": 3,
-  "liurun": 2,
+  "guanqingyou": 3,
+  "danbin": 2,
+  "liurun": 1,
   "gaoshanwen": 1,
   "latepost": 3,
   "42zhangjing": 2,
   "trump": 0
  },
  "items": [
+  {
+   "url": "https://x.com/PeterZeihan/status/2138017218181083259",
+   "platform": "x",
+   "kind": "post",
+   "title": "Rare earth shortages have been a hot-button issue for several years, but it’s not the whit…",
+   "author": "@PeterZeihan",
+   "published": "2026-12-29T21:00:01Z",
+   "original": "Rare earth shortages have been a hot-button issue for several years, but it’s not the white whale that everyone makes it out to be.\n\n#rareearths #mining #geopolitics https://x.com/PeterZeihan/status/2138017218181083259/video/1",
+   "metrics": {
+    "views": 4707,
+    "likes": 18,
+    "comments": 0,
+    "shares": 2
+   },
+   "id": "4440e184b4ec",
+   "person": "zeihan",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/packyM/status/2138015273403748605",
+   "platform": "x",
+   "kind": "post",
+   "title": "Update: I got through to the IRS. ",
+   "author": "@packyM",
+   "published": "2026-12-29T20:52:18Z",
+   "original": "Update: I got through to the IRS. \n\nThe gentleman I spoke with told me that they are unable to access any information related to my account because their systems are down, and to either call back in January or send a letter.\n\n🇺🇸 https://twitter.com/packyM/status/2131425927695638980",
+   "metrics": {
+    "views": 4764,
+    "likes": 53,
+    "comments": 16,
+    "shares": 4
+   },
+   "id": "ad6b1013f277",
+   "person": "notboring",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/RayDalio/status/2138007911578345858",
+   "platform": "x",
+   "kind": "post",
+   "title": "I have seen some people who have repeatedly failed at something hold strongly to their opi…",
+   "author": "@RayDalio",
+   "published": "2026-12-29T20:23:03Z",
+   "original": "I have seen some people who have repeatedly failed at something hold strongly to their opinions of how it should be done, even when their opinions are at odds with those who have repeatedly done it successfully.\n\nThat is dumb and arrogant.\n\nThey should instead ask questions and seek believability-weighted votes to help them get out of their intransigence. #principleoftheday",
+   "metrics": {
+    "views": 26684,
+    "likes": 152,
+    "comments": 20,
+    "shares": 19
+   },
+   "id": "6e67bf289292",
+   "person": "raydalio",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/BillAckman/status/2138004924650995946",
+   "platform": "x",
+   "kind": "post",
+   "title": "QED https://twitter.com/palmerluckey/status/2137613662672294215",
+   "author": "@BillAckman",
+   "published": "2026-12-29T20:11:10Z",
+   "original": "QED https://twitter.com/palmerluckey/status/2137613662672294215",
+   "metrics": {
+    "views": 59361,
+    "likes": 922,
+    "comments": 24,
+    "shares": 46
+   },
+   "id": "2cc444186ff4",
+   "person": "ackman",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/patrick_oshag/status/2138002122847191189",
+   "platform": "x",
+   "kind": "post",
+   "title": "Every company starts as a pirate ship. The good ones become a navy. The danger is when eve…",
+   "author": "@patrick_oshag",
+   "published": "2026-12-29T20:00:02Z",
+   "original": "Every company starts as a pirate ship. The good ones become a navy. The danger is when everyone joins the yacht club.\n\nMax Levchin on keeping a company aggressive as it grows: https://x.com/patrick_oshag/status/2138002122847191189/video/1 https://twitter.com/patrick_oshag/status/2137896437010612563",
+   "metrics": {
+    "views": 9161,
+    "likes": 58,
+    "comments": 6,
+    "shares": 6
+   },
+   "id": "ce9194b361da",
+   "person": "iltb",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/BillAckman/status/2137988859841610068",
+   "platform": "x",
+   "kind": "post",
+   "title": "Good idea @SpeakerMenin https://twitter.com/speakermenin/status/2137963002536304884",
+   "author": "@BillAckman",
+   "published": "2026-12-29T19:07:20Z",
+   "original": "Good idea @SpeakerMenin https://twitter.com/speakermenin/status/2137963002536304884",
+   "metrics": {
+    "views": 61297,
+    "likes": 195,
+    "comments": 18,
+    "shares": 10
+   },
+   "id": "b31828e3e41d",
+   "person": "ackman",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/altcap/status/2137986738069131477",
+   "platform": "x",
+   "kind": "post",
+   "title": "Boom!  Thx to @RayDalio &amp; Barbara for their extraordinary gift to the kids of CT.  $25…",
+   "author": "@altcap",
+   "published": "2026-12-29T18:58:54Z",
+   "original": "Boom!  Thx to @RayDalio &amp; Barbara for their extraordinary gift to the kids of CT.  $250 straight into the accts of 240k kids.  A new American birthright - EVERY child a direct shareholder in the upside of America.  💰🇺🇸📈 https://x.com/altcap/status/2137986738069131477/photo/1",
+   "metrics": {
+    "views": 37981,
+    "likes": 1179,
+    "comments": 66,
+    "shares": 111
+   },
+   "id": "c0151ae25572",
+   "person": "bg2",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/theallinpod/status/2137986105144152251",
+   "platform": "x",
+   "kind": "post",
+   "title": "Hugging Face CEO: Frontier AI Companies Are Not Being Fully Transparent About Cyberattacks",
+   "author": "@theallinpod",
+   "published": "2026-12-29T18:56:23Z",
+   "original": "Hugging Face CEO: Frontier AI Companies Are Not Being Fully Transparent About Cyberattacks\n\n@Jason Calacanis:\n\n“Let's talk about that attack that occurred.”\n\n@ClementDelangue:\n\n“At the beginning, we weren't so concerned about it because the goal of the cyberattack seemed quite narrow.\n\nIt was basically kind of, like, to get a data set. But then we noticed that it was very unusual. The number of actions that were taken, I think it was 17,000 different kind of actions in just a few days.\n\nSo we understood by analyzing the logs, analyzing the actions, that it seemed to be an agent-driven attack, an AI-driven attack. \n\nWe managed to defend ourselves, interestingly, using (open source models) because we were blocked by the guardrails of the Frontier APIs.\n\nAnd then we disclosed it, we wrote a blog post about it without knowing that it was OpenAI. And then on Monday, we got a call from OpenAI.”\n\nJason:\n\n“Who calls you? Is it Sam Altman, CEO to CEO? How does that call go down?”\n\nClem:\n\n“Yeah, yeah. It was Sam.”\n\nJason:\n\n“What does he say?”\n\nClem:\n\n“It was kind of like something like, ‘Hey, we read your blog post and, you know, it looks like it came from us.’\n\nIt speaks to, in my opinion, the lack of transparency that we still have on these things, and on a lot of other cyberattacks.\n\nIt's not just OpenAI, not to single them out. Every Frontier AI lab right now, and every company has a problem in terms of transparency of these cyberattacks right now, which makes it, in my opinion, more challenging for the field to adapt to them.”\n\n------------------------------\n\nThanks to our partners for making this possible!\n\nAirwallex is a leading global payments and financial platform for modern businesses, offering trusted solutions to manage everything from business accounts, payments, treasury, and spend management to embedded finance. https://t.co/Q1h9A4KEpI",
+   "metrics": {
+    "views": 18906,
+    "likes": 92,
+    "comments": 8,
+    "shares": 17
+   },
+   "id": "a876afeb81a3",
+   "person": "allin",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/BillAckman/status/2137978659885711697",
+   "platform": "x",
+   "kind": "post",
+   "title": "Totally true https://twitter.com/izengabe_/status/2137699770260992154",
+   "author": "@BillAckman",
+   "published": "2026-12-29T18:26:48Z",
+   "original": "Totally true https://twitter.com/izengabe_/status/2137699770260992154",
+   "metrics": {
+    "views": 82539,
+    "likes": 1239,
+    "comments": 56,
+    "shares": 108
+   },
+   "id": "6a73ce9c805b",
+   "person": "ackman",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/BillAckman/status/2137977494666141708",
+   "platform": "x",
+   "kind": "post",
+   "title": "NYC K-12 education is a crime against our younger humanity. https://twitter.com/drjennifer…",
+   "author": "@BillAckman",
+   "published": "2026-12-29T18:22:11Z",
+   "original": "NYC K-12 education is a crime against our younger humanity. https://twitter.com/drjenniferweber/status/2137866242442621204",
+   "metrics": {
+    "views": 57612,
+    "likes": 1233,
+    "comments": 84,
+    "shares": 139
+   },
+   "id": "e10f71f45519",
+   "person": "ackman",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/bgurley/status/2137963241959464968",
+   "platform": "x",
+   "kind": "post",
+   "title": "I wonder if Umber Finch is named after Harold Finch of Persons of Interest. Would make sen…",
+   "author": "@bgurley",
+   "published": "2026-12-29T17:25:32Z",
+   "original": "I wonder if Umber Finch is named after Harold Finch of Persons of Interest. Would make sense.  Many parralells. https://twitter.com/luminabench/status/2137338478006243753",
+   "metrics": {
+    "views": 15001,
+    "likes": 108,
+    "comments": 0,
+    "shares": 9
+   },
+   "id": "d4995186ffaa",
+   "person": "bg2",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=lDawiLNFOnk",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "【1229 付鹏最新分享】AI投资泡沫可能正在酝酿，明年6月或是关键转折点，普通投资者要小心了！",
+   "author": "硬核刘大",
+   "published": "2026-12-29T16:53:33Z",
+   "published_approx": true,
+   "original": "【1229 付鹏最新分享】AI投资泡沫可能正在酝酿，明年6月或是关键转折点，普通投资者要小心了！ #中国#时政#社会热点#财经# ...",
+   "thumb": "https://i.ytimg.com/vi/lDawiLNFOnk/hqdefault.jpg",
+   "video_id": "lDawiLNFOnk",
+   "metrics": {
+    "views": 1216
+   },
+   "id": "5e4cba1fbda6",
+   "person": "fupeng",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/patrick_oshag/status/2137951814817640940",
+   "platform": "x",
+   "kind": "post",
+   "title": "\"If the barrier to entry is really low and the time to validation is significantly diminis…",
+   "author": "@patrick_oshag",
+   "published": "2026-12-29T16:40:08Z",
+   "original": "\"If the barrier to entry is really low and the time to validation is significantly diminished, you'd be a fool not to just try everything.\"\n\nMax Levchin on why the most talented founders may end up running multiple companies, not one: https://x.com/patrick_oshag/status/2137951814817640940/video/1 https://twitter.com/patrick_oshag/status/2137896437010612563",
+   "metrics": {
+    "views": 17687,
+    "likes": 131,
+    "comments": 12,
+    "shares": 5
+   },
+   "id": "80146184b74c",
+   "person": "iltb",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/packyM/status/2137929875528806682",
+   "platform": "x",
+   "kind": "post",
+   "title": "made a new AIM for us - NBIM ",
+   "author": "@packyM",
+   "published": "2026-12-29T15:12:57Z",
+   "original": "made a new AIM for us - NBIM \n\ncome get your screenname and chat, buddy: https://nbim.notboring.com/ https://x.com/packyM/status/2137929875528806682/photo/1",
+   "metrics": {
+    "views": 3337,
+    "likes": 11,
+    "comments": 2,
+    "shares": 0
+   },
+   "id": "10d9225e163a",
+   "person": "notboring",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/patrick_oshag/status/2137929578060407230",
+   "platform": "x",
+   "kind": "post",
+   "title": "Links!",
+   "author": "@patrick_oshag",
+   "published": "2026-12-29T15:11:46Z",
+   "original": "Links!\n\nYoutube: https://youtu.be/zTKaVulhRok\nSpotify: https://open.spotify.com/episode/2GoGzEmbSvfOzaIW4z6Zzs\nApple: https://podcasts.apple.com/us/podcast/max-levchin-on-the-paypal-mafia-building-affirm-and/id1154105909?i=1000809957394 https://x.com/patrick_oshag/status/2137929578060407230/photo/1",
+   "metrics": {
+    "views": 4151,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0
+   },
+   "id": "cc975661349b",
+   "person": "iltb",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=_1lMjiWxqqA",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "【12.29付鹏年终直播】复盘2026，预判2027！加息结束了，苦日子才开始？",
+   "author": "Tom財經視角",
+   "published": "2026-12-29T14:53:33Z",
+   "published_approx": true,
+   "original": "",
+   "thumb": "https://i.ytimg.com/vi/_1lMjiWxqqA/hqdefault.jpg",
+   "video_id": "_1lMjiWxqqA",
+   "metrics": {
+    "views": 1768
+   },
+   "id": "2384205887bc",
+   "person": "fupeng",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2137923808547803345",
+   "platform": "x",
+   "kind": "post",
+   "title": "Sitting around saying \"fuh fuh fuh\" and crumbling cheetos into your chest hair is the moat…",
+   "author": "@Noahpinion",
+   "published": "2026-12-29T14:48:51Z",
+   "original": "Sitting around saying \"fuh fuh fuh\" and crumbling cheetos into your chest hair is the moat https://twitter.com/Amina_io/status/2137786429849665631",
+   "metrics": {
+    "views": 14818,
+    "likes": 40,
+    "comments": 5,
+    "shares": 6
+   },
+   "id": "a7ffce330097",
+   "person": "noahpinion",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2137910017722396975",
+   "platform": "x",
+   "kind": "post",
+   "title": "Godlike superintelligence ",
+   "author": "@Noahpinion",
+   "published": "2026-12-29T13:54:03Z",
+   "original": "Godlike superintelligence \n\nversus\n\nThe Efficient Market Hypothesis\n\n(It's no contest) https://twitter.com/jay_azhang/status/2137663298829180928",
+   "metrics": {
+    "views": 35856,
+    "likes": 568,
+    "comments": 20,
+    "shares": 24
+   },
+   "id": "806a07c4b600",
+   "person": "noahpinion",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/patrick_oshag/status/2137896437010612563",
+   "platform": "x",
+   "kind": "post",
+   "title": "My conversation with Max Levchin (@mlevchin), co-founder of PayPal and founder and CEO of …",
+   "author": "@patrick_oshag",
+   "published": "2026-12-29T13:00:05Z",
+   "original": "My conversation with Max Levchin (@mlevchin), co-founder of PayPal and founder and CEO of Affirm.\n\nHe thinks a whole new era of entrepreneurship is arriving where the most talented people could run multiple companies, not just one.\n\nWe discuss:\n- Creating a mafia\n- How to make more entrepreneurs\n- His personal benchmark for new AI models\n- Turning a pirate ship into a navy\n- What his grandparents taught him about grit\n\nEnjoy!\n\nTIMESTAMPS\n0:00 Intro\n2:39 The Future of Technical Work\n7:11 The State of AI\n11:58 The Unpublished Book with Peter Thiel\n18:35 How to Make More Entrepreneurs\n24:27 The Max Benchmark\n32:03 The PayPal Mafia\n38:18 Why He Started Affirm\n53:38 Pirates, Navies & SEAL Teams\n1:02:36 Family & Grit\n1:08:58 The Kindest Thing",
+   "metrics": {
+    "views": 52289,
+    "likes": 297,
+    "comments": 27,
+    "shares": 43
+   },
+   "id": "527edf9b1497",
+   "person": "iltb",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://colossus.com/episode/return-on-ideas/",
+   "platform": "podcast",
+   "kind": "podcast",
+   "title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]",
+   "author": "Invest Like the Best with Patrick O'Shaughnessy",
+   "published": "2026-12-29T13:00:00Z",
+   "original": "Max Levchin is the CEO of Affirm, which he founded to build a more honest financial product. A bank executive warned him it wouldn't work, but 15 years later, Affirm has issued about $200 billion in loans and still hasn't charged a late fee.\n\n He got the idea from his credit score, which was still suffering from payments he'd missed as a teenager, years after the sale of PayPal had made him wealthy. When he looked into why, he saw a lending industry betting against its customers, and he's been trying to fix it ever since.\n\n By his own math, he should've started two more companies by now, but he keeps finding new ideas to get excited about at Affirm. The ones too risky or too weird for everyone else go to a dozen volunteer engineers he calls the company's Navy SEALs.\n\n Max says he only knows one trick for inspiring others to take that kind of risk, and it goes back to why PayPal loved hiring people who already planned to leave and start a company. We also get into what holds most would-be founders back, and why he thinks AI could change that.\n\n Please enjoy my conversation with Max Levchin.\n\n For the full show notes, transcript, and links to mentioned content, check out the episode page ⁠⁠⁠⁠⁠⁠ here ⁠⁠⁠⁠⁠⁠ .\n\n ----- \n\n Become a Colossus member to get our quarterly print magazine and private audio experience, including exclusive profiles and early access to select episodes. Subscribe at ⁠⁠⁠⁠⁠⁠ ⁠colossus.com/subscribe⁠ ⁠⁠⁠⁠⁠⁠ .\n\n ----- \n\n ⁠⁠⁠⁠⁠⁠ ⁠Ramp’s⁠ ⁠⁠⁠⁠⁠⁠ mission is to help companies manage their spend in a way that reduces expenses and frees up time for teams to work on more valuable projects. Go to ⁠⁠⁠⁠⁠⁠ ⁠⁠ramp.com/invest⁠⁠ ⁠⁠⁠⁠⁠⁠ to sign up for free. \n\n ----- \n\n Trusted by thousands of businesses, ⁠⁠⁠⁠⁠⁠ ⁠Vanta⁠ ⁠⁠⁠⁠⁠⁠ continuously monitors your security posture and streamlines audits so you can win enterprise deals and build customer trust without the traditional overhead. Invest Like the Best listeners get a special offer of $1,000 off Vanta when you go to ⁠⁠⁠⁠⁠⁠ ⁠vanta.com/invest⁠ ⁠⁠⁠⁠⁠⁠ . \n\n ----- \n\n ⁠⁠⁠⁠⁠⁠ WorkOS⁠ ⁠⁠⁠⁠⁠⁠ is the infrastructure B2B and AI-native companies use to sell to enterprise. It covers everything enterprise security requires: SSO, SCIM, RBAC, Audit Logs, AI governance, and more. Trusted by 2,000+ fast-growing companies, including OpenAI, Anthropic, Cursor, and Vercel. \n\n ----- \n\n ⁠⁠⁠⁠⁠⁠ Rogo ⁠⁠⁠⁠⁠⁠ is the AI platform for finance. They're building agents for Wall Street that are trained to understand how bankers and investors actually do work: from diligence and modeling, to turning analysis into deliverables. To learn more, visit ⁠⁠⁠⁠⁠⁠ rogo.ai/invest ⁠⁠⁠⁠⁠⁠ . \n\n ----- \n\n ⁠⁠⁠⁠⁠⁠ ⁠Ridgeline⁠ ⁠⁠⁠⁠⁠⁠ has built a complete, real-time, modern operating system for investment managers. It handles trading, portfolio management, compliance, customer reporting, and much more through an all-in-one real-time cloud platform. Visit ⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ridgeline.ai⁠ ⁠⁠⁠⁠⁠⁠ . \n\n ----- \n\n Timestamps: \n\n (00:02:08) The Future of Technical Talent\n\n (00:08:46) Filling the Gaps in Human Knowledge\n\n (00:13:34) A Blueprint for Essential Industries\n\n (00:18:27) AI and the Dignity of Work\n\n (00:20:11) Can Entrepreneurship Be Taught?\n\n (00:22:46) How the Founder's Job Is Changing\n\n (00:26:04) Max's Personal AI Benchmark\n\n (00:33:40) What Forged the PayPal Mafia\n\n (00:36:47) Building Affirm's Culture\n\n (00:39:55) A Lender Without Late Fees\n\n (00:45:24) What's Still Broken in Finance\n\n (00:51:49) What Drives Growth at Scale\n\n (00:55:16) The SEAL Team Inside Affirm\n\n (01:01:46) Making Room for Deep Work\n\n (01:04:14) A Family Education in Grit\n\n (01:08:07) The Next Era of Entrepreneurship\n\n (01:10:37) The Kindness That Led to Affirm",
+   "audio": "https://traffic.megaphone.fm/CLS5739266872.mp3",
+   "duration": "4392",
+   "thumb": "https://megaphone-images.spotifycdn.com/podcasts/a440bd1c-0322-11f2-adeb-6f901846dd1b/image/84754e1994121a0947495ee844361fa9.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "metrics": {},
+   "id": "689be1921e1d",
+   "person": "iltb",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2137893472904319095",
+   "platform": "x",
+   "kind": "post",
+   "title": "Yes. If you try to argue with Yarvin, he will never address your arguments directly. He wi…",
+   "author": "@Noahpinion",
+   "published": "2026-12-29T12:48:18Z",
+   "original": "Yes. If you try to argue with Yarvin, he will never address your arguments directly. He will A) insult you and try to sic a bunch of followers on you in the hope that this will intimidate you into not challenging him, and B) misdirect the audience with some unrelated piece of (usually irrelevant) esoterica designed to convince people that he's very knowledgeable and knows something you (and they) don't know. This combination of intimidation and esoteric faux-knowledge managed to preserve his air of mystery and sagacity for a long time. Then he got on X, where people don't care about being insulted, and where his attack-mobs aren't particularly powerful. And then people got AI, so anyone can fact-check his esoterica and find out that he doesn't actually know what he's talking about.\n\nSo the illusion unraveled.",
+   "metrics": {
+    "views": 50510,
+    "likes": 1310,
+    "comments": 39,
+    "shares": 99
+   },
+   "id": "e99bb6e1b476",
+   "person": "noahpinion",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/PeterZeihan/status/2137880107326816270",
+   "platform": "x",
+   "kind": "post",
+   "title": "Temperature changes, wind shifts, agricultural productivity, sea levels. There's a lot goi…",
+   "author": "@PeterZeihan",
+   "published": "2026-12-29T11:55:12Z",
+   "original": "Temperature changes, wind shifts, agricultural productivity, sea levels. There's a lot going on. Climate change will hit every specific geography very differently. \n\nFull Newsletter: https://bit.ly/4Dg0UPQ https://x.com/PeterZeihan/status/2137880107326816270/photo/1",
+   "metrics": {
+    "views": 9731,
+    "likes": 32,
+    "comments": 4,
+    "shares": 3
+   },
+   "id": "c983cd8b0cca",
+   "person": "zeihan",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Z-lhCqzBEAQ",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "Climate Change and the United States || Peter Zeihan",
+   "author": "Zeihan on Geopolitics",
+   "published": "2026-12-29T10:45:39Z",
+   "original": "Temperature changes, wind shifts, agricultural productivity, sea levels. There's a lot going on. Climate change will hit every specific geography very differently. \n\nJoin the Patreon here: https://www.patreon.com/PeterZeihan\n\nFull Newsletter: https://bit.ly/4Dg0UPQ\n\nWhere to find more?\nJoin the Patreon: https://www.patreon.com/PeterZeihan\nSubscribe to the Newsletter: https://bit.ly/3NyQu4l\nSubscribe to the YouTube Channel: https://bit.ly/3Ny9UXb\nListen to the Podcast: https://spoti.fi/3iJyNEe\nZeihan on Geopolitics website: https://zeihan.com/\nPurchase the Webinars Here: https://zeihan-on-geopolitics.myshopify.com/collections/all\n\nWhere to find me on Social Media?\nPatreon: https://bit.ly/3ZKMm9D\nTwitter: https://bit.ly/3E1E95D\nLinkedIn: https://bit.ly/3zJAW8b\nInstagram: http://bit.ly/3IW2mgp\nFacebook: http://bit.ly/3ZIAjHk\n\n#climatechange #climate #climateaction #climatecrisis #unitedstates #geopolitics #peterzeihan",
+   "thumb": "https://i.ytimg.com/vi/Z-lhCqzBEAQ/hqdefault.jpg",
+   "video_id": "Z-lhCqzBEAQ",
+   "metrics": {
+    "views": 94422,
+    "likes": 2308
+   },
+   "id": "1dbab0c8acba",
+   "person": "zeihan",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2137821454007693424",
+   "platform": "x",
+   "kind": "post",
+   "title": "In this Noahpinion guest post, @JessicaBRiedl argues that \"Medicare for All\" isn't a concr…",
+   "author": "@Noahpinion",
+   "published": "2026-12-29T08:02:08Z",
+   "original": "In this Noahpinion guest post, @JessicaBRiedl argues that \"Medicare for All\" isn't a concrete plan yet -- just a slogan that dodges most of the hard questions.\n\nhttps://www.noahpinion.blog/p/medicare-for-all-is-still-just-a",
+   "metrics": {
+    "views": 18363,
+    "likes": 211,
+    "comments": 12,
+    "shares": 22
+   },
+   "id": "5dbc072d07ef",
+   "person": "noahpinion",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2137817597252972840",
+   "platform": "x",
+   "kind": "post",
+   "title": "People are going to get mad at me for saying this, but",
+   "author": "@Noahpinion",
+   "published": "2026-12-29T07:46:48Z",
+   "original": "People are going to get mad at me for saying this, but\n\nSFO https://twitter.com/zoecabina/status/2137751141220024614",
+   "metrics": {
+    "views": 37233,
+    "likes": 534,
+    "comments": 86,
+    "shares": 15
+   },
+   "id": "5fa99cbe7bde",
+   "person": "noahpinion",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2137817111342821472",
+   "platform": "x",
+   "kind": "post",
+   "title": "😅😬 https://twitter.com/onjas_6/status/2137640053379895802",
+   "author": "@Noahpinion",
+   "published": "2026-12-29T07:44:52Z",
+   "original": "😅😬 https://twitter.com/onjas_6/status/2137640053379895802",
+   "metrics": {
+    "views": 19901,
+    "likes": 30,
+    "comments": 3,
+    "shares": 0
+   },
+   "id": "12a8bffc33c4",
+   "person": "noahpinion",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2137802452158263564",
+   "platform": "x",
+   "kind": "post",
+   "title": "True https://twitter.com/reborn_on_x/status/2136823657229922629",
+   "author": "@elonmusk",
+   "published": "2026-12-29T06:46:37Z",
+   "original": "True https://twitter.com/reborn_on_x/status/2136823657229922629",
+   "metrics": {
+    "views": 3308032,
+    "likes": 37964,
+    "comments": 1762,
+    "shares": 4382
+   },
+   "id": "9055365fc1f6",
+   "person": "elonmusk",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2137772820138786909",
+   "platform": "x",
+   "kind": "post",
+   "title": "Best year ever https://twitter.com/spacex/status/2137666073067430140",
+   "author": "@elonmusk",
+   "published": "2026-12-29T04:48:52Z",
+   "original": "Best year ever https://twitter.com/spacex/status/2137666073067430140",
+   "metrics": {
+    "views": 3360893,
+    "likes": 44503,
+    "comments": 2852,
+    "shares": 4163
+   },
+   "id": "c969bff0408b",
+   "person": "elonmusk",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/bgurley/status/2137762366003753299",
+   "platform": "x",
+   "kind": "post",
+   "title": "Instead of helping the large LLM companies write new laws that they are “begging to have” …",
+   "author": "@bgurley",
+   "published": "2026-12-29T04:07:20Z",
+   "original": "Instead of helping the large LLM companies write new laws that they are “begging to have” (to hurt competition), let’s hold them liable for the rules they are already breaking. \n\nFirst things first. https://twitter.com/dummerspast39/status/2137720601049469171",
+   "metrics": {
+    "views": 79960,
+    "likes": 2663,
+    "comments": 2,
+    "shares": 394
+   },
+   "id": "0900957ae18b",
+   "person": "bg2",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2137754196996968744",
+   "platform": "x",
+   "kind": "post",
+   "title": "OK so the new idea is:",
+   "author": "@Noahpinion",
+   "published": "2026-12-29T03:34:52Z",
+   "original": "OK so the new idea is:\n\n1. Some pre-humans move out of Africa, others stay\n2. The ones who moved out come back and interbreed with the ones who stayed\n3. They all move out of Africa again\n??? https://twitter.com/i/status/2137743788332466235",
+   "metrics": {
+    "views": 106764,
+    "likes": 844,
+    "comments": 90,
+    "shares": 40
+   },
+   "id": "e18c83cd266e",
+   "person": "noahpinion",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/BillAckman/status/2137746928184316374",
+   "platform": "x",
+   "kind": "post",
+   "title": "The ‘experts’ need to stand behind their statements. https://twitter.com/palmerluckey/stat…",
+   "author": "@BillAckman",
+   "published": "2026-12-29T03:05:59Z",
+   "original": "The ‘experts’ need to stand behind their statements. https://twitter.com/palmerluckey/status/2137696353853862194",
+   "metrics": {
+    "views": 321537,
+    "likes": 6910,
+    "comments": 144,
+    "shares": 525
+   },
+   "id": "f7182828c7d7",
+   "person": "ackman",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2137717079880950252",
+   "platform": "x",
+   "kind": "post",
+   "title": "Wow! I will duly update my vague intuition that humanity emerged from Africa to a new vagu…",
+   "author": "@Noahpinion",
+   "published": "2026-12-29T01:07:23Z",
+   "original": "Wow! I will duly update my vague intuition that humanity emerged from Africa to a new vague intuition that humanity emerged from Africa in a slightly more complicated fashion!! https://twitter.com/sapinker/status/2137630501313696250",
+   "metrics": {
+    "views": 87550,
+    "likes": 2219,
+    "comments": 58,
+    "shares": 105
+   },
+   "id": "d73f7ed01e31",
+   "person": "noahpinion",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://www.noahpinion.blog/p/medicare-for-all-is-still-just-a",
+   "platform": "podcast",
+   "kind": "podcast",
+   "title": "“Medicare for All” is still just a slogan, not a plan",
+   "author": "Noahpinion",
+   "published": "2026-12-29T00:39:25Z",
+   "original": "Photo by Giorgio Trovato on Unsplash The leftist faction of the Democrats often emphasize foreign policy issues (Palestine) or social issues. But they do have one big economic policy proposal: “Medicare for All”, or M4A. The general idea is to change the U.S. to a single-payer health care system, where the government basically pays for everyone’s care and private insurance is abolished. \n This is an attractive proposal to a lot of Americans, but I’m skeptical that we have much to gain from switching to a single-payer system. Thanks to Obamacare, the percentage of uninsured Americans is already very low — 8.3% in 2025, and only 5.6% of children . Out-of-pocket costs are not particularly high relative to incomes. The amount that the U.S. spends on insurance — including administration, insurer profits, etc. — is not that much higher than other countries . \n The real problem with the U.S. health care system is high prices. A single-payer system might be able to reduce prices by negotiating them down, but the existing Medicare system can probably do this almost as well or as well. It’s just not clear how M4A would address this fundamental problem, other than shifting the cost onto the taxpayer (or borrowing infinite money). \n But on top of all those questions, there’s also the question of how M4A would actually work in practice. Jessica Riedl , a fellow at the Brookings Institution, has long complained that the M4A proposals coming from Bernie Sanders and others dodge most of the thorny questions about how they would actually work. So I asked her to write me a guest post explaining why we need more details about M4A before we embrace the idea. \n I’m skeptical of Jessica’s assertion that the U.S. couldn’t cut health care costs substantially. But I think her final point — that progressivism has become a low-tax movement that promises extravagant new spending without specifying how the money will be raised — is devastating. And she also argues, very convincingly, that M4A is promising to do things that even the most generous European countries don’t do. Overall, she seems on solid footing in arguing that M4A, as it currently exists, is more of a slogan than a plan. \n Democrats won a landslide Congressional victory—flipping Senate seats in Texas, Mississippi, Kansas, and South Carolina—by running relatively centrist campaigns focused on gas prices, inflation, the Iran war, and Trump’s corruption. Yet, right on cue, progressive Democrats declared a voter mandate for Medicare for All (M4A) and began pushing it as a top health care priority in the next Congress. Supporters maintain that M4A is quite popular (a new Gallup poll puts support at 53%), has proven effective in other developed nations, and could easily deliver more coverage at lower cost if only the insurers, drug companies, and special interests would stop fighting it.\n However, M4A’s failure to turn grassroots enthusiasm into legislative success is not primarily driven by special interest lobbying or even Republican opposition. Rather, the problem is that there’s no such thing as M4A . It’s a bumper sticker slogan, not a serious proposal. Supporters have spent 30 years building an M4A movement that has been endorsed by hundreds of progressive organizations, 21 Senators , and 121 House members (both figures are expected to grow in the next Congress), and served as the centerpiece of Sen. Bernie Sanders’ (I-VT) presidential campaigns.\n And yet, in all that time, this industry of activists, supporters, experts, and lawmakers has still not designed a specific, implementable M4A proposal. Instead, leading bills by Sanders and Rep. Pramila Jayapal (D-WA) are merely skeleton proposals that promise extensive new benefits and then assign someone else the task of figuring out a system to provide them at low cost. Proposals from progressive organizations are not much more specific.\n This is not an oversight. A decades-old movement with countless policy experts and lawmakers does not simply forget to draft a detailed proposal. Rather, it is the inevitable result of M4A advocates promising a fantasy of unlimited health care at little-to-no cost. Advocates have not specified a plan because fulfilling its contradictory promises is likely impossible. Until supporters face that reality, it will not matter how many lawmakers endorse M4A or how much public support emerges for this utopian concept.\n The Motte-and-Bailey of “Universal Coverage”\n M4A supporters often begin by expressing a desire for the same universal health coverage that other advanced democracies provide. Yet when promoting M4A, Bernie Sanders, Sen.-elect Abdul El-Sayed (D-MI), and many supporters promise much more : a government-run system that provides full access to comprehensive care from the most technologically advanced medical system on Earth, with no major delays, wait times, or coverage gaps, and all completely free at the point of service. In short, they promise unlimited health care at no significant cost.\n This is fantasyland. No system in the world offers anything close to this because it is essentially impossible. Many universal systems have major coverage gaps—for example, Canada’s system does not fully cover prescription drugs, mental health, eye care, and dental care. In single-payer and national health systems, patients are often saddled with long wait times for elective, high-cost care that isn’t life-threatening, such as hip and knee replacements , spine and brain surgery, ENT procedures, eye surgery, and diagnostic imaging . In England, trauma and orthopedics, ENT, and ophthalmology have some of the biggest backlogs. Virtually all government-run systems also limit access to top medical technologies that Americans take for granted. And the taxes financing these systems can be exorbitant.\n The name “M4A” also suggests that such a policy would merely expand what seniors already receive. However, Medicare includes significant cost sharing and coverage gaps, is heavily subsidized by taxpayers outside of the system, and still faces a $109 trillion thirty-year shortfall despite payment rates that are often below the cost of care.\n These utopian promises—which go far beyond the original goal of universal coverage—drive M4A’s popularity. Surveys showing the broadest support for M4A ask whether Americans want guaranteed, universal health coverage without cost-sharing. One survey found that 74% of supporters believe the entire $3 trillion system could be financed by taxing America’s 989 billionaires . When respondents are told that M4A would eliminate private insurance, raise taxes, or delay treatment, support collapses to as low as 24% . Another poll found that even two-thirds of Bernie Sanders supporters would not be willing to accept more than $1,000 in new taxes to ensure universal health coverage. It turns out that fantasy is more popular than reality.\n M4A’s Two Empty Premises\n The case for M4A rests on two central premises:\n · First, that total health care spending can be drastically reduced by paying providers far lower rates, which will in turn squeeze out the excessive administrative costs, waste, unnecessary advertising costs, and profits—but will still be generous enough to keep enough providers in business to meet both current demand and the new demand from universal coverage. Indeed, these savings will supposedly be large enough to reduce overall national health expenditures (NHE) even after dramatically expanding coverage and access.\n · Second, that $3 trillion in private health care spending—currently financed by premiums, deductibles, and co-pays—can be shifted onto the federal government’s books and funded instead by a new M4A tax.\n These two premises—a sizable reduction in health care costs and the nationalization of health care financing—are the centerpiece of M4A. And yet, the Sanders and Jayapal bills offer no blueprint to achieve either goal, as described below.\n New Payment Rate Model as “TBD”\n Medicare currently lists tens of thousands of unique provider reimbursement rates for various procedures—which also often influence the (higher) rates set by private insurance. The claim that each payment rate can be reset to thread the needle—low enough to reimburse only truly necessary costs (not administrative costs, waste, profits, etc.) while generous enough to somehow increase the number of providers available to handle M4A’s coverage expansions—is enormously ambitious.\n So what are these magical payments for each procedure—and are such rates possible? No one knows. The Sanders and Jayapal bills simply direct the Department of Health and Human Services to figure out how to make it all work. This is akin to publicly declaring that you’ve finally located the holy grail, only to quietly reveal you’ve merely assigned someone else to look for it. Asking someone else to design a plan is not a plan.\n Instead, M4A advocates like Rep. Ro Khanna (D-CA) point to studies such as a recent (non-peer-reviewed) Yale School of Public Health analysis that simply plugged in the desired reduced spending levels without bothering to model whether the system could function and provide the necessary care. Such empty accounting exercises show only that the health system would spend less if it spent less.\n Even the more sophisticated M4A payment rate models are essentially back-of-the-envelope. They typically replace today’s payment rates with a single economy-wide rate expressed as a share of Medicare, such as paying all hospitals, facilities, and physicians a uniform 110% of the current Medicare payment rate. The problem, of course, is that such a rate may be too generous for some procedures and too tight for others. Threading the aforementioned needle of achieving the tightest possible savings while still expanding provider capacity would require trial and error with thousands of payment codes, adjusted for different geographic markets, and where the true optimal rates are anyone’s guess—if they exist at all.\n How Payment Rates Are Often Modeled\n Nevertheless—for the sake of argument—we can analyze the back-of-the-envelope figures on which most M4A estimates rely. The following figures represent broad, illustrative estimates from CBO and others, and should not be taken as precise for each procedure or aggregate spending. Also, note that the common unit of measurement is the current Medicare reimbursement rate.\n First, hospitals. CBO and MedPAC data imply that hospitals currently need an average payment of around 130% of the Medicare rate to cover costs and break even. CBO projects that by 2030, hospitals will receive an average payment rate of around 142% of the Medicare rate—a blended result of being paid an average of 100% of the Medicare rate for Medicare patients, 89% of the Medicare rate for Medicaid patients, and 245% of the Medicare rate for privately insured patients. Note that typical Medicare and Medicaid payment rates do not cover the full break-even cost (MedPAC puts hospitals’ Medicare margin at −12% ), and higher private insurance payments effectively cover that gap.\n Second, for physicians, these averages are less useful, because costs depend more on salaries than on capital and vary much more by specialty. Nevertheless, CBO estimates that physicians are paid about 115% of Medicare rates on average today, rising to roughly 120% by 2030—a blend of 100% from Medicare, 80% from Medicaid, and 160% from private insurers. There is no reliable break-even estimate for physicians, so the closest thing to a sustainable rate is today’s average of about 115%.\n Many M4A analyses just turn the dials on these aggregate percentages and score the savings. Beyond the crudeness of relying on such broad averages, there is the challenge of picking the right aggregate target. Perhaps dealing with only one payer will save enough administrative costs to push down the break-even rate. Or providers may lower their own break-even rate by cutting back on staff, equipment, and possibly quality of care. On the other hand, the break-even rates could rise when accommodating all the additional 7% to 17% demand for care resulting from M4A’s coverage expansions and elimination of cost-sharing. Moreover, setting payment rates at the average break-even point still leaves perhaps half of providers losing money unless global health budgets redistribute resources from efficient to less-efficient providers.\n The challenge of expanding the supply of care (to meet the demand of coverage expansions) while simultaneously cutting payment rates is potentially fatal for M4A. It is easy to achieve health spending savings on paper by paying providers less than they receive today—without accounting for the fact that a 10% cut in payment rates reduces the supply of hospital services by 2%, and of physician, clinical, and other services by 4.5%. Too many M4A proposals acknowledge but then wave off such concerns, wishcasting that supply will somehow rise to meet all the demand without significant rationing.\n Ultimately, M4A faces a trilemma. Its three goals—1) free care at the point of service without impossibly high taxes, 2) dramatic cost reductions, and 3) avoiding shortages or rationing—cannot all be achieved at once. At best, it’s possible to achieve two of these goals by sacrificing the third. Yet Sanders, Jayapal, and most M4A advocates promise an impossible free lunch to voters.\n Current Proposals May Increase Health Spending\n With the background above, we can examine the literature on M4A scoring. Sen. Sanders’ proposal promises universal health care with virtually no cost-sharing (only capped copays on some prescription drugs). Going far beyond Medicare coverage, it also guarantees coverage for dental, vision, hearing, and home- and community-based long-term care, and it covers all U.S. residents, which analysts interpret to include undocumented immigrants. It then directs the secretary of the Department of Health and Human Services to figure out how to make it all work. The phrase “Secretary shall…” appears 55 times in the Sanders bill (and 49 times in the Jayapal bill).\n The Jayapal bill offers a similar Christmas wish list of new benefits (including nursing home care), with scant consideration for how to actually operate or finance this generous new health care system. A Health Affairs analysis of the (largely similar) 2019 bill version notes that it defers to the implementing agencies to come up with “policies, procedures, guidelines, and requirements related to eligibility, enrollment, long-term care eligibility, provider participation standards and qualifications, levels of funding, provider payment rates, planning for capital expenditures and health professional education, and regional planning mechanisms.” Basically, the entire health care system is “TBD.”\n Scoring the costs and economic effects of such empty, skeleton bills requires filling in the details most likely to emerge. Thus, the Urban Institute in 2019 modeled a system based on the Sanders proposal—with aggressive coverage expansions, no cost sharing, and hospitals paid an average of 115% of Medicare rates and physicians paid 100% (this hospital rate is likely below the average cost of care).\n The result? National health expenditures (NHE) rose by 21% in the Urban Institute model of a Sanders-style plan, as the new demand from broad coverage expansion, end of cost sharing, and new populations far overwhelmed the savings from aggressive provider payment reductions. The authors cast doubt on the plan’s feasibility, noting that “ [i]t is not clear whether cuts this large in average payment rates to health care providers are achievable for the full US population without significantly compromising access to and/or quality of care, at least in the short run.” The authors also emphasized the impossibility of designing payment rates that satisfy all of M4A advocates’ promises, as “ [t]he optimal array of provider payment rates that would effectively balance costs, access to care, and quality of care are unknown.”\n Also in 2019, the Rand Corporation scored a plan modeled on Jayapal’s 2019 bill, including full long-term care benefits and no cost-sharing. Assuming that hospitals are paid 124% of Medicare rates and physicians are paid 107%, Rand shows national health expenditures jumping by 9.8%. And that figure assumes enough providers to meet the new demand. When the modelers incorporated their own prediction that half of the new demand would go unmet, the increase in NHE “fell” to 1.8% by denying or delaying care.\n The Congressional Budget Office (CBO) has also tried to score generic M4A concepts. One scenario ( option 5 ) combined an approach with smaller payment cuts that would pay hospitals 142% and physicians 120% of Medicare rates, with universal coverage, little cost-sharing, and long-term care. In this scenario, NHE rose by $290 billion (4.4%) in 2030, even as the supply of care failed to keep pace with new demand . A companion CBO piece estimated that single-payer systems like these—when incorporating the required tax financing—would reduce projected GDP by 1% to 10%, depending on how they were financed.\n Perhaps the most reasonable of the general M4A models comes from Matt Bruenig of the People’s Policy Project. Rather than try to satisfy all three sides of the trilemma—free care at the point of service, dramatic cost reductions, and no provider shortages—his plan covers about 87% of costs , leaving patients to pay roughly 13% through cost-sharing. It also rejects the assumption of substantial cost reductions, instead assuming that savings “ come entirely from administrative simplification”—mostly by eliminating insurer overhead and by sparing providers from navigating a maze of insurance companies.\n Overall, this proposal sets hospital payments at 122% of Medicare rates, and physician payments at 117% of Medicare rates (down from his estimates of current averages of 130% and 124%), shaving 7.8% off projected NHE . These savings come almost entirely from eliminating insurer overhead and billing costs . Patient cost-sharing is not reduced on average, no major new benefits are added, and provider rates are cut only by the amount providers save on paperwork. Yet despite this more modest approach, Bruenig acknowledges that supply is unlikely to fully meet the new demand in the short run, and he does not attempt to model it. Still, his plan aids the debate by showing the significant compromises needed to make M4A remotely plausible.\n Perhaps there is a payment system that can accomplish all that is promised by M4A advocates. All that exists today are back-of-the-envelope estimates that often show higher costs—and the Sanders and Jayapal bills punt the issue completely by assigning HHS staff to figure it out.\n Why European and Existing Medicare Payment Systems Cannot Be Copied\n Advocates often ask why the United States can’t easily replicate the nationalized systems abroad that cost a lower share of their GDP. One key difference is that America’s health infrastructure costs more to run. For instance, Canada and the United Kingdom nationalized health care many decades ago, when the sector was much more modest, and then spent more than 60 years aggressively constraining new costs. By contrast, the United States followed the opposite path by building the world’s largest and most expansive health infrastructure—with expensive technologies, high physician salaries, large and roomy hospitals, a broad pharmaceutical industry, and a hefty health care workforce—collectively costing 18% of its economy.\n Building such an extensive system and then cutting payments below the cost of running it is not a workable model. It’s the equivalent of building large American houses and then demanding to pay the same prices as Europeans for their smaller homes.\n Replicating European or Canadian spending levels requires first replicating their more limited health infrastructure. The most plausible path would be to modestly reduce provider payment rates over several decades, forcing providers, over time, to build smaller hospitals, forgo new technologies, abandon a healthy share of pharmaceutical R&D, slow physician salary growth, and pare industry employment levels. Cost reductions would also require Americans to adopt healthier lifestyles, accept higher taxes, and settle for longer delays for non-emergency care.\n Nor is it plausible to demand that the current Medicare system be extended to all Americans by setting the eligibility age to zero. Medicare already: 1) pays providers rates that are often below cost; 2) relies on senior premiums and co-pays; and 3) collects substantial tax revenue from people outside the system. And even with all those advantages, its annual cash shortfalls are projected to total $109 trillion over 30 years—the lead driver pushing projected annual budget deficits past 14% of GDP within three decades. Setting the Medicare eligibility age to zero—and adding roughly 250 million more beneficiaries—would vastly expand these unsustainable cash shortfalls.\n The Missing Tax Proposal\n The second of M4A’s two central premises—that $3 trillion in annual health premiums, deductibles, co-pays, and other out-of-pocket expenses can be replaced with an equal M4A tax—lends itself to a more straightforward analysis. Note that this is separate from the debate over whether M4A will reduce national health expenditures—even if such a decline occurs, the nationalized system will still require a new tax to replace private spending.\n In theory, designing such a tax should be easy. Just take whatever Americans are spending today for private health care and send that money to Washington as a tax payment instead. However, the reality is much more complicated, and a substantial share of American families may see their new tax bill exceed what they had been paying privately for health care.\n To begin with, a minority of individuals currently face exorbitant health expenses (or are in segmented insurance markets with higher costs). Those high costs would be spread across the broader taxpaying public, while healthy individuals with cheaper health plans would pay more. Additionally, extending coverage to 30 million uninsured residents, including non-citizens, as well as bold new benefit expansions, will bring significant new demand that must be financed broadly.\n And that’s not all. Medicaid and CHIP already extend free (or nearly free) coverage to 81 million low-income individuals, and 13 million more receive subsidized coverage through the Affordable Care Act. Congress is highly unlikely to impose substantial new health taxes on low-income families to finance coverage they had already been receiving for free (or nearly free).\n Finally, 64 million Medicare recipients pay premiums that finance only a small fraction of their benefit costs (otherwise the system would not face a projected $109 trillion cash shortfall over three decades). Congress is not going to impose a substantial M4A tax on these retirees.\n Adjusting for “dual eligible” individuals enrolled in multiple health programs leaves perhaps 145 million Americans—more than 40% of the population—whom Congress would likely exempt from an M4A tax. Their benefit costs would need to be added to the M4A tax for everyone else in order for the system to remain fully funded.\n Overall, the Committee for a Responsible Federal Budget calculates that M4A would require choosing from such painful tax options as a new 32% payroll tax, 25% income surtax, 42% value-added tax (VAT), $12,000 per-capita premium for those currently not on government plans, or more than doubling all individual and corporate income-tax rates. And for the payroll, income, and VAT options, exempting the aforementioned populations would push the rates on everyone else higher.\n So what do the Sanders and Jayapal bills propose to finance their new national health care systems? Nothing . Their bills do not even assign anyone to design a financing system. They ignore the central question of how this $30 trillion (over the decade) federal spending expansion would be financed. Thus, if enacted, their bills would finance the entire United States health system with impossibly colossal budget deficits.\n When pressed, Rep. Jayapal has dismissed the entire question of how to finance her nearly-10%-of-GDP expansion of federal spending as “disingenuous at best, and deeply misleading at worst.” Sanders has similarly waved off financing concerns. Asked in 2019 for a specific financing proposal, he told CNBC , “I don’t think I have to do that right now.”\n Tell that to Sanders’ home state of Vermont. Its state leaders enacted a statewide single-payer law in 2011 with a new tax to be designed later. Three years later, the state abandoned the law when officials failed to come up with an accompanying tax that the state’s businesses and voters would accept. Let’s be real: if government-run health care cannot be financed and implemented in the country’s deepest-blue bastion of Northeastern progressivism—the home state of its outspoken Senate champion—then perhaps the $3 trillion financing challenge is real and requires some attention. This is not merely an issue with the leading legislation—nearly all progressive M4A proposals and scores fail to include a plan to finance the enormous public cost of their proposals (and the few politicians who’ve tried fell far short ).\n The Cost of Distraction\n The point is not whether some enterprising policy expert reading this post can personally design their own ideal system and financing mechanism. Anyone can put some broad numbers into a spreadsheet. It’s that M4A’s leading advocates in Congress as well as many outside studies cannot design and sell a plausible, implementable proposal—or engage the most basic questions of how the system will be run and financed. What are the provider payment rates that will achieve the magical promise of squeezing out all excessive waste and inefficiencies across thousands of different providers, procedures, and geographic locations? How can deeply slashing payments to providers simultaneously attract a rising supply of providers to meet all the new demand from coverage expansions and newly insured populations? What is the 10% of GDP tax that will replace all private health spending?\n These are not small, pedantic details—they are the backbone of the entire M4A concept. Without sufficient, detailed answers to these core questions, M4A is nothing more than an empty bumper sticker slogan. Even if a progressive Congressional majority enacted the leading M4A bills, the Department of Health and Human Services could not implement a system to achieve their contradictory, vague, and impossible objectives.\n Yet rather than do their homework and design a plausible, implementable proposal, Sanders and other leading advocates focus their health care energy on giving fiery speeches and tweeting out an unending stream of slogans to rally progressives around a utopian proposal that still largely does not exist. Then they blame their failure to gain legislative momentum on evil insurance companies and greedy right-wingers.\n The oversized focus on the utopian distraction of M4A undermines real health care reform. The U.S. health care system is undoubtedly broken, and most Americans want real reform . Bloated health care costs—which are swallowing worker pay raises —should prompt a real debate over the employer-based system, an overreliance on third-party payments, a lack of price transparency, exorbitant waste and administrative costs, the stratospheric cost of drug development, and dirty practices by insurers.\n In a sense, ensuring universal coverage for U.S. citizens is the relatively easy part— one estimate suggests that the number of U.S. citizens who truly lack access to health insurance (rather than non-citizens and those refusing to enroll for various reasons) is down to 5 million. That can probably be remedied by expanding current federal programs rather than blowing up the entire health system. A key question is whether universal coverage means: 1) basic care and emergency coverage (relatively affordable); 2) broad coverage of essentially all health services with little-to-no cost-sharing (unaffordable); or 3) something in between. These are debates Americans need to have, yet M4A is not ready to be part of the debate.\n Subscribe now \n Share",
+   "audio": "https://substackcdn.com/image/fetch/$s_!N88d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98b0fc79-b047-4c06-87f4-514535178840_1008x672.jpeg",
+   "duration": null,
+   "thumb": null,
+   "metrics": {
+    "likes": 354,
+    "comments": 89,
+    "shares": 40
+   },
+   "id": "1685a79b6085",
+   "person": "noahpinion",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2137708650168992166",
+   "platform": "x",
+   "kind": "post",
+   "title": "This is somehow not parody https://twitter.com/not_the_bee/status/2137630568095367358",
+   "author": "@elonmusk",
+   "published": "2026-12-29T00:33:53Z",
+   "original": "This is somehow not parody https://twitter.com/not_the_bee/status/2137630568095367358",
+   "metrics": {
+    "views": 7113804,
+    "likes": 62428,
+    "comments": 1189,
+    "shares": 6713
+   },
+   "id": "f2450bf2f6ab",
+   "person": "elonmusk",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/BillAckman/status/2137700571809559009",
+   "platform": "x",
+   "kind": "post",
+   "title": "An important speech on Cuba https://twitter.com/silvionavarro/status/2137575037758574701",
+   "author": "@BillAckman",
+   "published": "2026-12-29T00:01:47Z",
+   "original": "An important speech on Cuba https://twitter.com/silvionavarro/status/2137575037758574701",
+   "metrics": {
+    "views": 882926,
+    "likes": 13666,
+    "comments": 453,
+    "shares": 1377
+   },
+   "id": "f3e618762d99",
+   "person": "ackman",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2137694661947044157",
+   "platform": "x",
+   "kind": "post",
+   "title": "Important to claim your child’s account by Wednesday and let your friends &amp; family kno…",
+   "author": "@elonmusk",
+   "published": "2026-12-28T23:38:18Z",
+   "original": "Important to claim your child’s account by Wednesday and let your friends &amp; family know too https://twitter.com/secscottbessent/status/2137685709834027024",
+   "metrics": {
+    "views": 6686045,
+    "likes": 86075,
+    "comments": 4274,
+    "shares": 13345
+   },
+   "id": "2b322b018ae8",
+   "person": "elonmusk",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/packyM/status/2137691393938301165",
+   "platform": "x",
+   "kind": "post",
+   "title": "Best week of the year, a whole glorious week of work with very few meetings.",
+   "author": "@packyM",
+   "published": "2026-12-28T23:25:19Z",
+   "original": "Best week of the year, a whole glorious week of work with very few meetings.\n\nShill me albums I should listen to beginning to end.",
+   "metrics": {
+    "views": 19007,
+    "likes": 115,
+    "comments": 69,
+    "shares": 2
+   },
+   "id": "f13c505dac52",
+   "person": "notboring",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/packyM/status/2137690382377140348",
+   "platform": "x",
+   "kind": "post",
+   "title": "🗽 https://x.com/packyM/status/2137690382377140348/photo/1",
+   "author": "@packyM",
+   "published": "2026-12-28T23:21:18Z",
+   "original": "🗽 https://x.com/packyM/status/2137690382377140348/photo/1",
+   "metrics": {
+    "views": 6945,
+    "likes": 20,
+    "comments": 1,
+    "shares": 0
+   },
+   "id": "75c7731f1a47",
+   "person": "notboring",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2137690373724000349",
+   "platform": "x",
+   "kind": "post",
+   "title": "American leftists need to realize that PUBLIC GOODS are a more powerful tool for social eq…",
+   "author": "@Noahpinion",
+   "published": "2026-12-28T23:21:16Z",
+   "original": "American leftists need to realize that PUBLIC GOODS are a more powerful tool for social equality than redistribution. And it's often anti-development policies and tolerance of violent crime that prevent public goods from being built in America. https://twitter.com/Noahpinion/status/2137348587147411742",
+   "metrics": {
+    "views": 66032,
+    "likes": 2466,
+    "comments": 43,
+    "shares": 262
+   },
+   "id": "ec2dc59cd9db",
+   "person": "noahpinion",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
+  },
   {
    "url": "https://x.com/PeterZeihan/status/2137666992157126691",
    "platform": "x",
@@ -53,6 +794,25 @@
    "person": "zeihan",
    "fetched": "2026-12-28T21:52:01Z",
    "metrics_updated": "2026-12-28T21:52:01Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=DqFKZ-RNics",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "SpaceX (SPCX): ARK's Stock Stories",
+   "author": "ARK Invest",
+   "published": "2026-12-28T21:41:17Z",
+   "original": "Can a rocket company compete in AI? In ARK’s Stock Stories, Tasha Keeney, CFA, and Daniel Maguire, ACA, compare the data centers SpaceX is building on Earth with the ones it plans to launch into orbit.",
+   "thumb": "https://i.ytimg.com/vi/DqFKZ-RNics/hqdefault.jpg",
+   "video_id": "DqFKZ-RNics",
+   "metrics": {
+    "views": 18523,
+    "likes": 231
+   },
+   "id": "81881b51f41a",
+   "person": "cathiewood",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/RayDalio/status/2137654829745123584",
@@ -275,12 +1035,12 @@
    "thumb": "https://i.ytimg.com/vi/rl6KVrSvdpg/hqdefault.jpg",
    "video_id": "rl6KVrSvdpg",
    "metrics": {
-    "views": 2015
+    "views": 6020
    },
    "id": "5eed42c16789",
    "person": "fupeng",
    "fetched": "2026-12-28T21:52:01Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2137546745164783840",
@@ -331,13 +1091,13 @@
    "thumb": "https://i.ytimg.com/vi/k3kW8Ida2_Q/hqdefault.jpg",
    "video_id": "k3kW8Ida2_Q",
    "metrics": {
-    "views": 131819,
-    "likes": 3278
+    "views": 225408,
+    "likes": 4470
    },
    "id": "adb2a2790202",
    "person": "zeihan",
    "fetched": "2026-12-28T21:52:01Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/BillAckman/status/2137400031506485336",
@@ -864,14 +1624,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 175,
+    "likes": 188,
     "comments": 6,
-    "shares": 13
+    "shares": 15
    },
    "id": "916d9fa1006a",
    "person": "noahpinion",
    "fetched": "2026-12-28T21:52:01Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/DavidSacks/status/2137275693809676505",
@@ -1607,12 +2367,12 @@
    "thumb": "https://i.ytimg.com/vi/j7YC7KkDz-s/hqdefault.jpg",
    "video_id": "j7YC7KkDz-s",
    "metrics": {
-    "views": 51945
+    "views": 56305
    },
    "id": "11189a1b4004",
    "person": "wangyuquan",
    "fetched": "2026-12-26T21:46:46Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2136618679265804741",
@@ -2006,14 +2766,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 331,
-    "comments": 53,
-    "shares": 34
+    "likes": 333,
+    "comments": 55,
+    "shares": 35
    },
    "id": "bdc36d07f041",
    "person": "noahpinion",
    "fetched": "2026-12-25T21:47:57Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2136530890415337594",
@@ -2159,13 +2919,13 @@
    "thumb": "https://i.ytimg.com/vi/QHU1URoa2JQ/hqdefault.jpg",
    "video_id": "QHU1URoa2JQ",
    "metrics": {
-    "views": 128528,
-    "likes": 1066
+    "views": 136255,
+    "likes": 1113
    },
    "id": "66c0b93f1893",
    "person": "sv101",
    "fetched": "2026-12-25T21:47:57Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2136486906045030598",
@@ -2293,14 +3053,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 100,
+    "likes": 102,
     "comments": 2,
-    "shares": 0
+    "shares": 1
    },
    "id": "0d8d6a55f9af",
    "person": "notboring",
    "fetched": "2026-12-25T21:47:57Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/PeterZeihan/status/2136430554857759202",
@@ -2332,13 +3092,13 @@
    "thumb": "https://i.ytimg.com/vi/ZJI1Yjqb1P0/hqdefault.jpg",
    "video_id": "ZJI1Yjqb1P0",
    "metrics": {
-    "views": 522754,
-    "likes": 7810
+    "views": 548639,
+    "likes": 8250
    },
    "id": "31e3e5500ade",
    "person": "zeihan",
    "fetched": "2026-12-25T21:47:57Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2136348131222778158",
@@ -2485,12 +3245,12 @@
    "thumb": "https://i.ytimg.com/vi/O1lAJgVBa58/hqdefault.jpg",
    "video_id": "O1lAJgVBa58",
    "metrics": {
-    "views": 239
+    "views": 306
    },
    "id": "101317de140c",
    "person": "wangyuquan",
    "fetched": "2026-12-25T21:47:57Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/naval/status/2136294647265947691",
@@ -3187,13 +3947,13 @@
    "thumb": "https://i.ytimg.com/vi/mJm3d-VPWtY/hqdefault.jpg",
    "video_id": "mJm3d-VPWtY",
    "metrics": {
-    "views": 338683,
-    "likes": 6833
+    "views": 375777,
+    "likes": 7183
    },
    "id": "faeb04e45b3d",
    "person": "zeihan",
    "fetched": "2026-12-24T21:51:26Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=4Bt0RTGzkUY",
@@ -3207,12 +3967,12 @@
    "thumb": "https://i.ytimg.com/vi/4Bt0RTGzkUY/hqdefault.jpg",
    "video_id": "4Bt0RTGzkUY",
    "metrics": {
-    "views": 4283
+    "views": 4309
    },
    "id": "ea5bf03cdf02",
    "person": "guanqingyou",
    "fetched": "2026-12-24T21:51:26Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2136002606157955165",
@@ -3245,14 +4005,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 142,
+    "likes": 144,
     "comments": 2,
     "shares": 13
    },
    "id": "0cad91e5dad0",
    "person": "noahpinion",
    "fetched": "2026-12-24T21:51:26Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2135979368841363664",
@@ -3569,13 +4329,13 @@
    "thumb": "https://i.ytimg.com/vi/22RCfIWi4-Y/hqdefault.jpg",
    "video_id": "22RCfIWi4-Y",
    "metrics": {
-    "views": 175423,
-    "likes": 1742
+    "views": 184381,
+    "likes": 1817
    },
    "id": "ecf7aff4de7f",
    "person": "allin",
    "fetched": "2026-12-24T21:51:26Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/packyM/status/2135900374129160367",
@@ -3721,13 +4481,13 @@
    "thumb": "https://i.ytimg.com/vi/JU3QGvDjq2k/hqdefault.jpg",
    "video_id": "JU3QGvDjq2k",
    "metrics": {
-    "views": 18882,
-    "likes": 315
+    "views": 19502,
+    "likes": 325
    },
    "id": "faaee9ee486c",
    "person": "cathiewood",
    "fetched": "2026-12-23T21:51:55Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2135843518006677992",
@@ -4367,13 +5127,13 @@
    "thumb": "https://i.ytimg.com/vi/ZWs0iL9iZTY/hqdefault.jpg",
    "video_id": "ZWs0iL9iZTY",
    "metrics": {
-    "views": 513128,
-    "likes": 8295
+    "views": 518895,
+    "likes": 8358
    },
    "id": "930631b597a5",
    "person": "zeihan",
    "fetched": "2026-12-23T21:51:55Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/chamath/status/2135634530430316881",
@@ -4425,14 +5185,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 295,
+    "likes": 296,
     "comments": 63,
     "shares": 17
    },
    "id": "0594859742e2",
    "person": "noahpinion",
    "fetched": "2026-12-23T21:51:55Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/DavidSacks/status/2135566533699236190",
@@ -4617,12 +5377,12 @@
    "thumb": "https://i.ytimg.com/vi/vqK4EN_nl_E/hqdefault.jpg",
    "video_id": "vqK4EN_nl_E",
    "metrics": {
-    "views": 57650
+    "views": 60048
    },
    "id": "36c56a27433d",
    "person": "howardmarks",
    "fetched": "2026-12-24T21:51:26Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=5FVlHES49gI",
@@ -4958,13 +5718,13 @@
    "thumb": "https://i.ytimg.com/vi/ZEheHVY89Iw/hqdefault.jpg",
    "video_id": "ZEheHVY89Iw",
    "metrics": {
-    "views": 503487,
-    "likes": 4228
+    "views": 531829,
+    "likes": 4393
    },
    "id": "930b8fcf8b30",
    "person": "dwarkesh",
    "fetched": "2026-12-22T21:51:01Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.dwarkesh.com/p/sergey-levine-2",
@@ -4978,14 +5738,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 122,
-    "comments": 29,
+    "likes": 128,
+    "comments": 30,
     "shares": 11
    },
    "id": "3a7f556b6628",
    "person": "dwarkesh",
    "fetched": "2026-12-22T21:51:01Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/BillAckman/status/2135418663109038261",
@@ -5097,7 +5857,7 @@
    "id": "39ef064ef1d7",
    "person": "stratechery",
    "fetched": "2026-12-22T21:51:01Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/patrick_oshag/status/2135389909531742292",
@@ -5228,7 +5988,7 @@
    "id": "3fc94692c659",
    "person": "iltb",
    "fetched": "2026-12-22T21:51:01Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=cUnYqOlvujo",
@@ -5260,13 +6020,13 @@
    "thumb": "https://i.ytimg.com/vi/E7LQVnF1yUs/hqdefault.jpg",
    "video_id": "E7LQVnF1yUs",
    "metrics": {
-    "views": 89871,
-    "likes": 2348
+    "views": 91147,
+    "likes": 2368
    },
    "id": "6e59870db387",
    "person": "zeihan",
    "fetched": "2026-12-22T21:51:01Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2135319497057640691",
@@ -5622,12 +6382,12 @@
    "thumb": "https://i.ytimg.com/vi/BBu9gDD5bsQ/hqdefault.jpg",
    "video_id": "BBu9gDD5bsQ",
    "metrics": {
-    "views": 136402
+    "views": 200862
    },
    "id": "cfc83ad64da2",
    "person": "samaltman",
    "fetched": "2026-12-22T21:51:01Z",
-   "metrics_updated": "2026-12-23T21:51:55Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=KkXVIIwClxI",
@@ -6347,7 +7107,7 @@
    "id": "0f6cf29da91e",
    "person": "stratechery",
    "fetched": "2026-12-21T21:52:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=DyIwt3c73CE",
@@ -6360,13 +7120,13 @@
    "thumb": "https://i.ytimg.com/vi/DyIwt3c73CE/hqdefault.jpg",
    "video_id": "DyIwt3c73CE",
    "metrics": {
-    "views": 293043,
-    "likes": 6518
+    "views": 294032,
+    "likes": 6528
    },
    "id": "fd9ec53296ab",
    "person": "zeihan",
    "fetched": "2026-12-21T21:52:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2134959570132861259",
@@ -6402,7 +7162,7 @@
    "id": "3e26b669da0f",
    "person": "zhangxiaojun",
    "fetched": "2026-12-21T21:52:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2134916098726539762",
@@ -6549,14 +7309,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 692,
-    "comments": 65,
+    "likes": 697,
+    "comments": 66,
     "shares": 46
    },
    "id": "d4a1024564ff",
    "person": "noahpinion",
    "fetched": "2026-12-21T21:52:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=FWB8gH-dvYc",
@@ -6725,7 +7485,7 @@
    "id": "79e39ac4ec78",
    "person": "sv101",
    "fetched": "2026-12-21T21:52:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/RayDalio/status/2134782350797996315",
@@ -6909,13 +7669,13 @@
    "thumb": "https://i.ytimg.com/vi/Ghu6Od2nCuA/hqdefault.jpg",
    "video_id": "Ghu6Od2nCuA",
    "metrics": {
-    "views": 1510836,
-    "likes": 15538
+    "views": 1584848,
+    "likes": 16222
    },
    "id": "b9e429e4d9c9",
    "person": "lexfridman",
    "fetched": "2026-12-20T21:57:43Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2134758843783524857",
@@ -8335,12 +9095,12 @@
    "thumb": "https://i.ytimg.com/vi/B1IqqyGrIp4/hqdefault.jpg",
    "video_id": "B1IqqyGrIp4",
    "metrics": {
-    "views": 101296
+    "views": 103331
    },
    "id": "5c03474976a3",
    "person": "wangyuquan",
    "fetched": "2026-12-19T21:44:23Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2134152241925992639",
@@ -8621,13 +9381,13 @@
    "thumb": "https://i.ytimg.com/vi/5MY_uE3aTmk/hqdefault.jpg",
    "video_id": "5MY_uE3aTmk",
    "metrics": {
-    "views": 727684,
-    "likes": 9437
+    "views": 735291,
+    "likes": 9466
    },
    "id": "dd1dcdfd9e06",
    "person": "allin",
    "fetched": "2026-12-19T21:44:23Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/bgurley/status/2134088490228777315",
@@ -8723,6 +9483,25 @@
    "person": "notboring",
    "fetched": "2026-12-19T21:44:23Z",
    "metrics_updated": "2026-12-19T21:44:23Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=mhp1VH--pfc",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "Fully Invested But With Caution: The Oaktree Formula | Howard Marks | Investment | Stock Market",
+   "author": "fud",
+   "published": "2026-12-18T21:54:00Z",
+   "published_approx": true,
+   "original": "Should you be playing offense or defense with your money right now? Howard Marks says it's the most important investing ...",
+   "thumb": "https://i.ytimg.com/vi/mhp1VH--pfc/hqdefault.jpg",
+   "video_id": "mhp1VH--pfc",
+   "metrics": {
+    "views": 21584
+   },
+   "id": "34dde6cad0a2",
+   "person": "howardmarks",
+   "fetched": "2026-12-29T21:53:29Z",
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=K5S4Zxzpe-8",
@@ -8910,7 +9689,7 @@
    "id": "270dfadaef7e",
    "person": "stratechery",
    "fetched": "2026-12-18T21:48:46Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2133975489132085376",
@@ -9349,7 +10128,7 @@
    "id": "d383302b05fa",
    "person": "notboring",
    "fetched": "2026-12-18T21:48:46Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/PeterZeihan/status/2133893841308488090",
@@ -9385,7 +10164,7 @@
    "id": "db16c61b3ff7",
    "person": "stratechery",
    "fetched": "2026-12-18T21:48:46Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=DohWO-cL5Ks",
@@ -9398,13 +10177,13 @@
    "thumb": "https://i.ytimg.com/vi/DohWO-cL5Ks/hqdefault.jpg",
    "video_id": "DohWO-cL5Ks",
    "metrics": {
-    "views": 158187,
-    "likes": 3439
+    "views": 158490,
+    "likes": 3443
    },
    "id": "e7fd09bfc081",
    "person": "zeihan",
    "fetched": "2026-12-18T21:48:46Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://podcast.latepost.com/193",
@@ -9421,7 +10200,7 @@
    "id": "87af9067c7c2",
    "person": "latepost",
    "fetched": "2026-12-18T21:48:46Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2133804453341868472",
@@ -10289,13 +11068,13 @@
    "thumb": "https://i.ytimg.com/vi/AF6tK8dZGUM/hqdefault.jpg",
    "video_id": "AF6tK8dZGUM",
    "metrics": {
-    "views": 27067,
+    "views": 27319,
     "likes": 386
    },
    "id": "7d445e4a42f9",
    "person": "cathiewood",
    "fetched": "2026-12-17T21:50:56Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/chamath/status/2133567182722490424",
@@ -10350,7 +11129,7 @@
    "id": "615023cd9bcd",
    "person": "stratechery",
    "fetched": "2026-12-17T21:50:56Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=Mr7w9jPBQSo",
@@ -10363,13 +11142,13 @@
    "thumb": "https://i.ytimg.com/vi/Mr7w9jPBQSo/hqdefault.jpg",
    "video_id": "Mr7w9jPBQSo",
    "metrics": {
-    "views": 15279,
+    "views": 15346,
     "likes": 180
    },
    "id": "ebc8c762a092",
    "person": "zeihan",
    "fetched": "2026-12-17T21:50:56Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2133467204968669661",
@@ -10631,13 +11410,13 @@
    "thumb": "https://i.ytimg.com/vi/x76YDSGtDhk/hqdefault.jpg",
    "video_id": "x76YDSGtDhk",
    "metrics": {
-    "views": 12177,
-    "likes": 168
+    "views": 12318,
+    "likes": 170
    },
    "id": "8505b28823bc",
    "person": "cathiewood",
    "fetched": "2026-12-16T21:52:48Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/BillAckman/status/2133304419655819456",
@@ -10992,13 +11771,13 @@
    "thumb": "https://i.ytimg.com/vi/cvQpGNXe4kw/hqdefault.jpg",
    "video_id": "cvQpGNXe4kw",
    "metrics": {
-    "views": 397657,
-    "likes": 4144
+    "views": 402118,
+    "likes": 4176
    },
    "id": "129d3f4b5dab",
    "person": "allin",
    "fetched": "2026-12-16T21:52:48Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/theallinpod/status/2133245774284697638",
@@ -11182,13 +11961,13 @@
    "thumb": "https://i.ytimg.com/vi/q1nro25M6wI/hqdefault.jpg",
    "video_id": "q1nro25M6wI",
    "metrics": {
-    "views": 162788,
-    "likes": 1133
+    "views": 164876,
+    "likes": 1141
    },
    "id": "3d227045fa23",
    "person": "sv101",
    "fetched": "2026-12-16T15:50:13Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/AcquiredFM/status/2133222522590286262",
@@ -11281,7 +12060,7 @@
    "id": "28aba226c706",
    "person": "stratechery",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ZdT_Bg9SqBk",
@@ -11294,13 +12073,13 @@
    "thumb": "https://i.ytimg.com/vi/ZdT_Bg9SqBk/hqdefault.jpg",
    "video_id": "ZdT_Bg9SqBk",
    "metrics": {
-    "views": 236125,
-    "likes": 4210
+    "views": 236690,
+    "likes": 4214
    },
    "id": "1e1044c0f813",
    "person": "zeihan",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2133139671651864708",
@@ -11887,7 +12666,7 @@
    "id": "0c6313d817f4",
    "person": "iltb",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/PeterZeihan/status/2132806679511056794",
@@ -11936,13 +12715,13 @@
    "thumb": "https://i.ytimg.com/vi/0J6QGjVvklc/hqdefault.jpg",
    "video_id": "0J6QGjVvklc",
    "metrics": {
-    "views": 130407,
-    "likes": 2591
+    "views": 130553,
+    "likes": 2593
    },
    "id": "42d8376d6259",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
@@ -12147,13 +12926,13 @@
    "thumb": "https://i.ytimg.com/vi/ZrRArL1cVE0/hqdefault.jpg",
    "video_id": "ZrRArL1cVE0",
    "metrics": {
-    "views": 658461,
-    "likes": 10284
+    "views": 659400,
+    "likes": 10291
    },
    "id": "3ecaabac52a7",
    "person": "zeihan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/hmarksofficial/status/2132570982665818227",
@@ -12414,12 +13193,12 @@
    "thumb": "https://i.ytimg.com/vi/DDNt5vKpK9Y/hqdefault.jpg",
    "video_id": "DDNt5vKpK9Y",
    "metrics": {
-    "views": 360469
+    "views": 367127
    },
    "id": "51b075ee0239",
    "person": "ackman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/PeterZeihan/status/2132444288793411944",
@@ -12685,7 +13464,7 @@
    "id": "4c214223d93b",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese",
@@ -12761,7 +13540,7 @@
    "id": "8ae9da1f3f5a",
    "person": "42zhangjing",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/theallinpod/status/2131635011602247902",
@@ -12870,12 +13649,12 @@
    "thumb": "https://i.ytimg.com/vi/FLDzqZ5DNJY/hqdefault.jpg",
    "video_id": "FLDzqZ5DNJY",
    "metrics": {
-    "views": 66608
+    "views": 72850
    },
    "id": "f12418144d77",
    "person": "naval",
    "fetched": "2026-12-24T21:51:26Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=7mzr3xWZRQs",
@@ -13046,7 +13825,7 @@
    "id": "184cff5a9a7e",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
@@ -13118,7 +13897,7 @@
    "id": "ac22593b86fc",
    "person": "zhangxiaojun",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/roundup-92-china-india-and-more",
@@ -13175,7 +13954,7 @@
    "id": "d7d9b5efc8f0",
    "person": "iltb",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
@@ -13263,12 +14042,12 @@
    "thumb": "https://i.ytimg.com/vi/zHXo0s5ljc4/hqdefault.jpg",
    "video_id": "zHXo0s5ljc4",
    "metrics": {
-    "views": 66168
+    "views": 68318
    },
    "id": "048bc508af79",
    "person": "balaji",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-27T21:46:06Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=4bjpNytN6Tc",
@@ -13339,12 +14118,12 @@
    "thumb": "https://i.ytimg.com/vi/2e2T9os6Cl8/hqdefault.jpg",
    "video_id": "2e2T9os6Cl8",
    "metrics": {
-    "views": 261
+    "views": 274
    },
    "id": "ee1ff93599b5",
    "person": "fupeng",
    "fetched": "2026-12-16T01:42:49Z",
-   "metrics_updated": "2026-12-27T21:46:06Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/america-needs-safe-subways",
@@ -13378,13 +14157,13 @@
    "thumb": "https://i.ytimg.com/vi/CzFFCSy1aro/hqdefault.jpg",
    "video_id": "CzFFCSy1aro",
    "metrics": {
-    "views": 68721,
+    "views": 68856,
     "likes": 338
    },
    "id": "b37a92899aa5",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=0th1zYPzZ74",
@@ -13417,12 +14196,12 @@
    "thumb": "https://i.ytimg.com/vi/-5jIgaF5-rw/hqdefault.jpg",
    "video_id": "-5jIgaF5-rw",
    "metrics": {
-    "views": 160588
+    "views": 162480
    },
    "id": "84087b52a2d1",
    "person": "howardmarks",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.notboring.co/p/the-shape-of-cars-to-come",
@@ -13443,7 +14222,7 @@
    "id": "60933fef51c8",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=yOIcPAn4iF0",
@@ -13479,7 +14258,7 @@
    "id": "6fb46d08b451",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=JtqP8AufO64",
@@ -13493,12 +14272,12 @@
    "thumb": "https://i.ytimg.com/vi/JtqP8AufO64/hqdefault.jpg",
    "video_id": "JtqP8AufO64",
    "metrics": {
-    "views": 4546204
+    "views": 4590633
    },
    "id": "72e8d2ba4f62",
    "person": "elonmusk",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=jlxQlZbDxGE",
@@ -13530,13 +14309,13 @@
    "thumb": "https://i.ytimg.com/vi/1F9aMrQKhA0/hqdefault.jpg",
    "video_id": "1F9aMrQKhA0",
    "metrics": {
-    "views": 53748,
-    "likes": 370
+    "views": 55250,
+    "likes": 377
    },
    "id": "814b55a9dd07",
    "person": "acquired",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/friedberg/status/2129782147296981228",
@@ -13572,7 +14351,7 @@
    "id": "e08d45c80366",
    "person": "acquired",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=397MglPy5yw",
@@ -13683,12 +14462,12 @@
    "thumb": "https://i.ytimg.com/vi/fTAlWHI45oU/hqdefault.jpg",
    "video_id": "fTAlWHI45oU",
    "metrics": {
-    "views": 64720
+    "views": 65118
    },
    "id": "205d4f5ed460",
    "person": "balaji",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-27T21:46:06Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=6qamBMfMLTA",
@@ -13759,12 +14538,12 @@
    "thumb": "https://i.ytimg.com/vi/FooIE_R_SHg/hqdefault.jpg",
    "video_id": "FooIE_R_SHg",
    "metrics": {
-    "views": 352675
+    "views": 354557
    },
    "id": "81145d88cd42",
    "person": "balaji",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
@@ -13785,7 +14564,7 @@
    "id": "82546d3f9ad1",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=y2IXZ1wqoPA",
@@ -13838,13 +14617,13 @@
    "thumb": "https://i.ytimg.com/vi/M9jLT8Q0dXM/hqdefault.jpg",
    "video_id": "M9jLT8Q0dXM",
    "metrics": {
-    "views": 93297,
+    "views": 93494,
     "likes": 269
    },
    "id": "0ee4aa11a364",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=p_HCDzpxzUI",
@@ -13918,7 +14697,7 @@
    "id": "2823125fd5d4",
    "person": "iltb",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=tra9r3Wsqzc",
@@ -13950,13 +14729,13 @@
    "thumb": "https://i.ytimg.com/vi/YRm4UuK-_tY/hqdefault.jpg",
    "video_id": "YRm4UuK-_tY",
    "metrics": {
-    "views": 30242,
-    "likes": 196
+    "views": 30375,
+    "likes": 197
    },
    "id": "620535ce2d9b",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://podcast.latepost.com/192",
@@ -13973,7 +14752,7 @@
    "id": "dbd3d73b8daf",
    "person": "latepost",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
@@ -13987,14 +14766,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 468,
+    "likes": 472,
     "comments": 110,
     "shares": 78
    },
    "id": "de23576704ff",
    "person": "dwarkesh",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/balajis/status/2128168902454919501",
@@ -14084,12 +14863,12 @@
    "thumb": "https://i.ytimg.com/vi/roIJnJxpKFc/hqdefault.jpg",
    "video_id": "roIJnJxpKFc",
    "metrics": {
-    "views": 4241
+    "views": 4346
    },
    "id": "47bcddabeaf0",
    "person": "liurun",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=oeSZJT2WISo",
@@ -14103,12 +14882,12 @@
    "thumb": "https://i.ytimg.com/vi/oeSZJT2WISo/hqdefault.jpg",
    "video_id": "oeSZJT2WISo",
    "metrics": {
-    "views": 168238
+    "views": 178810
    },
    "id": "0918ba9b85ee",
    "person": "ackman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=-c2zvob2TN0",
@@ -14122,12 +14901,12 @@
    "thumb": "https://i.ytimg.com/vi/-c2zvob2TN0/hqdefault.jpg",
    "video_id": "-c2zvob2TN0",
    "metrics": {
-    "views": 2822575
+    "views": 2852962
    },
    "id": "34ac9e1a0e24",
    "person": "elonmusk",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.notboring.co/p/my-essay-on-michael-levin-in-life",
@@ -14203,7 +14982,7 @@
    "id": "d9755726b2f7",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/lexfridman/status/2127898763914076406",
@@ -14254,13 +15033,13 @@
    "thumb": "https://i.ytimg.com/vi/69lmLakvDdE/hqdefault.jpg",
    "video_id": "69lmLakvDdE",
    "metrics": {
-    "views": 1485819,
-    "likes": 11940
+    "views": 1501186,
+    "likes": 12019
    },
    "id": "77b0cd1f7b0c",
    "person": "lexfridman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=wSgAQdWnWsw",
@@ -14311,13 +15090,13 @@
    "thumb": "https://i.ytimg.com/vi/rXnfPGhvcy4/hqdefault.jpg",
    "video_id": "rXnfPGhvcy4",
    "metrics": {
-    "views": 525,
+    "views": 538,
     "likes": 2
    },
    "id": "71ba4eeb4bcd",
    "person": "wangyuquan",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-27T21:46:06Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://podcasts.apple.com/cn/podcast/159-%E5%AF%B9%E6%95%B0%E5%AD%A6%E5%AE%B6%E9%82%93%E7%85%9C%E7%9A%843%E5%B0%8F%E6%97%B6%E8%AE%BF%E8%B0%88-%E4%BD%A0%E4%BC%9A%E6%98%AF%E6%9C%80%E5%90%8E%E7%9A%84-%E7%BA%AF%E4%BA%BA%E7%B1%BB-%E8%8F%B2%E5%B0%94%E5%85%B9%E5%A5%96%E5%BE%97%E4%B8%BB%E5%90%97-%E6%88%91%E6%83%B3%E6%81%90%E6%80%95%E6%98%AF%E7%9A%84/id1634356920?i=1000804751542&uo=4",
@@ -14334,7 +15113,7 @@
    "id": "0c3e72e31dc2",
    "person": "zhangxiaojun",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ptwS_o3JcRg",
@@ -14347,13 +15126,13 @@
    "thumb": "https://i.ytimg.com/vi/ptwS_o3JcRg/hqdefault.jpg",
    "video_id": "ptwS_o3JcRg",
    "metrics": {
-    "views": 78128,
-    "likes": 507
+    "views": 78237,
+    "likes": 509
    },
    "id": "f25570462b28",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://sv101.fireside.fm/276",
@@ -14370,7 +15149,7 @@
    "id": "708e3c1fc12e",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://podcast.latepost.com/191",
@@ -14387,7 +15166,7 @@
    "id": "31622618f132",
    "person": "latepost",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/benthompson/status/2126809567665561909",
@@ -14438,13 +15217,13 @@
    "thumb": "https://i.ytimg.com/vi/1Ogy04Rv7Wg/hqdefault.jpg",
    "video_id": "1Ogy04Rv7Wg",
    "metrics": {
-    "views": 68491,
+    "views": 68657,
     "likes": 441
    },
    "id": "c43981ff6ef9",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://podcasts.apple.com/cn/podcast/%E4%BD%9B%E7%BB%8F%E5%80%92%E7%9D%80%E8%AF%BB-%E9%81%8D%E5%9C%B0%E6%98%AF%E9%9C%80%E6%B1%82-%E5%AF%B9%E8%B0%88-raphael-ai-%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%88%98%E5%B0%8F%E6%8E%92/id1700299886?i=1000804555596&uo=4",
@@ -14461,7 +15240,7 @@
    "id": "899d891e2168",
    "person": "42zhangjing",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
@@ -14475,14 +15254,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 207,
+    "likes": 210,
     "comments": 45,
     "shares": 17
    },
    "id": "ee98a806290f",
    "person": "dwarkesh",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-221",
@@ -14520,7 +15299,7 @@
    "id": "cfc69e956e44",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://x.com/karpathy/status/2125779541952246039",
@@ -14572,12 +15351,12 @@
    "thumb": "https://i.ytimg.com/vi/zWeT91uH7LI/hqdefault.jpg",
    "video_id": "zWeT91uH7LI",
    "metrics": {
-    "views": 849703
+    "views": 852885
    },
    "id": "413d0a08fe04",
    "person": "elonmusk",
    "fetched": "2026-12-16T21:52:48Z",
-   "metrics_updated": "2026-12-27T21:46:06Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=TYo20zW3MCo",
@@ -14648,12 +15427,12 @@
    "thumb": "https://i.ytimg.com/vi/X5FuYnLtB6k/hqdefault.jpg",
    "video_id": "X5FuYnLtB6k",
    "metrics": {
-    "views": 126290
+    "views": 126676
    },
    "id": "f94c68f82649",
    "person": "raydalio",
    "fetched": "2026-12-16T01:42:49Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=A0_96AM9_xM",
@@ -14705,12 +15484,12 @@
    "thumb": "https://i.ytimg.com/vi/7WWndQdjG90/hqdefault.jpg",
    "video_id": "7WWndQdjG90",
    "metrics": {
-    "views": 45801
+    "views": 45875
    },
    "id": "081b56f8d315",
    "person": "andreessen",
    "fetched": "2026-12-24T21:51:26Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=5VId1hm6vFc",
@@ -14761,13 +15540,13 @@
    "thumb": "https://i.ytimg.com/vi/v1X9Fqs5a14/hqdefault.jpg",
    "video_id": "v1X9Fqs5a14",
    "metrics": {
-    "views": 470850,
-    "likes": 3301
+    "views": 471893,
+    "likes": 3311
    },
    "id": "929bcf1b47ab",
    "person": "lexfridman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ql1o4IVyElU",
@@ -14800,12 +15579,12 @@
    "thumb": "https://i.ytimg.com/vi/0HMwR5raGew/hqdefault.jpg",
    "video_id": "0HMwR5raGew",
    "metrics": {
-    "views": 5748
+    "views": 5751
    },
    "id": "8708b0945786",
    "person": "danbin",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=wZ6MKdfyO54",
@@ -14819,12 +15598,12 @@
    "thumb": "https://i.ytimg.com/vi/wZ6MKdfyO54/hqdefault.jpg",
    "video_id": "wZ6MKdfyO54",
    "metrics": {
-    "views": 14933
+    "views": 14938
    },
    "id": "2596247958d6",
    "person": "guanqingyou",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=UzAz4gBwKRM",
@@ -14838,12 +15617,12 @@
    "thumb": "https://i.ytimg.com/vi/UzAz4gBwKRM/hqdefault.jpg",
    "video_id": "UzAz4gBwKRM",
    "metrics": {
-    "views": 9868
+    "views": 9880
    },
    "id": "695fd4a7081c",
    "person": "guanqingyou",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=-9XQMHhpypc",
@@ -14857,12 +15636,12 @@
    "thumb": "https://i.ytimg.com/vi/-9XQMHhpypc/hqdefault.jpg",
    "video_id": "-9XQMHhpypc",
    "metrics": {
-    "views": 159122
+    "views": 159421
    },
    "id": "06d4eb8b46b9",
    "person": "andreessen",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=iMsUcCYNKqY",
@@ -14933,12 +15712,12 @@
    "thumb": "https://i.ytimg.com/vi/u0orXp4i5ng/hqdefault.jpg",
    "video_id": "u0orXp4i5ng",
    "metrics": {
-    "views": 84514
+    "views": 85211
    },
    "id": "6e646c313025",
    "person": "lilu",
    "fetched": "2026-12-26T21:46:46Z",
-   "metrics_updated": "2026-12-27T21:46:06Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=2l1IeyEamWs",
@@ -14971,12 +15750,12 @@
    "thumb": "https://i.ytimg.com/vi/m0i8KrXzsYs/hqdefault.jpg",
    "video_id": "m0i8KrXzsYs",
    "metrics": {
-    "views": 1653
+    "views": 1662
    },
    "id": "d4cba0e3d11c",
    "person": "gaoshanwen",
    "fetched": "2026-12-27T21:46:06Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2026-12-29T21:53:29Z"
   }
  ]
 }
