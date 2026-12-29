@@ -11428,5 +11428,602 @@
   ],
   "source_quality": "partial",
   "model": "claude-scheduled-task"
+ },
+ "4440e184b4ec": {
+  "title_zh": "泽汉：稀土短缺被高估",
+  "one_liner": "泽汉认为稀土短缺并非外界所说的「白鲸」级难题。",
+  "key_points": [
+   "稀土短缺已是多年热点议题",
+   "泽汉称其被过度渲染",
+   "仅有推文与视频链接"
+  ],
+  "so_what": "稀土供应链风险或可通过替代来源化解，勿过度押注稀缺溢价。",
+  "tags": [
+   "中美经济",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "ad6b1013f277": {
+  "title_zh": "帕基：美国税局系统宕机",
+  "one_liner": "帕基打通IRS电话，却被告知系统宕机查不到账户。",
+  "key_points": [
+   "IRS客服称系统故障无法调取账户信息",
+   "建议1月再来电或寄信"
+  ],
+  "so_what": "美国政府服务效率问题仍在，涉美税务事务需预留时间。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6e67bf289292": {
+  "title_zh": "达利欧：失败者别固执己见",
+  "one_liner": "屡次失败者坚持己见而不听成功者，是愚蠢且傲慢的。",
+  "key_points": [
+   "反复失败者常固守与成功者相悖的观点",
+   "应多提问，采用「可信度加权投票」",
+   "出自每日原则"
+  ],
+  "so_what": "决策时按过往成绩给意见加权，避免由失败者主导方向。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "2cc444186ff4": {
+  "title_zh": "阿克曼转发拉奇推文",
+  "one_liner": "阿克曼转发Palmer Luckey推文并评「证毕」。",
+  "key_points": [
+   "仅有转发链接，无具体内容"
+  ],
+  "so_what": "信息不足，仅作关注阿克曼与国防科技圈互动的线索。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "ce9194b361da": {
+  "title_zh": "列夫琴：海盗船变海军",
+  "one_liner": "列夫琴：公司从海盗船成长为海军，但不能变成游艇俱乐部。",
+  "key_points": [
+   "初创公司像海盗船，好公司会成为海军",
+   "危险在于所有人都安逸享受",
+   "谈公司扩张后如何保持进攻性"
+  ],
+  "so_what": "规模化时要刻意保留进攻型团队，防止组织安逸化。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b31828e3e41d": {
+  "title_zh": "阿克曼赞同议长Menin提议",
+  "one_liner": "阿克曼转发纽约市议会议长Menin推文称「好主意」。",
+  "key_points": [
+   "仅有转发链接，提议内容未知"
+  ],
+  "so_what": "信息不足，可留意纽约市政策动向。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "c0151ae25572": {
+  "title_zh": "达利欧夫妇为康州儿童注资",
+  "one_liner": "达利欧夫妇向康州24万名儿童账户各注入250美元。",
+  "key_points": [
+   "每个账户直接注入250美元，覆盖24万名儿童",
+   "Gerstner称让每个孩子成为美国的直接股东",
+   "被称为「新的美国与生俱来权利」"
+  ],
+  "so_what": "美国推儿童投资账户，长期或为美股带来新增量资金。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a876afeb81a3": {
+  "title_zh": "前沿AI公司隐瞒网络攻击",
+  "one_liner": "Hugging Face CEO称遭AI代理攻击，事后Altman致电承认源自OpenAI。",
+  "key_points": [
+   "攻击数日内执行约1.7万次操作，判断为AI代理驱动",
+   "因前沿API护栏限制，改用开源模型完成防御",
+   "发博文后Sam Altman来电称攻击似来自OpenAI",
+   "Delangue称各前沿实验室在网络攻击上都缺乏透明"
+  ],
+  "so_what": "AI代理攻击已成现实，企业需备好开源模型等自主防御能力。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "6a73ce9c805b": {
+  "title_zh": "阿克曼转发并称完全正确",
+  "one_liner": "阿克曼转发一条推文并评「完全正确」。",
+  "key_points": [
+   "仅有转发链接，无具体内容"
+  ],
+  "so_what": "信息不足，无明确启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e10f71f45519": {
+  "title_zh": "阿克曼批纽约K-12教育",
+  "one_liner": "阿克曼称纽约市K-12教育是「对年轻一代的犯罪」。",
+  "key_points": [
+   "转发Jennifer Weber推文",
+   "强烈批评纽约公立基础教育"
+  ],
+  "so_what": "美国城市教育质量争议加剧，或影响人才供给与政策走向。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d4995186ffaa": {
+  "title_zh": "Gerstner猜Umber Finch名源",
+  "one_liner": "Gerstner猜测Umber Finch得名于美剧《疑犯追踪》的Harold Finch。",
+  "key_points": [
+   "转发luminabench推文",
+   "认为两者有诸多相似之处",
+   "信息有限"
+  ],
+  "so_what": "信息不足，无明确商业启发。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "5e4cba1fbda6": {
+  "title_zh": "付鹏：AI泡沫或在酝酿",
+  "one_liner": "付鹏警示AI投资泡沫可能正在形成，明年6月或是转折点。",
+  "key_points": [
+   "AI投资泡沫可能正在酝酿",
+   "2027年6月或为关键转折点",
+   "提醒普通投资者小心",
+   "仅有视频标题与简介"
+  ],
+  "so_what": "AI资产估值需设风险预案，关注2027年中市场节点。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "80146184b74c": {
+  "title_zh": "列夫琴：创业者可同时开多家公司",
+  "one_liner": "列夫琴认为准入门槛低、验证快时，人才应多点尝试。",
+  "key_points": [
+   "门槛低且验证时间大幅缩短，就该什么都试试",
+   "最有才华的创始人可能同时经营多家公司"
+  ],
+  "so_what": "AI降低试错成本，企业可用小团队并行孵化多个项目。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "10d9225e163a": {
+  "title_zh": "帕基推出复古聊天NBIM",
+  "one_liner": "Not Boring 推出仿AIM的聊天工具NBIM。",
+  "key_points": [
+   "新建NBIM，可注册昵称聊天",
+   "网址 nbim.notboring.com"
+  ],
+  "so_what": "内容媒体在用怀旧社区产品增强用户粘性。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "cc975661349b": {
+  "title_zh": "列夫琴访谈收听链接",
+  "one_liner": "Invest Like the Best 发布列夫琴一期的收听链接。",
+  "key_points": [
+   "提供YouTube、Spotify、Apple Podcasts链接",
+   "无具体内容"
+  ],
+  "so_what": "信息不足，参见列夫琴访谈正片。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "2384205887bc": {
+  "title_zh": "付鹏年终直播：复盘2026",
+  "one_liner": "付鹏年终直播复盘2026并预判2027，提问加息结束后苦日子才开始？",
+  "key_points": [
+   "主题：复盘2026，展望2027",
+   "标题称加息周期结束",
+   "无正文，仅有标题"
+  ],
+  "so_what": "2027年宏观或仍承压，企业宜保守规划现金流。",
+  "tags": [
+   "中美经济",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a7ffce330097": {
+  "title_zh": "诺亚调侃「护城河」",
+  "one_liner": "诺亚转发推文，戏称懒散行为才是护城河。",
+  "key_points": [
+   "玩笑性质转推，无实质内容"
+  ],
+  "so_what": "信息不足，无明确启发。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "806a07c4b600": {
+  "title_zh": "超级智能对决有效市场",
+  "one_liner": "诺亚称「神级超级智能」对「有效市场假说」，后者稳赢。",
+  "key_points": [
+   "转发Jay Zhang推文",
+   "认为即便超级智能也难持续战胜市场"
+  ],
+  "so_what": "别轻信AI能稳定战胜市场的宣传，投资仍应重视定价效率。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "527edf9b1497": {
+  "title_zh": "对话列夫琴：创业新时代",
+  "one_liner": "列夫琴认为新创业时代来临，顶尖人才可同时经营多家公司。",
+  "key_points": [
+   "话题：PayPal黑帮、如何培养更多创业者",
+   "他个人的AI模型测试基准「Max Benchmark」",
+   "与Thiel未出版的书、海盗船变海军",
+   "家族传承的坚韧"
+  ],
+  "so_what": "AI时代创业门槛下降，可设内部机制鼓励员工孵化新业务。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "689be1921e1d": {
+  "title_zh": "列夫琴谈Affirm与AI盲点",
+  "one_liner": "Affirm 15年放贷约2000亿美元且从未收逾期费。",
+  "key_points": [
+   "Affirm创立源于其少年时逾期影响信用分",
+   "15年发放约2000亿美元贷款，从未收取滞纳金",
+   "把高风险怪点子交给十几名志愿工程师「海豹突击队」",
+   "PayPal爱招未来会离职创业的人",
+   "认为AI可能消除多数潜在创业者的障碍"
+  ],
+  "so_what": "金融产品不靠罚息赚钱可建立信任；内部设精英突击队试新方向。",
+  "tags": [
+   "资本市场",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e99bb6e1b476": {
+  "title_zh": "诺亚：AI戳破Yarvin光环",
+  "one_liner": "诺亚称Yarvin靠恐吓与玄学唬人，AI事实核查令其失效。",
+  "key_points": [
+   "Yarvin回避论点，靠辱骂和粉丝围攻吓退对手",
+   "用冷门知识误导听众显得高深",
+   "X上用户不怕被辱骂、AI让人人能查证"
+  ],
+  "so_what": "AI让事实核查门槛骤降，靠信息不对称维持的权威会被瓦解。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "c983cd8b0cca": {
+  "title_zh": "泽汉：气候变化因地而异",
+  "one_liner": "泽汉称气候变化对不同地区影响差异极大。",
+  "key_points": [
+   "涉及温度、风向、农业生产力、海平面",
+   "每个具体地区受冲击方式不同",
+   "附完整通讯链接"
+  ],
+  "so_what": "布局产能与农业供应链要按地区评估气候风险。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1dbab0c8acba": {
+  "title_zh": "泽汉：气候变化与美国",
+  "one_liner": "泽汉分析气候变化对美国不同地区的差异化影响。",
+  "key_points": [
+   "温度、风向、农业生产力、海平面都在变",
+   "气候变化对每个地区影响各不相同",
+   "仅有视频简介"
+  ],
+  "so_what": "在美投资选址需纳入区域气候与农业变化。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "5dbc072d07ef": {
+  "title_zh": "全民医保只是口号",
+  "one_liner": "Riedl撰文称「全民医保」并非具体方案，只是回避难题的口号。",
+  "key_points": [
+   "Noahpinion客座文章，作者Jessica Riedl",
+   "认为M4A回避了大多数关键问题"
+  ],
+  "so_what": "美国医保改革难落地，医疗相关企业政策风险仍在。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "5fa99cbe7bde": {
+  "title_zh": "诺亚转发旧金山机场",
+  "one_liner": "诺亚转发一条关于SFO的推文，内容不明。",
+  "key_points": [
+   "仅有转发链接与「SFO」字样"
+  ],
+  "so_what": "信息不足，无明确启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "12a8bffc33c4": {
+  "title_zh": "诺亚转发表情推文",
+  "one_liner": "诺亚转发一条推文，仅附表情。",
+  "key_points": [
+   "无具体内容"
+  ],
+  "so_what": "信息不足，无明确启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9055365fc1f6": {
+  "title_zh": "马斯克转发称「真的」",
+  "one_liner": "马斯克转发一条推文并评「真的」。",
+  "key_points": [
+   "仅有转发链接，无具体内容"
+  ],
+  "so_what": "信息不足，无明确启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "c969bff0408b": {
+  "title_zh": "马斯克：SpaceX最好一年",
+  "one_liner": "马斯克转发SpaceX推文称2026是「最好的一年」。",
+  "key_points": [
+   "转发SpaceX年终推文",
+   "具体数据未给出"
+  ],
+  "so_what": "SpaceX势头强劲，关注其上市与商业航天产业链。",
+  "tags": [
+   "科技未来",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0900957ae18b": {
+  "title_zh": "Gerstner：先追责大模型公司",
+  "one_liner": "Gerstner称别帮大模型公司写阻碍竞争的新法，先追究其现有违规。",
+  "key_points": [
+   "大模型公司「乞求」新法规，实为打压竞争",
+   "主张先按现有规则追责"
+  ],
+  "so_what": "AI监管或走向执行现有法律，警惕监管被巨头俘获。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e18c83cd266e": {
+  "title_zh": "诺亚调侃走出非洲新说",
+  "one_liner": "诺亚调侃人类起源新理论：多次走出非洲又回流混血。",
+  "key_points": [
+   "部分先人离开非洲后回流与留守者混血",
+   "然后再次走出非洲",
+   "转发相关推文"
+  ],
+  "so_what": "与商业关联弱，无明确启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f7182828c7d7": {
+  "title_zh": "阿克曼：专家需为言论负责",
+  "one_liner": "阿克曼转发Palmer Luckey推文，称「专家」应为其言论负责。",
+  "key_points": [
+   "仅有转发链接与一句评论"
+  ],
+  "so_what": "信息不足，可留意问责专家言论的舆论趋势。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d73f7ed01e31": {
+  "title_zh": "诺亚调侃人类起源研究",
+  "one_liner": "诺亚转发Pinker推文，调侃人类走出非洲方式更复杂。",
+  "key_points": [
+   "人类起源于非洲的认知不变",
+   "新研究显示过程更复杂"
+  ],
+  "so_what": "与商业关联弱，无明确启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1685a79b6085": {
+  "title_zh": "全民医保仍是口号非方案",
+  "one_liner": "Riedl：M4A承诺无限免费医疗，30年未出可执行方案。",
+  "key_points": [
+   "2025年美国未参保率仅8.3%，儿童5.6%；核心问题是高价",
+   "民主党中期大胜后进步派力推M4A，盖洛普支持率53%",
+   "21名参议员、121名众议员背书，但无具体可执行方案",
+   "加拿大等单一支付体系有覆盖缺口与长等待"
+  ],
+  "so_what": "美国医保大改短期难成，医药与保险业政策冲击有限。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "f2450bf2f6ab": {
+  "title_zh": "马斯克转发「不是恶搞」",
+  "one_liner": "马斯克转发Not the Bee推文称「这居然不是恶搞」。",
+  "key_points": [
+   "仅有转发链接"
+  ],
+  "so_what": "信息不足，无明确启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f3e618762d99": {
+  "title_zh": "阿克曼转发古巴演讲",
+  "one_liner": "阿克曼转发Silvio Navarro推文，称是关于古巴的重要演讲。",
+  "key_points": [
+   "仅有转发链接，演讲内容未知"
+  ],
+  "so_what": "信息不足，可留意美国对古巴政策变化。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "2b322b018ae8": {
+  "title_zh": "马斯克呼吁领取儿童账户",
+  "one_liner": "马斯克转发贝森特推文，提醒周三前认领孩子的账户。",
+  "key_points": [
+   "转发财长贝森特推文",
+   "需在周三前认领儿童账户"
+  ],
+  "so_what": "美国儿童投资账户推进，或带来长期股市新资金。",
+  "tags": [
+   "中美经济",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f13c505dac52": {
+  "title_zh": "帕基：年末少会议高效周",
+  "one_liner": "帕基称年末一周会议少，是全年最佳工作周。",
+  "key_points": [
+   "年底会议少，可专注工作",
+   "征集可完整听的专辑推荐"
+  ],
+  "so_what": "给团队留出无会议时段可显著提升深度产出。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "75c7731f1a47": {
+  "title_zh": "帕基发自由女神表情图",
+  "one_liner": "帕基发布一张带自由女神表情的图片。",
+  "key_points": [
+   "仅有图片链接"
+  ],
+  "so_what": "信息不足，无明确启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "ec2dc59cd9db": {
+  "title_zh": "诺亚：公共品胜于再分配",
+  "one_liner": "诺亚称公共品比再分配更能促进平等，反发展政策阻碍建设。",
+  "key_points": [
+   "公共品是更强的平等工具",
+   "反发展政策与容忍暴力犯罪阻碍美国建设公共品"
+  ],
+  "so_what": "美国或转向基建与公共品供给，相关产业有机会。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "81881b51f41a": {
+  "title_zh": "ARK：SpaceX能否角逐AI",
+  "one_liner": "ARK比较SpaceX地面数据中心与计划中的轨道数据中心。",
+  "key_points": [
+   "主讲Tasha Keeney与Daniel Maguire",
+   "讨论火箭公司能否在AI领域竞争",
+   "对比地面与太空轨道数据中心",
+   "仅有视频简介"
+  ],
+  "so_what": "太空算力是新叙事，关注SpaceX在AI基础设施的布局。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "34dde6cad0a2": {
+  "title_zh": "马克斯：满仓但保持谨慎",
+  "one_liner": "马克斯讨论当下应进攻还是防守，橡树资本主张满仓而谨慎。",
+  "key_points": [
+   "主题：现在该进攻还是防守",
+   "标题称橡树公式是满仓但谨慎",
+   "仅有视频简介"
+  ],
+  "so_what": "不必离场，但应提高资产质量、控制风险敞口。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
  }
 }
