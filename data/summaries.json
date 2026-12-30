@@ -12025,5 +12025,506 @@
   ],
   "source_quality": "partial",
   "model": "claude-scheduled-task"
+ },
+ "1698a09a6a7e": {
+  "title_zh": "阿克曼质疑销毁纽约警方帮派数据库",
+  "one_liner": "阿克曼公开质疑销毁 NYPD 帮派数据库如何能提升纽约安全。",
+  "key_points": [
+   "Bill Ackman 转发相关报道并发问：销毁 NYPD 帮派数据库为何能改善纽约人的安全",
+   "反映其对纽约新一届市政治安政策的批评立场"
+  ],
+  "so_what": "纽约政策走向影响城市营商与安全环境，在美设点企业需关注地方治理变化。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7f7ee7b564fe": {
+  "title_zh": "泽汉解析四种经济体制",
+  "one_liner": "泽汉视频讨论资本主义、社会主义、指令型共产主义与法团主义。",
+  "key_points": [
+   "Peter Zeihan 发布视频，比较资本主义、社会主义、指令型共产主义、法团式法西斯四种经济模式",
+   "为其后续谈现代货币理论（MMT）的系列铺垫"
+  ],
+  "so_what": "理解各国经济体制差异，有助于判断政策可预期性与海外投资风险。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "caef5f916184": {
+  "title_zh": "帕特尔：持续学习将是AI下一个大突破",
+  "one_liner": "当前AI只靠“模拟中学习”，一旦解决持续学习，影响将极其巨大。",
+  "key_points": [
+   "LLM 的学习都发生在模拟环境，像没实习过的 CS 本科生，却能胜任不少真实工作",
+   "圣诞假期大家发现 Opus 5.6、Astra 6.3 等新模型写代码能力惊人，能端到端负责开发流程",
+   "最大瓶颈是“摊销的品味”：模型不会从数周数月的协作中成长；企业新员工常需约6个月才产生净产出",
+   "已有数亿个 Claude、GPT 实例在企业中工作，但会话结束经验即被丢弃",
+   "若AI能从所有部署副本中学习，相当于一个人同时在所有行业所有岗位当学徒；他认为最早明年可能解决"
+  ],
+  "so_what": "现在就把AI嵌入真实业务流程、积累专有数据与反馈，持续学习一旦突破，先部署者优势会被放大。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "558988c5e1d9": {
+  "title_zh": "All-In 新一期节目上线",
+  "one_liner": "All-In 播客宣布新一期节目发布。",
+  "key_points": [
+   "All-In 官方账号转发新节目上线通知，未附具体内容"
+  ],
+  "so_what": "信息有限，可关注其年终节目对2026年商业与科技的盘点。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "85f2d49e10a4": {
+  "title_zh": "All-In 2026年度“Bestie奖”上线",
+  "one_liner": "All-In 发布2026年度“Bestie 奖”节目预告片段。",
+  "key_points": [
+   "All-In 年度评选节目“2026 Bestie Awards”上线",
+   "预告片段主角为 Friedberg"
+  ],
+  "so_what": "年度盘点类节目适合快速回顾一年科技与资本市场关键事件。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "decb69db1be5": {
+  "title_zh": "All-In 2026年度盘点：最佳与最差",
+  "one_liner": "All-In 年终节目盘点2026年商业、政治、科技的赢家与输家。",
+  "key_points": [
+   "年终最后一期，涵盖美国轰炸古巴（2:44）",
+   "评选商业与政治领域最大赢家、输家与意外",
+   "另设最大突破、最佳CEO（马斯克除外）、最佳新技术、昙花一现、最佳翻身等奖项"
+  ],
+  "so_what": "可借这份盘点校准对2026年大事的认知，检视自身战略是否踩中赢家趋势。",
+  "tags": [
+   "资本市场",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "4247675b4111": {
+  "title_zh": "All-In年度奖与美军轰炸古巴",
+  "one_liner": "All-In 年终节目在年度评选外，讨论了美国轰炸古巴事件。",
+  "key_points": [
+   "节目开头讨论美国轰炸古巴（2:44 起）",
+   "随后进行商业、政治、突破、CEO、新技术等年度评选",
+   "本条仅有章节目录，无具体观点"
+  ],
+  "so_what": "地缘冲突升级会扰动大宗与风险偏好，需关注美国对外军事行动的外溢影响。",
+  "tags": [
+   "中美经济",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "41663bde7698": {
+  "title_zh": "All-In 流动性峰会开始审批报名",
+  "one_liner": "All-In 宣传其 Liquidity Summit，参会者由主持人亲选，已开始审批。",
+  "key_points": [
+   "Liquidity Summit 提供米其林晚宴、产地品酒等体验，整个小镇包场",
+   "参会者由 Besties 亲自筛选，现已开始审批，鼓励尽早申请"
+  ],
+  "so_what": "高端闭门峰会是接触美国顶级资本与创业者的渠道，可评估参会价值。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "dd2c013ea5c3": {
+  "title_zh": "All-In 质疑“Ant”数据外泄风险",
+  "one_liner": "帖子称某AI公司“间谍软件”若外泄企业与政府数据，或成更大的剑桥分析事件。",
+  "key_points": [
+   "称“Ant”需证明其“间谍软件”未从企业和政府用户外泄敏感数据",
+   "要么是虚惊一场，要么是规模更大、更可怕的“剑桥分析2.0”",
+   "担忧若立法只让少数公司掌控顶级AI、打压开源，未来将无人能做此类侦查监督"
+  ],
+  "so_what": "企业部署第三方AI需评估数据外泄与合规风险，并关注美国AI监管与开源政策走向。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "3622b4089a7b": {
+  "title_zh": "阿克曼批美国民主社会主义者",
+  "one_liner": "阿克曼转发报道称 DSA 更偏好古巴而非美国的生活。",
+  "key_points": [
+   "Bill Ackman 转发 Jake Tapper 相关帖子，批评美国民主社会主义者（DSA）"
+  ],
+  "so_what": "美国政治极化加剧，政策不确定性上升，需纳入在美业务风险评估。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d744af42978e": {
+  "title_zh": "All-In 发布X长文",
+  "one_liner": "All-In 账号分享一篇 X 长文链接，无正文内容。",
+  "key_points": [],
+  "so_what": "信息不足，暂无可提炼的启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "2aa2ef7a1066": {
+  "title_zh": "格斯特纳：美国人人当股东",
+  "one_liner": "“人人皆股东”计划已开放7000万个账户、1500万被认领。",
+  "key_points": [
+   "已开放7000万个、认领1500万个",
+   "称这是让每个美国人成为股东的新“出生权”",
+   "与2026年美国250周年、“资本主义2.0”挂钩"
+  ],
+  "so_what": "美国推动全民持股将扩大美股长期资金来源，利好美股流动性与估值支撑。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7a8545c71db7": {
+  "title_zh": "马斯克痛批《纽约时报》",
+  "one_liner": "马斯克称《纽约时报》“可信度为负”，言辞激烈。",
+  "key_points": [
+   "Elon Musk 发帖辱骂《纽约时报》，称其应有“负可信度”"
+  ],
+  "so_what": "科技巨头与主流媒体对立加剧，企业对外沟通需多渠道、直连受众。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "4cdd72de00fe": {
+  "title_zh": "奥肖内西力荐Ladder创始团队",
+  "one_liner": "Patrick O'Shaughnessy 盛赞 Ladder 团队及其爆红广告。",
+  "key_points": [
+   "称该公司（Ladder）及其爆红广告背后的团队“有条理、有关怀、意志坚定”",
+   "推荐收听其相关访谈"
+  ],
+  "so_what": "创始团队素质是早期投资关键判断依据，爆款营销背后是系统化执行。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7e4db15409f2": {
+  "title_zh": "列夫琴：妻子促成创办Affirm",
+  "one_liner": "Max Levchin 谈妻子的建议让他回归初心、创办 Affirm。",
+  "key_points": [
+   "Max Levchin 称妻子是让他“回到大学时热爱之事”的许可",
+   "正是这一建议促成了 Affirm 的创立（节目片段）"
+  ],
+  "so_what": "创业者的长期动力常来自初心，家庭支持对二次创业决策影响很大。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "bd894e8c632e": {
+  "title_zh": "马斯克转发并表示疑惑",
+  "one_liner": "马斯克转发一则帖子并只配了表情。",
+  "key_points": [],
+  "so_what": "信息不足，暂无可提炼的启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "2716057bcca6": {
+  "title_zh": "格斯特纳：AI安全辩论需开放",
+  "one_liner": "Brad Gerstner 反对“抓把柄式报道”，称AI圈多数人关注安全与收益平衡。",
+  "key_points": [
+   "赞同 Ross Douthat：抓把柄式报道无助推进讨论",
+   "称他认识的几乎所有AI从业者都在寻找“安全与最大收益”的最佳平衡",
+   "认为公开辩论与分歧是必要的"
+  ],
+  "so_what": "AI治理舆论分化，企业应主动建立AI安全与伦理表述，降低声誉风险。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "b3d72cd73a9c": {
+  "title_zh": "Not Boring 订阅年底五折",
+  "one_liner": "Packy McCormick 宣传 not boring world 订阅年底半价。",
+  "key_points": [
+   "not boring world 订阅在年底前五折优惠"
+  ],
+  "so_what": "属营销信息，对决策参考价值有限。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "b029f48315ea": {
+  "title_zh": "Cybercab将允许携带宠物",
+  "one_liner": "马斯克称将调整服务条款，允许乘客带宠物乘坐 Cybercab。",
+  "key_points": [
+   "无论是否为服务犬，乘客都可携带宠物",
+   "乘客仍需负责保持 Cybercab 清洁"
+  ],
+  "so_what": "Robotaxi 进入运营细节打磨阶段，商业化落地加速，出行与汽车产业链需提前布局。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "6ae2b57cb9ec": {
+  "title_zh": "泽汉谈MMT前先讲四种经济模式",
+  "one_liner": "泽汉 newsletter 先梳理四种主流经济模式，为评价 MMT 打基础。",
+  "key_points": [
+   "常被问及对现代货币理论（MMT）的看法",
+   "先介绍当今世界主导的四种经济模式，再讨论 MMT 如何运作"
+  ],
+  "so_what": "关注财政货币化思潮，它关系到长期通胀与资产定价逻辑。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9aee24558e54": {
+  "title_zh": "MMT系列第一讲：经济模式",
+  "one_liner": "泽汉系列首期：讲解资本主义等四种经济模式，作为评价MMT的前提。",
+  "key_points": [
+   "四种模式：资本主义、社会主义、指令型共产主义、法团式法西斯",
+   "本条仅为视频简介，具体观点需看视频"
+  ],
+  "so_what": "理解经济体制是判断各国政策方向与市场风险的底层框架。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "636100141ee9": {
+  "title_zh": "付鹏：2027年AI算力面临商业化证伪",
+  "one_liner": "付鹏12月29日演讲标题称2027年是AI算力商业化证伪的生死线。",
+  "key_points": [
+   "标题称2026年底美联储加息至4.25%",
+   "标题称AI巨头烧光自由现金流、发行约2000亿美元债券续命",
+   "标题称英伟达从高点下跌45%",
+   "仅有标题与简介，无完整内容"
+  ],
+  "so_what": "对AI相关投资应重视现金流与商业化验证，警惕仅靠融资支撑的算力扩张。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "8f9889b0d113": {
+  "title_zh": "付鹏复盘2026：投资教科书",
+  "one_liner": "付鹏12月29日直播复盘2026年，称其是一本顶级投资教科书并预警2027。",
+  "key_points": [
+   "按月份复盘：1月美联储“像抢救室医生”",
+   "3月谈英伟达（老黄）的底子是杠杆",
+   "二季度讨论“谁在花钱”",
+   "仅有章节片段，内容不完整"
+  ],
+  "so_what": "年末宜系统复盘一年判断的对错，用于修正2027年投资与经营假设。",
+  "tags": [
+   "资本市场",
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a9751e0c385b": {
+  "title_zh": "格利致敬勇士球员格林",
+  "one_liner": "Bill Gurley 称赞 Draymond Green 对勇士队的贡献。",
+  "key_points": [
+   "Bill Gurley 发帖致敬勇士队球员 Draymond Green"
+  ],
+  "so_what": "体育话题，与商业决策关联有限。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "2cd2a9279b18": {
+  "title_zh": "阿克曼呼吁全球CISO共抗AI黑客",
+  "one_liner": "阿克曼称AI代理群让小黑客具备国家级攻击能力，呼吁CISO公开共享防御。",
+  "key_points": [
+   "AI 与代理群让卧室里的黑客也拥有成千倍的“国家级”攻击能力",
+   "呼吁立即进入“DEFCON 1”级戒备",
+   "倡议各公司 CISO 在 X 上公开分享防御思路与威胁关注点",
+   "由 Palantir 的 CISO Mike Losapio 牵头"
+  ],
+  "so_what": "AI 驱动的网络攻击急剧升级，应提高安全预算、评估AI攻防能力并参与行业情报共享。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "6ae596c291e2": {
+  "title_zh": "史密斯：“治愈癌症”实为让其可控",
+  "one_liner": "诺亚·史密斯称未来不是根治癌症，而是一系列疗法让多数癌症变得可控。",
+  "key_points": [
+   "癌症是一大类疾病，“治愈癌症”只是比喻",
+   "即将出现的是一系列疗法，让多数癌症从致命变为可管理"
+  ],
+  "so_what": "生物医药进步路径是渐进式慢病化，相关投资应关注多疗法平台而非单一“神药”。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "4da1d478060a": {
+  "title_zh": "付鹏：AI下半场是存疑而非破裂",
+  "one_liner": "付鹏称AI下半场不是泡沫破裂而是被质疑，2027年6月是关键窗口。",
+  "key_points": [
+   "技术曲线不等于投资曲线",
+   "现金流转负后，资本开始追问AI怎么赚钱",
+   "2027年关键窗口在明年六月",
+   "仅为标题与简介，详细论证缺失"
+  ],
+  "so_what": "AI投资要区分技术进步与商业回报，2027年中前后应密切跟踪盈利验证信号。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "8de2f4404d79": {
+  "title_zh": "史密斯评布鲁尼格与里德尔之争",
+  "one_liner": "诺亚·史密斯认为双方观点各对一半，不应称里德尔为“黑客写手”。",
+  "key_points": [
+   "认为 Matt Bruenig 与 Brian Riedl 的论点各对约50%",
+   "批评称 Riedl 为“hack”是绝望式攻击"
+  ],
+  "so_what": "政策辩论中应兼听多方数据，避免被单一立场带偏判断。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e5acb559f6ad": {
+  "title_zh": "阿克曼转发并称“好主意”",
+  "one_liner": "阿克曼转发一则帖子，仅评论“好主意”。",
+  "key_points": [],
+  "so_what": "信息不足，暂无可提炼的启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "cc3b97a5302f": {
+  "title_zh": "列夫琴谈AI下一阶段的“声音”",
+  "one_liner": "Max Levchin 在节目片段中谈AI下一阶段会是什么样子。",
+  "key_points": [
+   "Max Levchin 分享他对AI下一阶段的设想（视频片段）",
+   "具体内容未在文本中给出"
+  ],
+  "so_what": "关注金融科技创始人对AI交互形态的判断，可能影响产品设计方向。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d386a0d315ce": {
+  "title_zh": "马斯克：月球文明需网络与GPS",
+  "one_liner": "马斯克称为月球文明建设互联网与GPS很重要。",
+  "key_points": [
+   "Elon Musk 转发相关帖子，强调月球需要互联网与 GPS 基础设施"
+  ],
+  "so_what": "太空基础设施是长期赛道，卫星通信与导航产业链存在远期机会。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "90536827227c": {
+  "title_zh": "史密斯：中国AI战略或是“偷模型”",
+  "one_liner": "诺亚·史密斯讽刺称中国的新AI战略就是“窃取模型”。",
+  "key_points": [
+   "Noah Smith 转发帖子并评论中国AI策略将是“偷模型”",
+   "反映美国舆论对中国AI模型蒸馏/窃取的指控情绪"
+  ],
+  "so_what": "中国AI企业出海面临知识产权指控与更严监管，需重视合规与自主研发叙事。",
+  "tags": [
+   "人工智能",
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "32abf2a80ad8": {
+  "title_zh": "史密斯：人类时代将终，机器时代难产",
+  "one_liner": "诺亚·史密斯称“人类时代正在终结，机器时代挣扎着诞生”。",
+  "key_points": [
+   "Noah Smith 转发 Lenny 的帖子并配此评论"
+  ],
+  "so_what": "AI 带来的转型期充满不确定，企业需在旧模式与新模式之间平衡过渡。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "78c89230eb8c": {
+  "title_zh": "马克斯：何时进攻，何时防守",
+  "one_liner": "霍华德·马克斯：没有任何资产好到不会被高估而变得危险。",
+  "key_points": [
+   "“没有任何资产好到不会变得过贵和危险”",
+   "讨论成长与价值风格、进攻与防守的时机",
+   "仅有视频简介，内容不完整"
+  ],
+  "so_what": "在估值高位时应提高防守比例，资产再好也要看价格。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "4c4b977b5786": {
+  "title_zh": "阿克曼“下一个巴菲特”计划为何受挫",
+  "one_liner": "视频复盘阿克曼2026年试图成为“下一个巴菲特”的计划为何出问题。",
+  "key_points": [
+   "2026年4月阿克曼出价640亿美元收购环球音乐",
+   "同月为新基金募资50亿美元",
+   "仅有简介开头，失败原因未给出"
+  ],
+  "so_what": "大型收购与扩张并行风险高，资本运作需量力而行、关注执行与时机。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
  }
 }
