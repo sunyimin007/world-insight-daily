@@ -12526,5 +12526,679 @@
   ],
   "source_quality": "partial",
   "model": "claude-scheduled-task"
+ },
+ "f084c4b5c7a6": {
+  "title_zh": "超级智能面前今日AI皆原始",
+  "one_liner": "与超级智能相比，玩雅达利的AI和大模型都将显得同样原始。",
+  "key_points": [
+   "类比：相对现代Macbook，继电器和电子管都同样古老",
+   "未来看，Atari游戏AI与LLM差距将被视为微不足道"
+  ],
+  "so_what": "别把当前模型能力当终局，AI战略要为更强一代留出调整空间。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "e2c5fa27fc4d": {
+  "title_zh": "转发马斯克推文表示惊叹",
+  "one_liner": "All-In转发马斯克一条推文，仅配“Wow”。",
+  "key_points": [
+   "仅有转推链接，原推内容未给出"
+  ],
+  "so_what": "信息不足，无直接启发；可留意马斯克相关动态。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9657e5f27f2a": {
+  "title_zh": "泽汉评现代货币理论",
+  "one_liner": "泽汉称MMT以充分就业为目标，用货币供应和税收调控经济，有缺陷但值得一试。",
+  "key_points": [
+   "MMT主要目标是充分就业",
+   "通过操控货币供应与税收控制衰退和增长",
+   "泽汉认为传统经济模型失灵，可以尝试但“别用在我身上”"
+  ],
+  "so_what": "若主要经济体转向MMT式扩张，需警惕通胀与汇率波动对经营成本的影响。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9b9a051fbd88": {
+  "title_zh": "达利欧发布图片推文",
+  "one_liner": "达利欧发布一张配图推文，无文字内容。",
+  "key_points": [
+   "仅有图片链接，内容不详"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b2a6d67b71c7": {
+  "title_zh": "达利欧发布图片推文",
+  "one_liner": "达利欧发布一张配图推文，无文字内容。",
+  "key_points": [
+   "仅有图片链接，内容不详"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "369eb2067636": {
+  "title_zh": "达利欧2026年度十大原则",
+  "one_liner": "达利欧回顾2026年最受欢迎的十条“每日原则”，强调开放、进化与诚信。",
+  "key_points": [
+   "列出2026年读者最认可的十条“每日原则”",
+   "核心：极度开放、持续进化、发现问题绝不容忍",
+   "关系上重诚信直接：不背后议论、不靠关系安插工作",
+   "决策上要自律：知道何时不下注，未深刻理解前慎信AI",
+   "原则体系要运转，掌权者必须率先遵守"
+  ],
+  "so_what": "企业文化靠一把手以身作则；用AI辅助决策前要真正理解其逻辑。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "d9a913349c91": {
+  "title_zh": "All-In点赞特斯拉新年未来愿景",
+  "one_liner": "All-In转发特斯拉跨年愿景，称信任该公司、不担心“觉醒机器人”。",
+  "key_points": [
+   "特斯拉在2027新年夜发布未来愿景",
+   "评论称“没有WokeBots风险”",
+   "原推具体内容未给出"
+  ],
+  "so_what": "特斯拉机器人叙事持续升温，可关注人形机器人供应链机会。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "aa0b199ef3b5": {
+  "title_zh": "卡拉卡尼斯：比特币难再创新高",
+  "one_liner": "卡拉卡尼斯称比特币是年度最大输家，认为永不再创历史新高。",
+  "key_points": [
+   "Jason把比特币选为2026年“最大输家”",
+   "理由：投机者和信仰文化退潮，有更有趣的标的可押",
+   "断言比特币不会再创历史新高",
+   "Sacks补充：还有AI破解加密的担忧"
+  ],
+  "so_what": "加密资产叙事在弱化，企业配置比特币需控制比例并关注量子/AI安全风险。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "87851eb5adb0": {
+  "title_zh": "帕基转推调侃乐队名",
+  "one_liner": "帕基转发一条推文，调侃“such fussy martinets”是好乐队名。",
+  "key_points": [
+   "纯闲聊转推，无实质信息"
+  ],
+  "so_what": "无商业启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "025e27fe2e70": {
+  "title_zh": "8090将推出形式化验证产品",
+  "one_liner": "8090宣布2027年一季度推出形式化验证，用于代理式遗留代码改造。",
+  "key_points": [
+   "8090将在Q1把形式化验证纳入产品套件",
+   "称其是代理式现代化项目的关键要求",
+   "无验证的改造常拖延数年、预算超支数倍",
+   "2027年将发布与财富100强客户的案例"
+  ],
+  "so_what": "老旧系统改造可关注“AI重写+形式化验证”方案，降低迁移风险与成本。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "5c64636910cf": {
+  "title_zh": "阿克曼呼吁UCSF调查",
+  "one_liner": "阿克曼转发推文称“情况不妙”，要求加州大学旧金山分校立即调查。",
+  "key_points": [
+   "转推原内容未给出",
+   "点名@UCSF应立即调查"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "15840a6cd583": {
+  "title_zh": "All-In指Anthropic打造监控机器",
+  "one_liner": "转发观点称Anthropic的安全设计已构成“奥威尔式”监控审查机制。",
+  "key_points": [
+   "提到Umber Finch与Sift两项事件",
+   "称监控、审查、限流、欺骗等是其“安全”设计核心",
+   "指其借监管俘获打压竞争、巩固垄断",
+   "批评《纽约时报》未报道"
+  ],
+  "so_what": "AI供应商治理争议增多，企业选型应关注数据隐私与多供应商备份。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "02840aacd0ce": {
+  "title_zh": "Not Boring工作音乐室上线NBIM",
+  "one_liner": "帕基在Not Boring工作音乐休息室加入NBIM，可边听歌边聊天工作。",
+  "key_points": [
+   "在notboring.com/work-music上线",
+   "集音乐、聊天、办公于一处"
+  ],
+  "so_what": "内容创作者在做社区化产品，可借鉴“内容+场景”留存用户。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f4755bb4a24e": {
+  "title_zh": "查马斯：形式化验证让旧代码倒计时",
+  "one_liner": "查马斯认为AI形式化验证是年度最佳新技术，所有旧软件都可被替换。",
+  "key_points": [
+   "形式化验证可数学证明程序属性成立",
+   "数学界已用Lean验证黎曼猜想、纳维-斯托克斯等证明",
+   "软件长期靠测试“看似可用”导致反复修bug",
+   "进入2027年，AI可经济地验证软件",
+   "称每行旧代码都进入被替换的“倒计时”，是抢地盘时刻"
+  ],
+  "so_what": "软件存量重写窗口打开，IT外包与遗留系统企业面临重塑，可提前布局。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "33a1d2ec4892": {
+  "title_zh": "付鹏：2027或比想象更难熬",
+  "one_liner": "付鹏称2027年可能比预期难熬，AI投资逻辑已变，美股考验才开始。",
+  "key_points": [
+   "标题观点：2027年可能比想象中难熬",
+   "AI投资逻辑发生变化",
+   "美股真正的考验才刚开始",
+   "仅有标题和标签，未给出论证"
+  ],
+  "so_what": "对2027年保持谨慎，现金流与估值纪律优先，避免追高AI概念。",
+  "tags": [
+   "资本市场",
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "dd222ae16b5c": {
+  "title_zh": "弗里德伯格：AI揭露学术造假",
+  "one_liner": "弗里德伯格称AI正大量揭露同行评审论文中的数据造假和错误分析。",
+  "key_points": [
+   "本周多份报告显示大量同行评审论文数据造假或分析有误",
+   "引用这些论文的整条研究分支可能都错了",
+   "根源是“发表才能拿经费”的激励压力",
+   "认为AI在发现事实，揭示被误信的“真相”"
+  ],
+  "so_what": "研发和尽调可用AI核查文献与数据，避免基于错误研究做投资决策。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "4227dbaf8652": {
+  "title_zh": "格斯特纳：美国成“所有者社会”",
+  "one_liner": "BG2称《投资美国法案》的特朗普账户创造了7000万新股东。",
+  "key_points": [
+   "2026年被称为美国“所有者社会”元年",
+   "Invest America Act/特朗普账户创造7000万新持有人",
+   "呼吁给孩子、员工子女等账户追加小额捐款，复利增长"
+  ],
+  "so_what": "全民持股将扩大美股长期资金来源，利好美股流动性与指数基金。",
+  "tags": [
+   "资本市场",
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "9b879b74716b": {
+  "title_zh": "木头姐新年展望：增长加速通胀降",
+  "one_liner": "伍德认为2027年美国经济可能超预期增长同时通胀回落。",
+  "key_points": [
+   "国会关于AI监管的辩论",
+   "AI在网络安全中的应用",
+   "AI支出节奏与经济增长",
+   "房价中有指数未反映的信号",
+   "欢迎“忧虑之墙”，并谈2027年可能的意外"
+  ],
+  "so_what": "若生产率提升带来低通胀增长，科技与AI相关资产或持续受益。",
+  "tags": [
+   "资本市场",
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "fffd74722201": {
+  "title_zh": "诺亚·史密斯吐槽西方乱评日本",
+  "one_liner": "诺亚称西方推特又到了“随口胡说日本”的时候。",
+  "key_points": [
+   "转推原内容未给出",
+   "批评西方对日本的随意论断"
+  ],
+  "so_what": "看待海外市场应基于数据，警惕社交媒体刻板印象。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d862b60ceff4": {
+  "title_zh": "诺亚转推称“很酷”",
+  "one_liner": "诺亚转发一条推文，仅评论“这太酷了”。",
+  "key_points": [
+   "仅有转推链接，原内容未给出"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0d24aa1b8b2f": {
+  "title_zh": "泽汉：MMT认为政府可创造货币",
+  "one_liner": "泽汉介绍MMT与其他模型不同，视货币为政府可控制和创造之物。",
+  "key_points": [
+   "MMT认为政府能控制并创造货币",
+   "与前一天讨论的经济模型相区别",
+   "完整内容见视频"
+  ],
+  "so_what": "理解MMT有助判断财政赤字扩张对利率、汇率的长期影响。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "0ba8658cd57f": {
+  "title_zh": "诺亚转推表示不解",
+  "one_liner": "诺亚转发一条推文，仅评论“What”。",
+  "key_points": [
+   "仅有转推链接，原内容未给出"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1c7c9186da9a": {
+  "title_zh": "诺亚：特朗普行为如“满洲候选人”",
+  "one_liner": "诺亚称不认为特朗普是敌方代理人，但其行为与之难以区分。",
+  "key_points": [
+   "明确不相信特朗普是“满洲候选人”",
+   "但其行为在观察上与真代理人难以区分"
+  ],
+  "so_what": "美国政策不确定性高，对美业务需做多情景预案。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b655e0b9898d": {
+  "title_zh": "诺亚转推：国家被黑帮操控",
+  "one_liner": "诺亚转推并评论“你的国家被黑帮治理，你被出卖了”。",
+  "key_points": [
+   "原推内容未给出",
+   "情绪化政治评论"
+  ],
+  "so_what": "信息不足，仅反映美国舆论撕裂。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "ace109691207": {
+  "title_zh": "诺亚批反Pangram阵营撒谎",
+  "one_liner": "诺亚称反对AI检测的人因预设“AI写作应禁”立场而开始撒谎攻击。",
+  "key_points": [
+   "反Pangram人士在乱扔指控",
+   "根源是预先承诺“AI写作应一律禁止并惩罚”",
+   "链接其文章《让人们用AI写作》"
+  ],
+  "so_what": "AI写作已成常态，企业应制定使用规范而非一禁了之。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1a56baf6bc8d": {
+  "title_zh": "泽汉视频：现代货币理论",
+  "one_liner": "泽汉视频讲MMT视货币为政府可控制和创造之物，其余为推广链接。",
+  "key_points": [
+   "MMT视货币为政府可控可造",
+   "与此前讨论的经济模型不同",
+   "简介其余为Patreon、订阅等链接"
+  ],
+  "so_what": "关注MMT思潮，有助预判美国财政与货币政策走向。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "c15867f3e047": {
+  "title_zh": "诺亚痛骂特朗普",
+  "one_liner": "诺亚转发每日野兽报道，激烈批评特朗普。",
+  "key_points": [
+   "原报道内容未给出",
+   "纯情绪化政治表态"
+  ],
+  "so_what": "信息不足，仅反映美国政治极化。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e18a95719afd": {
+  "title_zh": "诺亚：别禁AI写作要建规范",
+  "one_liner": "诺亚称美国人极度抵触AI写作，但禁止强大工具很愚蠢，应建立新规范。",
+  "key_points": [
+   "美国人目前非常抗拒在写作中使用AI",
+   "禁止新的表达工具是愚蠢的",
+   "应建立何时可以用AI的新规范"
+  ],
+  "so_what": "内部推行AI写作时，明确披露与审核规则比禁用更有效。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "47b6f4b892c6": {
+  "title_zh": "诺亚长文：让人们用AI写作",
+  "one_liner": "诺亚称AI写作已能获奖，文学圈陷入两难，应接受AI写作并建立规范。",
+  "key_points": [
+   "AI已重创平面设计、报纸、广播电视等创意岗位需求",
+   "2026年3月前AI文风仍易辨识，后持续进步，需Pangram等工具检测",
+   "2026年底AI生成作品开始频繁获文学奖",
+   "The Rumpus投稿被检出AI，主编Roxane Gay称检测是“猎巫”",
+   "作者认为与其污名化，不如制定AI写作规范"
+  ],
+  "so_what": "内容类业务将被AI重塑，应主动拥抱AI提效并建立质量与披露标准。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "9dcfe2cc826e": {
+  "title_zh": "阿克曼转推表示赞同",
+  "one_liner": "阿克曼转发白宫快速反应账号推文，评论“好”。",
+  "key_points": [
+   "仅有转推链接，原内容未给出"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "550996bdef1f": {
+  "title_zh": "阿克曼推荐免费投资周刊",
+  "one_liner": "推文推荐一份每周免费投资与经济问答简报。",
+  "key_points": [
+   "每周提供投资与经济高难度问题解答",
+   "免费订阅"
+  ],
+  "so_what": "信息有限，可作为跟踪美国投资观点的渠道。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "17c677e518cd": {
+  "title_zh": "马斯克：Grok机器人能帮你省钱",
+  "one_liner": "马斯克称Grok的Bot能替人打电话退订健身卡，既省钱也能赚钱。",
+  "key_points": [
+   "朋友让Bot打电话取消健身会员",
+   "Bot表现“毫不松口”",
+   "马斯克称多数人没意识到Grok能省钱赚钱"
+  ],
+  "so_what": "AI代理电话已能处理客服谈判，客服与留存体系需应对AI用户。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "97807678d56a": {
+  "title_zh": "诺亚嘲笑雅文推文",
+  "one_liner": "诺亚配图转发柯蒂斯·雅文推文并大笑。",
+  "key_points": [
+   "仅有图片与转推链接，内容不详"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "de4dc1a4accc": {
+  "title_zh": "诺亚批“中国热”内容泛滥",
+  "one_liner": "诺亚称人们已厌倦“Chinamaxxing”式吹捧中国内容，但仍会持续十年。",
+  "key_points": [
+   "批评“Chinamaxxing”低质内容",
+   "认为受众开始厌倦",
+   "预计此类内容还会产出十年"
+  ],
+  "so_what": "海外对中国叙事两极化，出海品牌应以实际产品说话。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "69747eb30d5b": {
+  "title_zh": "德瓦克什：AI消费者剩余惊人",
+  "one_liner": "德瓦克什称一周用30美元套餐获得约一人年L6工程师级劳动。",
+  "key_points": [
+   "一周获得相当于一人年L6级软件工程师的产出",
+   "套餐仅每周30美元（含假日2倍额度）",
+   "多为度假时随手尝试的点子",
+   "软件工程劳动几乎免费"
+  ],
+  "so_what": "软件开发成本骤降，应重估研发团队结构，鼓励员工用AI快速试错。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "b573c8375398": {
+  "title_zh": "付鹏线下私享会年终特辑",
+  "one_liner": "付鹏2026年终线下私享会，涉及美股、港股、A股、黄金、比特币等。",
+  "key_points": [
+   "2026年终特辑",
+   "话题标签：标普500、纳斯达克、英伟达、恒指、上证、黄金、比特币",
+   "仅有标签，无具体观点"
+  ],
+  "so_what": "信息不足；可留意其年终资产配置观点。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "76018d305684": {
+  "title_zh": "诺亚转推邀人辩论",
+  "one_liner": "诺亚转发一条推文并问“还有谁想和我辩论”。",
+  "key_points": [
+   "仅有转推链接，原内容未给出"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "1403df864762": {
+  "title_zh": "马斯克：Grok 5开放内测",
+  "one_liner": "马斯克称新Grok在部分特斯拉/SpaceX工程基准上超越所有公开前沿模型。",
+  "key_points": [
+   "新模型在部分真实工程基准上超越已发布前沿模型",
+   "定名Grok 5",
+   "向少量用户开放Grok 5 beta收集反馈"
+  ],
+  "so_what": "大模型竞争加剧，企业宜多模型并用，按场景评测择优。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "5353d2e5d5c5": {
+  "title_zh": "BG2转推称赞一篇致敬文",
+  "one_liner": "BG2转推汤普森的文章，称是出色写作和有价值的致敬。",
+  "key_points": [
+   "原文内容未给出"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "ffbf58714053": {
+  "title_zh": "达利欧：人生是习惯的结果",
+  "one_liner": "达利欧称把愤怒当作放慢、理性思考的信号，久之负面情绪会减少。",
+  "key_points": [
+   "人生主要由养成的习惯决定",
+   "把愤怒/沮丧当作冷静下来的提示",
+   "长期坚持可减少负面情绪，直接进入开放思考"
+  ],
+  "so_what": "管理者把情绪当信号而非驱动，有助于高压下做出更好决策。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "3b605a6bc848": {
+  "title_zh": "硅谷101对话纬钛李瑞谈触觉数据",
+  "one_liner": "机器人基础模型路线之争下，视触觉数据成为灵巧操作的关键新模态。",
+  "key_points": [
+   "2026年底OpenAI与Physical Intelligence接连突破，路线之争升温",
+   "李瑞2015年MIT博士论文提出指尖大小视触觉传感器，十年后量产",
+   "纬钛推出全球最薄视触觉数采手套，指尖传感器2.8毫米",
+   "讨论耐久性（百万次接触）、量产鸿沟与卖设备还是卖数据",
+   "展望2027年哪些机器人公司可能被通用模型颠覆"
+  ],
+  "so_what": "机器人数据采集是新赛道，硬件制造企业可切入触觉传感与数据服务。",
+  "tags": [
+   "科技未来",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a9de8bf754e4": {
+  "title_zh": "阿克曼要Anthropic解释“间谍软件”",
+  "one_liner": "阿克曼转推称Anthropic情况很糟，要求阿莫迪解释为何在用户电脑植入间谍软件。",
+  "key_points": [
+   "转推原内容未给出",
+   "指控Anthropic在用户电脑植入“间谍软件”",
+   "要求Dario Amodei公开说明"
+  ],
+  "so_what": "AI工具接入企业终端前要做安全审查，关注数据外传风险。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "37793dafb456": {
+  "title_zh": "张小珺对话Freda跨年复盘",
+  "one_liner": "Freda把2026年分为三阶段，对智能进步乐观但对算力需求一度谨慎。",
+  "key_points": [
+   "2026情绪三阶段：tokenmaxxing、“AI完了”、“震惊瘫坐”",
+   "拆解智能→token→算力传导链与智能通缩",
+   "2027可能变局领域：机器人、AI制药、网络安全、预测、Personal Agent",
+   "广告从争夺attention转向争夺intent；VC出现“二级化”",
+   "投资观：优美与常识很重要"
+  ],
+  "so_what": "智能变便宜而信任变贵，企业应押注数据、信任与客户意图入口。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "38f2bc45c3f0": {
+  "title_zh": "阿克曼催DOGE立即修复问题",
+  "one_liner": "阿克曼转发约翰·阿诺德推文，质问DOGE为何不能马上解决。",
+  "key_points": [
+   "转推原内容未给出",
+   "点名政府效率部@DOGE"
+  ],
+  "so_what": "信息不足，无直接启发。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "37c53569ed87": {
+  "title_zh": "阿克曼推荐一项政策建议",
+  "one_liner": "阿克曼转发杰米·勒弗拉克的提议，请特朗普和贝森特认真考虑。",
+  "key_points": [
+   "原提议内容未给出",
+   "呼吁总统与财长贝森特仔细考虑"
+  ],
+  "so_what": "信息不足；可留意美财政政策新提议。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
  }
 }
