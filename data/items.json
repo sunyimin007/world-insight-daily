@@ -1,40 +1,937 @@
 {
- "updated": "2026-12-31T21:49:57Z",
+ "updated": "2027-01-01T21:47:47Z",
  "status": {
-  "wangyuquan": 7,
-  "fupeng": 5,
+  "wangyuquan": 6,
+  "fupeng": 3,
   "zhangxiaojun": 5,
   "sv101": 12,
-  "raydalio": 7,
+  "raydalio": 4,
   "zeihan": 14,
-  "dwarkesh": 6,
-  "allin": 10,
+  "dwarkesh": 4,
+  "allin": 4,
   "cathiewood": 5,
   "samaltman": 1,
   "elonmusk": 5,
   "karpathy": 1,
-  "andreessen": 2,
+  "andreessen": 3,
   "naval": 1,
-  "balaji": 2,
-  "ackman": 9,
-  "howardmarks": 7,
+  "balaji": 3,
+  "ackman": 7,
+  "howardmarks": 5,
   "stratechery": 6,
-  "noahpinion": 17,
-  "notboring": 8,
-  "lexfridman": 3,
+  "noahpinion": 26,
+  "notboring": 10,
+  "lexfridman": 6,
   "acquired": 4,
-  "iltb": 7,
+  "iltb": 8,
   "bg2": 2,
   "lilu": 1,
   "guanqingyou": 4,
-  "danbin": 2,
-  "liurun": 1,
+  "danbin": 3,
+  "liurun": 2,
   "gaoshanwen": 1,
   "latepost": 3,
   "42zhangjing": 2,
   "trump": 0
  },
  "items": [
+  {
+   "url": "https://x.com/bgurley/status/2139112236551663616",
+   "platform": "x",
+   "kind": "post",
+   "title": "He says it loud and clear. He intends to “handover” control to AI. Watch the video. https:…",
+   "author": "@bgurley",
+   "published": "2027-01-01T21:31:14Z",
+   "original": "He says it loud and clear. He intends to “handover” control to AI. Watch the video. https://twitter.com/tegmark/status/2139098563137483227",
+   "metrics": {
+    "views": 6907,
+    "likes": 89,
+    "comments": 0,
+    "shares": 8
+   },
+   "id": "3d7254383edc",
+   "person": "bg2",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/PeterZeihan/status/2139104384521056467",
+   "platform": "x",
+   "kind": "post",
+   "title": "The UK hasn’t refreshed its economic or political models since WWII, and a lot has changed…",
+   "author": "@PeterZeihan",
+   "published": "2027-01-01T21:00:02Z",
+   "original": "The UK hasn’t refreshed its economic or political models since WWII, and a lot has changed since then. Prime Minister Andy Burnham has proposed a new hybrid economic model with an eye to overhauling the failing system.\n\n#uk #geopolitics https://x.com/PeterZeihan/status/2139104384521056467/video/1",
+   "metrics": {
+    "views": 5775,
+    "likes": 20,
+    "comments": 9,
+    "shares": 3
+   },
+   "id": "d2bf29046efd",
+   "person": "zeihan",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/RayDalio/status/2139086191269978623",
+   "platform": "x",
+   "kind": "post",
+   "title": "When you and your team have successfully pushed through to achieve your goals, celebrate! …",
+   "author": "@RayDalio",
+   "published": "2027-01-01T19:47:44Z",
+   "original": "When you and your team have successfully pushed through to achieve your goals, celebrate! #principleoftheday https://x.com/RayDalio/status/2139086191269978623/photo/1",
+   "metrics": {
+    "views": 30824,
+    "likes": 173,
+    "comments": 13,
+    "shares": 21
+   },
+   "id": "913309ba6ff3",
+   "person": "raydalio",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/BillAckman/status/2139065401199997227",
+   "platform": "x",
+   "kind": "post",
+   "title": "Incentives drive all human behavior. The incentive structure of academic science is broken…",
+   "author": "@BillAckman",
+   "published": "2027-01-01T18:25:08Z",
+   "original": "Incentives drive all human behavior. The incentive structure of academic science is broken. It needs to be fixed. https://twitter.com/americandebunk/status/2139057493099573743",
+   "metrics": {
+    "views": 72352,
+    "likes": 3145,
+    "comments": 136,
+    "shares": 491
+   },
+   "id": "f1684453b7b0",
+   "person": "ackman",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2139063187748065416",
+   "platform": "x",
+   "kind": "post",
+   "title": "Insults aren't ad hominem attacks. Leftists aren't committing logical fallacies. They're j…",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T18:16:20Z",
+   "original": "Insults aren't ad hominem attacks. Leftists aren't committing logical fallacies. They're just shitbags. https://twitter.com/JeffMightBWrong/status/2139039686651994278",
+   "metrics": {
+    "views": 9061,
+    "likes": 190,
+    "comments": 11,
+    "shares": 13
+   },
+   "id": "d3afa1007645",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/patrick_oshag/status/2139061151606669326",
+   "platform": "x",
+   "kind": "post",
+   "title": "“Intelligence continues to matter even among the extraordinarily intelligent”",
+   "author": "@patrick_oshag",
+   "published": "2027-01-01T18:08:15Z",
+   "original": "“Intelligence continues to matter even among the extraordinarily intelligent”\n\nProbably not an upper bound to this truth \n\nMore intelligence (in smartest humans) is most related to the creation of new knowledge and intellectual property (much moreso than for income, which doesn’t rise at same rate with marginally higher intelligence) \n\nSeems like the greatest economic consequence of AI will come from the invention of things that human civilization, operating under its existing intellectual constraints, would never have invented at all",
+   "metrics": {
+    "views": 10854,
+    "likes": 54,
+    "comments": 6,
+    "shares": 7
+   },
+   "id": "ec947efcbd36",
+   "person": "iltb",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=HZo5tuXVlho",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "Opendoor's CEO on Building in the Worst Housing Market in History",
+   "author": "Business Breakdowns",
+   "published": "2027-01-01T18:00:16Z",
+   "original": "Kaz Nejatian, CEO of Opendoor and former COO of Shopify, returns to Business Breakdowns on the day Opendoor launches Rails, a product that opens its title and escrow operation to the rest of the industry.\n\nOpendoor is an online platform for buying and selling homes, best known for making cash offers to people who want to sell fast. It bought more than four times as many homes in the third quarter as it did a year earlier, in a market where mortgage rates are back above 7% and existing home sales are running about 15% below last year.\n\nKaz explains why he would still choose to build in what he calls the worst housing market in history, and how AI took Opendoor from 11 people pricing a home to almost none.\n\nWe explore how Opendoor makes money on a home, the three ways to sell with it, how it is trying to lower mortgage rates, and why its profitability goal slipped.\n\nWe also discuss dilution and his $1 salary, why the company is hard to value, and how Rails works.\n\nFollow Business Breakdowns: https://x.com/bizbreakdowns\n\nBusiness Breakdowns is presented by Quartr, the first-party data layer for institutional finance. Everything said and published by over 20,000 public companies, structured for AI and delivered in real time. Quartr Pro serves analysts and portfolio managers; Quartr Data Solutions powers agents, systems, and products; and Quartr for IR supports investor relations professionals. More than 800 of the world's most demanding financial institutions and technology companies research and build on Quartr.\n\nRead more: https://quartr.com/breakdowns\n\nTimestamps:\n0:00 Rebuilding Opendoor \n2:21 Why Engineers Pick Opendoor Over AI Labs \n7:34 Sponsor: Quartr  \n9:12 Inside the Worst Housing Market in History \n13:39 The Hardest Part of the Year \n17:09 How Opendoor Offers Lower Mortgage Rates 23:03 The Economics of a Single Home \n25:35 The Risk Toggle \n30:30 Operating Leverage & Profitability \n31:46 Falling Behind on Its Profitability Goal \n36:23 Becoming 10% of US Real Estate \n37:30 Dilution, Buybacks and Kaz's $1 Salary \n39:53 Why Opendoor Is Hard to Value \n43:00 The Mortgage Business Seven Months In \n45:00 Launching Rails for Title and Escrow \n56:14 How Big Rails Could Be \n1:09:06 Playing Chess With His Kids",
+   "thumb": "https://i.ytimg.com/vi/HZo5tuXVlho/hqdefault.jpg",
+   "video_id": "HZo5tuXVlho",
+   "metrics": {
+    "views": 438,
+    "likes": 23
+   },
+   "id": "8907259b9f81",
+   "person": "iltb",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/packyM/status/2139044195692122521",
+   "platform": "x",
+   "kind": "post",
+   "title": "2027 Mood Board ",
+   "author": "@packyM",
+   "published": "2027-01-01T17:00:52Z",
+   "original": "2027 Mood Board \n(my son’s pre-school art project) https://x.com/packyM/status/2139044195692122521/photo/1",
+   "metrics": {
+    "views": 3026,
+    "likes": 21,
+    "comments": 3,
+    "shares": 0
+   },
+   "id": "6a880c5ce1bb",
+   "person": "notboring",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2139037877510250866",
+   "platform": "x",
+   "kind": "post",
+   "title": "Grok 5 https://twitter.com/_maxblade/status/2139032396557115703",
+   "author": "@elonmusk",
+   "published": "2027-01-01T16:35:46Z",
+   "original": "Grok 5 https://twitter.com/_maxblade/status/2139032396557115703",
+   "metrics": {
+    "views": 2972338,
+    "likes": 25093,
+    "comments": 1540,
+    "shares": 1689
+   },
+   "id": "6e4fc9ea6539",
+   "person": "elonmusk",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/chamath/status/2139029967975625150",
+   "platform": "x",
+   "kind": "post",
+   "title": "Run these through a wet lab and start some non human model trials asap. https://twitter.co…",
+   "author": "@chamath",
+   "published": "2027-01-01T16:04:20Z",
+   "original": "Run these through a wet lab and start some non human model trials asap. https://twitter.com/realantonshur/status/2138623466832015476",
+   "metrics": {
+    "views": 241114,
+    "likes": 3367,
+    "comments": 117,
+    "shares": 272
+   },
+   "id": "ac3d8bf0ebcf",
+   "person": "allin",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=KY4A6v7QQ58",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "2026，AI超过了人类｜硅谷101视频年终回顾",
+   "author": "硅谷101",
+   "published": "2027-01-01T16:00:13Z",
+   "original": "这是硅谷101镜头下的2026年。我们把这一年的节目做成了montage回顾，来看看过去这疯狂的365天。\n\n这一年，Anthropic、SpaceX掀起万亿美元级别的IPO浪潮，AI产业链上的财富神话接连上演，巨额债务与泡沫的阴影也随之而来。中国开源大模型的强势崛起，一度动摇硅谷的对SOTA模型领先预期。当科技巨头们还在为算力短缺焦虑，美国普通民众已经走上街头，抗议数据中心的建设与扩张。与此同时，一批顶尖科学家相继离开科技巨头，投身创业，试图加速超级智能的到来；另一些人却在离职之际，向全人类发出警告......\n\n在人类朝着AGI狂奔的路上，有人担心自己跑得太慢，有人却担心，整个人类跑得太快。很少有一场技术革命，能让如此多的人同时对未来充满期待与恐惧。\n\n这一年，我们硅谷101的镜头走进了德州的火箭发射基地、硅谷的人工智能实验室、新加坡的黄金金库，也走进了中国探索未来教育的课堂。这期年度回顾，我们将过去一年的深度报道、实地探访与人物专访重新串联，回看那些塑造了2026年的技术突破、商业博弈与思想分歧。\n\n当越来越多原本属于未来的问题，突然变成了今天必须回答的问题，我们又该如何为2027年做好准备？\n\n感谢大家在过去一年与我们一起探索这个世界。2027年，硅谷101将继续走向现场，走近那些正在创造未来的人，让前沿成为常识。\n\n时间轴：\n00:00 回望2026：加速的AI与动摇的旧秩序\n01:04 万亿IPO时代：资本的狂热、繁荣与泡沫\n04:44 算力扩张的边界：资源瓶颈与社会反噬\n08:11 智能体时代的来临，与全球大模型竞争格局的重塑\n10:28 NeoLabs崛起：硅谷科研创业的新浪潮\n11:59 科技巨头的权力更迭与技术理想的分化\n13:25 超级智能的隐忧：人类理解与约束AI的努力\n14:06 自动驾驶与机器人：物理AI的突破与瓶颈\n15:38 教育、生命与技术哲学：重新审视人的价值\n17:28 展望2027：在加速到来的未来中寻找确定性\n18:58 彩蛋：2027的小预告～\n\n【往期精彩视频】\nhttps://youtu.be/QHU1URoa2JQ?si=C1bRcLuwcEl3lJtG\n\nhttps://youtu.be/M9jLT8Q0dXM?si=61c1e-50jnxS9rZb\n\nhttps://youtu.be/ptwS_o3JcRg?si=L7uaXJtkpZRyWDTu\n\nhttps://youtu.be/TYo20zW3MCo?si=ocxsn2XndFHpkXHs\n\nhttps://youtu.be/EKJJyVzS340?si=nWufw8Pt8PObGTf6\n\nhttps://youtu.be/sYdN4b14rHU?si=pWHiF27nMFX4Nahh\n\nhttps://youtu.be/xJUWVxZfNVI?si=f7zLqaVTpsB4iOGq\n\nhttps://youtu.be/ARocqV7DtC8?si=wQL4wJl8vJD5ITO-\n\nhttps://youtu.be/pC3QbOu7_s4?si=KFNWm-IC5UD6nfeB\n\nhttps://youtu.be/nuD-P-AFjG0?si=3SaukbYQ843e9xOb\n\nhttps://youtu.be/2pZ9Gl7qVUo?si=zY1hh9iA8Q5t2S8C\n\nhttps://youtu.be/--ePbkaRwl4?si=M_J-MNB-N90ATfQD\n\nhttps://youtu.be/BmcoQDwdkeM?si=IoiilPJuchaqgOR5\n\nhttps://youtu.be/G-1qbtXJKyQ?si=qtsH74ptPdAnSzdp\n\nhttps://youtu.be/J5_90lWxM_o?si=4lS7XvKU-H6n0iRV",
+   "thumb": "https://i.ytimg.com/vi/KY4A6v7QQ58/hqdefault.jpg",
+   "video_id": "KY4A6v7QQ58",
+   "metrics": {
+    "views": 25537,
+    "likes": 424
+   },
+   "id": "05845c218373",
+   "person": "sv101",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2139026201196826849",
+   "platform": "x",
+   "kind": "post",
+   "title": "Your country is being looted by a mafia https://twitter.com/NBCNews/status/213836956797394…",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T15:49:22Z",
+   "original": "Your country is being looted by a mafia https://twitter.com/NBCNews/status/2138369567973941556",
+   "metrics": {
+    "views": 20060,
+    "likes": 1313,
+    "comments": 15,
+    "shares": 124
+   },
+   "id": "70ce718e4fbc",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2139023894405104090",
+   "platform": "x",
+   "kind": "post",
+   "title": "Every anti-American leftist eventually turns out to be a Russia apologist https://x.com/No…",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T15:40:12Z",
+   "original": "Every anti-American leftist eventually turns out to be a Russia apologist https://x.com/Noahpinion/status/2139023894405104090/photo/1",
+   "metrics": {
+    "views": 33373,
+    "likes": 2362,
+    "comments": 37,
+    "shares": 191
+   },
+   "id": "93b647954970",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2139023333794455703",
+   "platform": "x",
+   "kind": "post",
+   "title": "Troubling https://twitter.com/kevinnbass/status/2138824346541924541",
+   "author": "@elonmusk",
+   "published": "2027-01-01T15:37:58Z",
+   "original": "Troubling https://twitter.com/kevinnbass/status/2138824346541924541",
+   "metrics": {
+    "views": 1919220,
+    "likes": 26446,
+    "comments": 2210,
+    "shares": 2691
+   },
+   "id": "c6ce8e70255d",
+   "person": "elonmusk",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2139022437190644043",
+   "platform": "x",
+   "kind": "post",
+   "title": "The Xi Jinping succession crisis will last for another decade, unless Xi dies before that.…",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T15:34:24Z",
+   "original": "The Xi Jinping succession crisis will last for another decade, unless Xi dies before that. https://twitter.com/dennisw5/status/2138970321205985681",
+   "metrics": {
+    "views": 13872,
+    "likes": 233,
+    "comments": 4,
+    "shares": 3
+   },
+   "id": "79b48a82aa60",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2139021155046408335",
+   "platform": "x",
+   "kind": "post",
+   "title": "Traditionally, we judged people's brilliance by their ability to express their ideas. In f…",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T15:29:19Z",
+   "original": "Traditionally, we judged people's brilliance by their ability to express their ideas. In fact, there were always plenty of brilliant people who got overlooked because they just didn't know how to express themselves. Now we're going to discover them, and people will be surprised! https://twitter.com/alicesalisburyj/status/2138925497102836011",
+   "metrics": {
+    "views": 31188,
+    "likes": 216,
+    "comments": 52,
+    "shares": 38
+   },
+   "id": "35f6995ebc9a",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2139020198665400403",
+   "platform": "x",
+   "kind": "post",
+   "title": "Exactly. Cities and suburbs aren't enemies. They're symbiotic. https://twitter.com/GaryWin…",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T15:25:31Z",
+   "original": "Exactly. Cities and suburbs aren't enemies. They're symbiotic. https://twitter.com/GaryWinslett/status/2139016764289953882",
+   "metrics": {
+    "views": 10796,
+    "likes": 48,
+    "comments": 3,
+    "shares": 2
+   },
+   "id": "f709264606fc",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2139012914648391927",
+   "platform": "x",
+   "kind": "post",
+   "title": "This is an old Ronald Reagan joke. https://x.com/Noahpinion/status/2139012914648391927/pho…",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T14:56:34Z",
+   "original": "This is an old Ronald Reagan joke. https://x.com/Noahpinion/status/2139012914648391927/photo/1 https://twitter.com/Sizhe_bitcat/status/2138714555144659306",
+   "metrics": {
+    "views": 18394,
+    "likes": 455,
+    "comments": 3,
+    "shares": 23
+   },
+   "id": "152bee92647a",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2139011977749967096",
+   "platform": "x",
+   "kind": "post",
+   "title": "😂😂😂 https://twitter.com/panlitfindings/status/2138999522130813100",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T14:52:51Z",
+   "original": "😂😂😂 https://twitter.com/panlitfindings/status/2138999522130813100",
+   "metrics": {
+    "views": 12191,
+    "likes": 20,
+    "comments": 3,
+    "shares": 1
+   },
+   "id": "abd395250682",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2139009278975590804",
+   "platform": "x",
+   "kind": "post",
+   "title": "In this Noahpinion guest post, @arthurctellis argues that America can maintain a military …",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T14:42:07Z",
+   "original": "In this Noahpinion guest post, @arthurctellis argues that America can maintain a military edge over China in the Taiwan Strait, if we try hard.\n\nhttps://www.noahpinion.blog/p/is-time-on-americas-side-in-the-taiwan",
+   "metrics": {
+    "views": 16895,
+    "likes": 99,
+    "comments": 9,
+    "shares": 15
+   },
+   "id": "aee9661a28f6",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://www.noahpinion.blog/p/is-time-on-americas-side-in-the-taiwan",
+   "platform": "podcast",
+   "kind": "podcast",
+   "title": "Is time on America’s side in the Taiwan Strait?",
+   "author": "Noahpinion",
+   "published": "2027-01-01T14:41:01Z",
+   "original": "Photo by 中国新闻社 via Wikimedia Commons Every year for the past five years, I’ve taken a trip to Taiwan — usually for a big New Year’s party that some people from San Francisco throw. It’s become something of a tradition for me to write a post about Taiwan while I’m there. The most popular one was my New Year’s essay from two years ago, which was about the looming specter of a Chinese invasion that constantly hangs over the people of Taiwan: \n These days, the threat of Chinese attack seems even more imminent. In recent days Donald Trump, breaking with many decades of American policy, has repeatedly declared that Taiwan is “part of China” , raising worries that he’s basically giving Xi Jinping a green light to invade . Others remain skeptical that China has any intention of attacking Taiwan in the near future. In any case, there’s great uncertainty as to what kind of game China is playing. \n But whatever Xi’s intentions, his calculations must certainly depend on the military balance of power between China and the U.S. in the Taiwan Strait. In the past, the question of a Taiwan invasion was moot, because China didn’t have the capacity. But decades of economic growth and military modernization have changed the game. Could China take Taiwan by force right now if it wanted? And 5 or 10 years from now, will the answer change? \n So instead of writing my own post about Taiwan this year, I got Arthur Tellis to write one for me. Arthur is a Senior Technology Fellow at the Institute for Progress, and has previously worked in the Pentagon’s Policy and Cost Assessment and Program Evaluation offices. \n In this post, Arthur argues that if the U.S. tries hard to modernize its military, it has a good chance of preserving — or even widening — its traditional advantage over China in the years to come. But he’s pessimistic about the ability of a sclerotic Pentagon to make the reforms and changes that will be needed in order to stay ahead of China and maintain deterrence in the Taiwan Strait. \n Would the US win a war with the People’s Republic of China (PRC) over Taiwan? It’s incredibly challenging to assess the status quo balance of forces and predict how they’d compile in an operational context. An even more difficult question to answer is whether the military balance will be more or less favorable to the US over time. So much of US national security policy is — or should be — downstream of the latter question, however.\n If the US can defeat a People’s Liberation Army (PLA) invasion at acceptable cost over the next two decades, then its implied security umbrella over Taiwan remains viable. If the PLA is likely to gain an enduring military advantage in that particular scenario, however, the prospects of a successful US-led defense of Taiwan sour, militating for a substantial revision of US policy toward both the PRC and the Republic of China (ROC).\n The US and Chinese militaries will increasingly be able to detect and strike the other’s offensive forces over the next 20 years. This should favor the United States and Taiwan, whose core objective in a military contest in the Taiwan Strait is to sink China’s invading armada. \n This is highly contingent, however; it all depends on how quickly we and they modernize. Whether time is on our side is then fundamentally a state capacity question: Will the US and Taiwanese militaries modernize faster and better than the PLA? We have a slight advantage, but it won’t matter if we’re too bureaucratic and ill-disciplined to take advantage of it.\n The PRC won’t invade Taiwan just because of an advantageous military balance\n On March 9, 2021, the then commander of the US Indo-Pacific Command Admiral Philip Davidson testified before the Senate Armed Services Committee, “I worry that [China is] accelerating their ambitions to supplant the United States, and our leadership role in the rules-based international order, which they have long said that they want to do that by 2050, I am worried about them moving that target closer. Taiwan is clearly one of their ambitions before then, and I think the threat is manifest during this decade, in fact, in the next six years.”\n In less than a year, we’ll exit the Davidson window , the mythical period of heightened danger during which the PRC was to potentially conquer Taiwan. Much of the last five years in Pentagon defense planning has been driven by the tyranny of two correlated beliefs: First, that President Xi has directed the PLA to take Taiwan by 2027 and, second, that the PLA will opportunistically take advantage of a near-term deficit in US military capability to seize Taiwan before modernization efforts restore America’s conventional military advantage in the western Pacific.\n The first is either a misreading or elaboration of the intelligence record. President Xi has repeatedly directed the PLA to be capable of taking Taiwan by force in 2027. This is a modernization goal intended to motivate the PLA’s transformation. These objectives should be taken seriously, but they are not military orders or plans . Rather than indicating near-term intent to conquer Taiwan, they underline the Communist Party of China (CPC) leadership’s clear focus on Taiwan as a core defense planning scenario and its prioritization of PLA modernization and readiness efforts relevant to the conquest of the island(s). But there is no compelling public — or to our knowledge classified — evidence that Chinese leadership has directed the invasion of Taiwan in the near-term.\n The second is a mistaken analysis. Adam Tooze skillfully demonstrates in Wages of Destruction that Hitler saw a window of vanishing possibility for war-making in the early 1940s as the military modernization efforts of Germany’s rivals — the British Empire, France, the Soviet Union, and above all America — would eventually but had not yet produced armies that far exceeded the Wehrmacht’s capabilities. The story goes that Xi Jinping could be tempted into opportunistic aggression based on a similar logic: Three decades of focused modernization has bought the PLA a military advantage, or at least a sufficiently narrow disadvantage, that will only attenuate as the US reinvests in high-end conventional military capability.\n But PRC leadership is unlikely to undertake the riskiest gamble in the regime’s history — war not just with Taiwan but also the United States and possibly Japan, Australia, and other allies — just because of an improving military balance across the Taiwan Strait. The primary variable in Chinese decisionmaking vis-à-vis resolution of Taiwan’s functional independence remains Taipei’s decisionmaking. In particular, the composition of the Taiwanese government, the imminence of a bid for formal independence, and the prospects for a peaceful (even if compelled) reunification with the PRC. Absent changes in this grating-but-acceptable status quo, Xi Jinping is unlikely to pursue the sort of opportunistic aggression that, even if successful, would inevitably imperil China’s larger ambitions for global respect, deference from its Eurasian neighbors, its continued economic development, prosperity for the Chinese people, and the political security of the Communist Party of China.\n As former National Intelligence Officer for East Asia Paul Heer puts it , “Xi hasn’t been looking for an opportunity to attack Taiwan; he’s been looking for reasons not to.” China’s long-standing inclination for peaceful unification with Taiwan thus appears to be a relatively stable preference. The Chinese strategic establishment has a long tradition of “biding its time,” a pattern of thought that encourages continuous patience — or prevarication — even in the face of shortening strategic deadlines.\n Nevertheless, the military balance inevitably shapes the PRC leadership’s decisionmaking surrounding Taiwan, including the risk tolerance of Chinese leadership in crisis and the extent to which it feels that it should prioritize stable relations with the US, Japan, and Taiwan to create space for continued PLA modernization. If the PRC maintained a clear military advantage over the US and Taiwan, China’s leadership would likely feel more confident in coercing Taiwan and be more willing to escalate in a political crisis in a way that increases the odds that it would eventually opt (or feel compelled) to invade. If the Chinese leadership felt that the United States military could comprehensively defeat an invading armada, they would likely seek to avoid escalation or pursue punitive tactics short of an invasion in a crisis. That said, if China’s leadership felt that it was militarily disadvantaged but was faced with an imminently and resolutely independent Taiwan, it may opt to invade anyway, rationalizing that fortuna might deliver victory, that the US might not intervene, or that China’s sovereignty and credibility must be defended even at long odds.\n Neither the US nor China act like they’re going to war soon\n Curiously, both the US and Chinese national security establishments appear to believe that time is on its side vis-à-vis the larger strategic balance, while neither seems particularly eager to immediately resolve the Taiwan issue. China’s strategic leadership has long seen the great recession and Trump’s (re)election as indicative of the United States’ decline. While polling reveals the Taiwanese population’s diminished openness to reunification with China, the Chinese commentariat still celebrates China’s continued economic growth, China-Taiwan bilateral trade, and the DPP’s occasional electoral failures as auspicious for eventual peaceful reunification.\n The American elite is similarly triumphalist about America’s enduring power. Senior officials in both the Trump and Biden administrations took China’s declining birthrate, its slowing economy, the AI revolution, and consolidation of a counter-China geopolitical coalition as evidence of the United States’ enduring advantage over China, including in a potential contest over Taiwan. These are impressionistic and fickle outlooks, but they speak to the real tendencies in each elite to be optimistic about its country’s long-term relative power, as if national power were anticipable, measurable, or juxtaposable.\n Official defense policy and planning, in this context, provides a more legible signal as to whether each military is preparing for imminent war or views military competition as a longer-term issue. In the last two years, the Department of Defense has increased investment in the critical capabilities like strike munitions that it needs for near-term contingencies, but a great deal of the services’ budgets still remain allocated to research, development, test, and evaluation efforts that will only bear fruit in numbers in the 2030s and 2040s: E.g., F-47, the Air Force’s planned air superiority aircraft, B-21, the Air Force’s new strategic bomber, F/A-XX, the Navy’s carrier-borne tactical aircraft, and SSN(X), the Navy’s planned hunter-killer submarine. (That said, the Pentagon’s budget planning process does not cleanly reflect actual policy priorities or threat planning timelines; service ideologies, arbitrary leadership interests, and bureaucratic proceduralism tend to be more influential within the programming and appropriations processes than official policy diktats on threat prioritization across time.)\n The Pentagon, meanwhile, has explicitly championed policies consistent with the logic of maintaining strategic stability with China to buy time for modernization initiatives to pay off.\n While Under Secretary of Defense for Policy Elbridge Colby would certainly have preferred not to join Israel’s war with Iran, the Pentagon has shifted away from prioritizing reinforced deterrence in the Taiwan Strait to supporting the administration’s de facto policy mix of detente with China and distraction in the Middle East. This progression should be understood as the Pentagon’s policy staff bending to satisfy the disjointed policy of President Trump and Secretary of Defense Pete Hegseth while salvaging the most important parts of a strategy of denial . Critically, it also reflects Trump’s judgement that China must be dealt with over time and is not just a near-term threat to be deterred . This impulse is driving the Pentagon to think on longer time horizons than it historically has.\n The PLA, meanwhile, continues to invest in long-term modernization initiatives, including the buildout of its surface and subsurface navy, 6th generation aircraft development, and design and testing of hypersonic wonderweapons. While the PLA is more tightlipped than our loquacious military establishment, two signals of the PLA’s prioritizing long-run military modernization are worth attending to. First, the Chinese security commentariat occasionally makes remarks expressing optimism about China’s longer-term military trajectory vis-à-vis the US military; Per Shen Weizhong, a former Chinese Foreign Ministry official, “The more time we have, the better prepared we might be towards ⁠a final showdown on Taiwan or maybe another trade war.”\n Second, Xi Jinping’s continuous decapitation of the PLA’s leadership suggests immediate concern about the PLA’s institutional health, including loyalty to party leadership, corruption in its procurement processes, and ability to coordinate the execution of large-scale operational campaigns. These purges and their motivating crises are further evidence of Xi Jinping’s long-termism; while this churn inevitably creates friction in the short-run, it theoretically permits institutional healing on longer time horizons. This improvement may or may not manifest, of course, but it suggests Xi Jinping’s prioritization of institutional reform and control over immediate war-waging potential.\n If neither the US military nor the PLA appears to be optimizing for imminent conflict, today’s military balance matters less than the projected military balance over the next 5-20 years. Military analysis on these time horizons is sometimes akin to augury, but we can — within the key military competitions — evaluate the most likely balance of forces and technology paths to inform an assessment of whether time is on our or their side.\n The U.S. advantage: an inherently easier task\n In a prospective Taiwan invasion, the PLA must achieve a substantial lodgement on the island within the first month of the war. To do so, amphibious and air assault forces need to seize enough ports, airfields, and staging territory to support logistics for a ground conquest campaign that would proceed over the subsequent 4-24 months. Achieving this lodgement will require resilient port operations, continuous air operations and missile barrages against key defensive positions on Taiwan, and capable amphibious forces. Once amphibious forces have landed, the PLA needs its tactical air forces to cover initial assault operations, its supply convoys to lift enough army forces to achieve an initial lodgement, and its logistics forces to continuously sustain these forces. Critically, the PLA will also need to keep at bay the US forces that would attack it , especially during initial amphibious operations. This means that they must destroy, hold at bay, or attack the bases that support US naval, air, and ground forces. They must also deter or disrupt the military intervention of US allies.\n Source: https://www.andrewerickson.com/2025/02/chinese-amphibious-warfare-selected-for-commandant-of-the-marine-corps-professional-reading-programs-2025-reading-list/ The US military meanwhile needs to intercept and withstand cruise and ballistic missile strikes against US bases across the first island chain (Japan, Taiwan, Philippines), needs to move forces securely into the western Pacific, and track PLA surface combatants, bombers, airborne early warning aircraft, and tactical fighters in the face of PLA counterspace strikes and counterair operations. It also needs to limit PLA aircraft’s freedom of movement through combat air patrols and surface-to-air missile operations, position enough attack submarines to sink the PLA Navy’s large surface combatants and submarines, conduct and sustain long-range strike campaigns against the PLA’s invading forces, and support partner operations during and following the PLA invasion. Finally, the US military needs to check follow-on PLA aggression during protracted conflict.\n Implied within these operational imperatives are a series of complex technological problems, including the ability to noncooperatively track enemy systems of various sizes, ranges, and degrees of low-observability, to find and destroy PRC submarines within 1,000 km of the PRC coastline, to track, target, and destroy fast-moving aircraft with long-range missiles, to identify and engage surface vessels, to jam PLA radars and radio communications while providing targeting updates to US systems in the face of PRC electronic warfare, to disrupt and recover from PLA counterspace strikes, and to sustain air operations in the face of PRC counterforce missile attacks.\n Source: https://www.congress.gov/crs_external_products/R/HTML/R48123.web.html How will the US military and PLA’s capacity to execute these operations change over time?\n The arms race in space and cyber\n In the Taiwan Strait, intelligence plays a key role in providing the United States with indication and warning of planned amphibious operations, the ability to discriminate between coercive exercises and actual mobilization, the ability to track PLA forces, and information relevant to escalation management and war termination. For the PRC, intelligence is equally important: It provides the PRC with visibility into US and partner coalition dynamics, locations and readiness of allied forces across the globe, and the locations of Taiwanese leadership.\n Both the US and PRC have highly capable signals intelligence, human intelligence, and counterintelligence services — as well as diverse technical reconnaissance networks and competent analytic workforces — that operate globally. They are both particularly proficient in computer network exploitation and other signals intelligence operations, targeting each other’s leadership, military, intelligence, defense industry, and other sensitive communications. We should expect the National Security Agency’s, Central Intelligence Agency’s, Ministry of State Security’s, and PLA’s technical exploitation capabilities to increase substantially in the near-term as AI drives productivity increases in targeting, vulnerability research, autonomous operational execution, and analytic exploitation. Particularly important will be AI-driven breakthroughs in cryptanalysis (or exploitation of shoddy post-quantum cryptographic implementations), autonomous operations against airgapped classified networks, and strategic exploitation of IT service providers (enabling scaled access operations against myriad downstream targets).\n Advances in technical exploitation will probably increase both the United States’ and China’s awareness of the other’s intentions, plans, capabilities, and positions. Today, it is extremely difficult for the PRC to disguise large-scale mobilization operations, affording the US enough time to move forces into theater so long as US political leadership isn’t deterred from doing so. We expect that AI-driven technical intelligence operations will make these indications and warning even more reliable. This intelligence revolution prospectively advantages the United States, which relies heavily on classified intelligence for its understanding of the PLA capabilities and operations. Beyond 3 years, AI should improve device security and cryptography, but accesses achieved in the near-term could generate enduring intelligence advantages beyond that window.\n AI will also drive improvements in offensive cyber warfare, permitting opportunistic targeting at scale and novel concepts of operation that rely on self-spreading destructive implants. The PRC enjoys some advantages in defending against these capabilities because of the Great Firewall, but this may not be a durable advantage; US cyber services also enjoy substantially greater access to frontier models and high-performance compute as compared to their PRC counterparts. Beyond 5 years, AI will likely drive substantial changes in the IT economy, including the prevalence of closed software ecosystems, diminished reliance on 3rd-party software, improved performance in cybersecurity technologies, the feasibility of air-gapped software development, and the cleavage of the global Internet. Whoever adapts to these changes fastest will be advantaged in cyber operations.\n In human intelligence and counterintelligence, we expect the PRC’s advantage to remain robust, especially if China enters a wartime footing. AI could permit the execution of virtual HUMINT at scale, which should relatively favor the United States over time. The PRC, however, enjoys substantial HUMINT penetration of Taiwan, enabling tracking of Taiwanese leadership and military officials as well as sabotage operations. The United States has no corollary advantage vis-à-vis the PRC. It is not clear how this capability evolves over time: Taiwanese counterintelligence and information-siloing could increase and PRC penetrations could attenuate in the 2030s, or the PRC security services could extend their advantages here.\n In space, we should expect both the US military and PRC surveillance capabilities to increase in the 2030s. Both have invested substantially in multi-orbit satellite surveillance architectures that can reliably track surface vessels and ground formations, especially those emitting signals. Investments in additional satellite constellations with improved sensing capabilities will permit target-quality tracking of large bombers, tankers, command and control aircraft, and eventually fighters, likely within 5 years. Improvements in constellation size, surveillance cuing, and data processing already enable substantially better tracking of mobile ground elements (e.g., mobile missile launchers) than was possible during the failed Scud hunts of the Gulf War : Better coverage should permit more consistent mobile launcher targeting, continuous tracking of air operations, and perhaps eventually tracking of smaller unmanned systems.\n We should expect the US to modernize its satellite surveillance capabilities first, because of its advantages in satellite production, launch, and sensor technologies. The PRC will inevitably achieve similar capabilities on a lag of 2-5 years, however. These and other technology advances (e.g., better inertial navigation units) should also enable more resilient communications and position, navigation, and timing capabilities over time, though we expect both the US and PLA to invest in diverse electronic warfare apertures in response.\n The PLA may maintain an advantage in counterspace capabilities, however, though we should expect the US to catch up substantially within 5-10 years. This represents a major source of uncertainty. It is difficult to assess how effective our defensive space control measures would be against the PRC’s offensive space capabilities; we do not know the speed or scale at which the US or PRC will employ offensive counterspace capabilities; and potential nuclear counterspace weapons could instantly invert the balance of military capability in space.\n Overall, we expect increased PLA and US military investment in intelligence and space to improve both sides’ ability to find, fix, track, and target more assets over time (including other satellites), an advantage ultimately conferred to the military with greater targeting and missile capacity.\n China’s advantages: geography and cheaper missiles\n Today, the PLA enjoys substantially more strike and counter-air capacity in the western Pacific than the US military. This is in part a function of the PLA’s deliberate investment in counter-intervention capabilities that can strike US naval and air forces at exceptionally long range. These capabilities then require US forces to launch their own munitions from ranges at which they are vulnerable to PLA attack.\n Key PRC standoff weapons include the DF-26 and DF-27 ground-launched conventional ballistic and hypersonic missiles, H-6 bomber-launched cruise missiles, and under-development ultra-long range surface-to-air missiles. The US military lacks equivalent ground-based mobile missile capabilities capable of striking ships, mobile launchers, and aircraft at >1,000 km ranges. It is instead highly reliant on expensive submarines — as well as easily tracked surface ships, bombers, and strike fighters — for its long-range strike and counter-air missions. China also employs tens of thousands of shorter-ranged missiles, rockets, strike fighters, and assault aircraft that it would use to bombard Taiwan and provide tactical cover for ground forces during an invasion.\n Source: https://www.andrewerickson.com/2025/12/chinas-df-27-conventional-icbm-asbm-threatening-americas-homeland-pacific-ships-and-escalation-risks/ China’s strike and counter-air systems are based in mainland China and are therefore close to Taiwan, whereas US forces are spread across the world and would have to be transported into the western Pacific prior to and in the early phases of a war. This is a key bottleneck that is partially mitigatable with enough indications and warning intelligence; even if the United States’ global strike and counter-air assets were concentrated within the western Pacific, however, US forward basing, munitions storage and reload, and refueling infrastructure would be under regular duress from Chinese strikes, creating friction in launch and recovery operations and potentially forcing evacuations to the second (Palau, Guam, Northern Marianas) and third island (Hawaii, the Aleutian islands, American Samoa) chains.\n The US military can strike PLA assets at their bases in mainland China, but this would incur some escalation risk. Moreover, these forces are extremely well-defended via layered air and missile defenses that make air operations over China extremely dangerous. Where these strikes are successful, base recovery operations are relatively simple for the PLA because repair resources are nearby and forces can be temporarily relocated to nearby bases. By contrast, US air bases, naval maintenance and reloading stations, and Army munitions inventories are extremely vulnerable to counter-force attacks; in wargaming and modeling, large numbers of US air forces in the western Pacific are consistently destroyed on the ground and are in fact relatively safer in the air, even when closer to China.\n PLA strike and counter-air operations do not rely on extended supply lines. Mobilization, launch, recovery, reload, and refueling operations occur on China’s eastern seaboard or in protected inland areas; this enables strike and counter-air operations at high operational tempos. The PLA also benefits from diverse non-space-based sensors, e.g., over-the-horizon radars, broad aerial search radars, organic sensing capabilities. Because these systems can be protected by homeland-based fighters, missile defense systems, and layered electronic warfare systems, they are significantly better protected than US forward-based reconnaissance systems, hence the United States’ greater reliance on space-based surveillance. Finally, the PLA has deeply buried various command and control and munitions inventories within mainland China to frustrate US deep strike capabilities (e.g., B-2 bombers, special operations forces, saboteurs). These operations are already extremely difficult to execute at any substantial scale against targets in inland China, though most of the air and mobile missile capabilities core to a Taiwan Strait contingency operate in the open relatively close to the PRC coastline.\n To address the PLA’s homefield advantage, the US is investing substantially in strike and counter-air capabilities with longer range and greater survivability than its current forces, e.g., Army’s Precision Strike Missile (PrSM), the Air Force’s B-21 bomber, the Air Force’s F-47 fighter, and the Navy’s F/A-XX strike fighter. Only PrSM will be available in the near-term, albeit not with the range and seeker required for striking mobile targets at distance.\n The mass acquisition and deployment of PrSM increment 4 will likely only occur in the mid-2030s; employment of these and Army Tomahawk batteries at the scale required to sink a sizeable proportion of the PLA Navy armada would require substantial shifts in Army force structure and posture in Japan, however. In particular, the US Army should establish more fires corps and deploy them permanently to the western Pacific, federate depots across Japan and the first island chain, invest in camouflage and decoys, and institute highly mobile operational patterns to complicate PLA targeting; this represents one of its best strategies for undercutting the PLA’s strike advantage across all time horizons, given the relative affordability and survivability of ground-based strike and counter-air systems.\n The Army should not prioritize acquisition of hypersonic weapons, which offer only marginal improvements in countermeasure defeat at substantial cost to weapons payload, cost, and manufacturability; ballistic missiles, cruise missiles, and ultra-long-range surface-to-air missiles are more than sufficient for most target sets across the PLA.\n The B-21 will be integrated into US forces beginning in 2027 but will only have capacity to execute global nuclear missions and theater-specific conventional strike missions in the mid-2030s; by then, these aircraft may be detectable from space-based reconnaissance apertures, however, limiting their efficacy in certain strike missions. Even if they remain relatively stealthy with additional electronic warfare support, B-21s will still be reliant on highly vulnerable tankers and airbases to strike targets across the western Pacific.\n The F-47 and F/A-XX will enter service in the mid-to-late 2030s, leaving the Air Force and Navy heavily reliant on tanker-supported medium-ranged fighters for counter-air missions in the interim. The surface Navy’s long-range strike and air defense capacity remains relevant insofar as the surface Navy is deployed within range of targets proximate to China’s coast. The latter may not occur until much of the PLA’s counter-intervention capability is destroyed, however; this could be months into a war over Taiwan.\n The surface navy’s long-range strike potential today is also limited by the carrier strike group’s current concept of operations, which relies on destroyers and cruisers to defend against aerial, missile, and subsurface threats to aircraft carriers, whose air wing is optimized for continuous high-tempo but short-range strike and counter-air operations against proximate targets. This means that vertical launch systems on destroyers and cruisers are often armed with more defensive munitions than offensive missiles. This makes the surface navy relatively capable in open sea counter-navy operations but substantially less threatening in a Taiwan Strait scenario, where range is the dominant factor. Moreover, both the Air Force’s and Navy’s platforms are only as useful as their missiles, some of which are in relatively short supply as compared to sundry eligible PLA targets; the Iran war reportedly consumed substantial quantities of Tomahawks, Joint Air-to-Surface Strike Missiles, and Standard Missiles, in particular.\n The Department can and should invest in certain technology bets — e.g., space-to-ground weapons that enable deep strike, a conventional strike weapon with a 2,500 km range, surface-to-air missiles with ranges greater than 800 km that permit offensive counter-air operations from the ground, more survivable or federated tankers (though this seems incredibly challenging) — that would provide some relief to an unfavorable strike balance; likewise, it should aggressively invest (and is to some extent) in air base hardening, naval maintenance and reload station hardening, and proactive recovery capabilities across the first and second island chains.\n Still, these capabilities will not invert China’s advantage in long-range fires and counter-air out to the second island chain, especially if the US’ stealth advantage continues to decline. The PLA will further invest in extending its long-range fires and counter-air missiles, which its industrial base can likely manufacture faster than ours can. Particularly worrying are its prospective ultra-long range surface-to-air missile complexes that could hold bombers and tankers at bay. The PLA Air Force is also investing substantially in tactical aircraft modernization, trying to close the stealth gap in its fighters and bombers; this is arguably of lesser concern, as air operations are noisy, space-based air moving target indication may permit tracking and targeting of even fighter-sized aircraft in the future, and these aircraft would still be highly vulnerable on the ground. Still, cruise missiles fired from the PLA’s bomber fleets are real threats to naval and air bases in Guam, Australia, and elsewhere in the southwest Pacific. Both the US and PLA air forces will invest heavily in autonomous aircraft over the next decade; this may save pilots’ lives, but it isn’t likely to shift the military balance, as autonomous air capabilities are unlikely to substantially affect kill:death ratios in air combat operations across the western Pacific, most of which involve over-the-horizon engagement.\n The US is currently building out diverse bases across the western Pacific and investing in large missile defense complexes in key nodes like Guam to increase the resiliency of its strike forces. These will come online in the 2030s but will have limited effect for sustaining naval, air, and ground operations. While diverse basing would improve survivability, many of these bases would remain generally vulnerable to the PLA’s bomber and missile strikes. Their diffusion would also complicate aircraft recovery and logistics operations and limit operational tempo. Large missile defense complexes, meanwhile, are likely to be rendered inoperable within the first few weeks of the war.\n The PLA’s concentration of bases in mainland China, by contrast, will continue to generate key advantages. It will allow concentration and protection of its strike and counter-air forces; it will also allow the PLA to invest in ground-based ballistic missiles and launchers that are more cost-effective than the global naval and air strike capacity that the US relies upon. While US airborne and sea-based systems are incredible technologies, they are expensive, difficult to mass-produce, easily targeted when forward-deployed in the western Pacific, and logistically demanding.\n America’s submarines are a delicate advantage\n The US compensates for these disadvantages with steep advantages in attack submarine capability . Whereas its surface fleet is easily tracked and targeted within the second island chain, the US Navy’s submarines are much more clandestine and must be hunted by the PLA Navy’s less capable submarines, anti-submarine warfare aircraft, and helicopters. US attack submarines have substantial missile inventories and torpedo loadout; they are therefore responsible for sinking large proportions of the PLA surface and subsurface navy in the early phases of a war, including landing ships that carry troops and armored vehicles and the large surface combatants that defend these ships.\n Today, these submarines are extremely difficult to track, though the PLA Navy’s seabed sensing and improved anti-submarine warfare capability will permit more consistent triangulation of submarines targeting ships within the shallow interior of the first island chain in the next decade. Luckily for the US Navy, anti-submarine warfare cannot today be reliably executed at standoff range, thus requiring long-duration proximate platforms to detect, track, and ultimately sink enemy submarines. PLA Navy destroyers, frigates, helicopters, and patrol aircraft are easily tracked and targeted by the US armed forces, limiting their efficacy in detecting US attack submarines before they fire their torpedoes and missiles. Attack submarines are something of a single-play capability, however; US submarines become substantially less useful after they expend their munitions, because they must slowly return to specialized docks for reloading. As they transit back to port and during rearming, they are operationally irrelevant for an extended time period and vulnerable.\n Attack submarines face other threats too: The PLA Navy is making strides in submarine quieting that will enable its submarines to hunt for US submarines in pelagic waters in the late 2030s and 2040s. The major concern for US attack submarines, however, is near-term inventory; the retirement of the Los Angeles -class submarine and slow build of its Virginia -class successor will produce a big dip in US attack submarine capacity in the early 2030s. Functionally, this means that fewer submarines will be available to US Pacific Command to sink the PLA Navy’s armada as it undertakes amphibious operations.\n In a Taiwan Strait scenario, US aircraft carriers, destroyers, and frigates are unlikely to deploy within the first island chain within the initial phase of operations. Their impact in the next 5-10 years is therefore limited to containment of the PLA Navy within the western Pacific until the PRC’s counter-intervention capabilities are degraded. The US’ ability to disrupt the PLA’s anti-surface kill chains should increase in absolute terms in the 2030s, but surface naval assets are among the easiest targets to track, making them mostly useful for sea control operations around the second and third island chains over the next two decades. US naval planners have long devised to contain naval and commercial vessels originating from and headed to China in the Strait of Malacca in such a contingency, for example; the PLA Navy, meanwhile, has the ambition and industrial capacity to build a globally deployable blue water Navy to contest US supply lines across the Pacific and Indian oceans. These operations and capabilities would be of only peripheral importance to the battle in the Taiwan Strait but may still be relevant if the war were to extend to other locales or reduce to a contest of national coercion. This horizontal escalation is likely to occur, but the war’s victory condition is ultimately the conquest of Taiwan.\n Regardless, PLA Navy surface forces will be highly vulnerable to US surface and subsurface strikes, whether bottled up within the first island chain or adventuring beyond it. Like US naval forces, they cannot be reliably reloaded or repaired at sea, limiting their efficacy after they’ve expended their munitions or taken missile or torpedo hits. Both the US and PLA naval buildups, therefore, represent competitive malinvestment strategies in a Taiwan Strait scenario. If the US or PLA Navies develop and operationalize shipboard directed energy technologies that can defeat missile barrages in the 2030s, this would substantially improve the survivability of these ships, though the same technology can presumably be deployed to airbases, which are capable of higher sortie rates. Such an advance would presumably favor the US military more than the PLA, because the former’s naval and air forces provide most of its firepower and counter-air support but are highly vulnerable to adversary missiles.\n By contrast, asymmetric naval capabilities that can be predeployed to Taiwan — naval mines, coastal defense missiles, surface drones, subsurface drones, and harnessed torpedoes — should be highly effective against PRC naval forces, especially in the near term. If the United States were to reliably preposition or transfer such",
+   "audio": "https://substackcdn.com/image/fetch/$s_!Lb8m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f7aa4b2-e834-408a-b18f-162bd9b3a8bb_1152x648.jpeg",
+   "duration": null,
+   "thumb": null,
+   "metrics": {
+    "likes": 162,
+    "comments": 21,
+    "shares": 15
+   },
+   "id": "bcdc778e619f",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2139004020618653848",
+   "platform": "x",
+   "kind": "post",
+   "title": "I bet I could eat this building https://x.com/Noahpinion/status/2139004020618653848/photo/…",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T14:21:13Z",
+   "original": "I bet I could eat this building https://x.com/Noahpinion/status/2139004020618653848/photo/1",
+   "metrics": {
+    "views": 10364,
+    "likes": 34,
+    "comments": 8,
+    "shares": 1
+   },
+   "id": "b4d407b83d62",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2139001537326440855",
+   "platform": "x",
+   "kind": "post",
+   "title": "A lot of theorizing about AI safety just ends up being this: https://x.com/Noahpinion/stat…",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T14:11:21Z",
+   "original": "A lot of theorizing about AI safety just ends up being this: https://x.com/Noahpinion/status/2139001537326440855/photo/1",
+   "metrics": {
+    "views": 12373,
+    "likes": 144,
+    "comments": 5,
+    "shares": 10
+   },
+   "id": "e1f1afaf1b87",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/packyM/status/2139000665795928537",
+   "platform": "x",
+   "kind": "post",
+   "title": "Read All the Good News That's Fit to Print™️ in this week's Weekly Dose from @notboringco,…",
+   "author": "@packyM",
+   "published": "2027-01-01T14:07:54Z",
+   "original": "Read All the Good News That's Fit to Print™️ in this week's Weekly Dose from @notboringco, presented by @TitanCoaches with video by @runwayml.  \n\nhttps://www.notboring.co/p/weekly-dose-of-optimism-226",
+   "metrics": {
+    "views": 1638,
+    "likes": 4,
+    "comments": 1,
+    "shares": 0
+   },
+   "id": "25bf666b8554",
+   "person": "notboring",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/packyM/status/2138999163668824378",
+   "platform": "x",
+   "kind": "post",
+   "title": "WHAT A YEAR FOR THE OPTIMISTS https://x.com/packyM/status/2138999163668824378/video/1",
+   "author": "@packyM",
+   "published": "2027-01-01T14:01:55Z",
+   "original": "WHAT A YEAR FOR THE OPTIMISTS https://x.com/packyM/status/2138999163668824378/video/1",
+   "metrics": {
+    "views": 4492,
+    "likes": 21,
+    "comments": 3,
+    "shares": 3
+   },
+   "id": "4bd3b41532d9",
+   "person": "notboring",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://www.notboring.co/p/weekly-dose-of-optimism-226",
+   "platform": "podcast",
+   "kind": "podcast",
+   "title": "Weekly Dose of Optimism #226",
+   "author": "Not Boring by Packy McCormick",
+   "published": "2027-01-01T13:58:40Z",
+   "original": "Cover Image by Runway Hi friends 👋,\n Happy Friday, Happy New Year, and welcome to the 226th Weekly Dose of Optimism! \n We finally have a slow week (which in 2026 means just the biggest week in the history of mathematics)! We’ll keep it tight, focus on the 2026 in Optimism video, and let you get back to sleep. \n Rest up. It’s going to be an incredible 2027. Thank you all for letting me do the greatest job in the universe. \n Let’s get to it. \n This week’s Weekly Dose is brought to you by… Titan \n Every top athlete has a coach. So do most top founders. They just don’t talk about it. But these four did: \n Cam Pye scaled Unnatural (a not boring capital company!) from Series A to a $1.15B sale \n\n Tanay Kothari grew Wispr Flow’s ARR 150x in 12 mo \n\n Alex Atallah took OpenRouter from Seed to a $7.5B exit \n\n Marty Kausas scaled Pylon’s ARR 5.35x in <12 mo \n\n This year, Titan helped 250+ Series A to C founders find their coach including CEOs of WisprFlow, OpenRouter, Pylon, Nooks, Zbiotics, and more. If you’re a founder who’s curious about what you’re missing: \n Apply to get matched with a Titan coach \n (1) 2026 In Optimism\n Not Boring x Runway \n packy2026 has been an unbelievable year. We started writing the Weekly Dose in 2022 because the world was feeling pessimistic, markets were crushed, people thought that tech was dead, and those who thought it was still alive wanted to kill it. We had no hope for new nuclear, reindustrialization was nascent, ChatGPT hadn’t come out, Starship didn’t exist, many of the companies that have become Dose favorites were yet to be born, GLP-1s weren’t a thing, and neither were so many of the therapeutics we’ve highlighted in the Dose. \n More has happened this year than in the past handful combined, and it’s only going to get more incredible from here. \n Before looking forward, take a couple minutes to look back.\n (2) Mysterious Mathematician May Be Unifying Math + OpenAI Joins the Party on NYE \n Over Christmas break in 1966, Robert Langlands ran into André Weil in a hallway at Princeton . Weil suggested he write down some of the ideas he’d been telling him about, which he did, and his 17 handwritten pages kicked off the Langlands Program, math’s Grand Unified Theory.\n Sixty years later, over another Christmas break far in Langlands’ future, a github user going by constantterm anonymously dropped 18,164,373 lines of Lean code on GitHub claiming to have proved a big chunk of it .\n The wild oversimplification (I had AI explain this to me, only fair since consttantterm used AI for the math) is that two seemingly completely unrelated branches of math, number theory and harmonic analysis, describe a lot of the same things. Which means that you might be able to take a problem people have been banging their heads against for hundreds of years in one and solve it in the other.\n Arena Physica CEO Pratap Ranade explains more here .\n For a sense of how big a deal this would be, Andrew Wiles proved just one little piece of the Langlands Program in 1994, connecting certain elliptic curves to modular forms, and out popped a proof to Fermat’s Last Theorem , which had been open for 357 years.\n Five weeks ago, we led the Dose with the Riemann Hypothesis. Here, the Grand Riemann Hypothesis gets two words, “grand Riemann,” in the middle of a sentence that contains two “etc.”s. \n And look, I am a dumbass, so this is way above my pay grade, but Stanford math professor Jared Duker Lichtman replied to a tweet saying that this was the math breakthrough of the century by saying that nope, it’s actually much bigger, on par with the creation of calculus. \n @apples_jimmy No, Riemann was the math breakthrough of the century.\\n\\nThis is a different beast entirely, on par (if not surpassing) the creation of calculus almost 400 years ago, transcending subfields of math.\",\"username\":\"jdlichtman\",\"name\":\"Jared Duker Lichtman\",\"profile_image_url\":\"https://pbs.substack.com/profile_images/1846780970428780544/2vRj6h54_normal.jpg\",\"date\":\"2026-12-30T10:19:33.000Z\",\"photos\":[],\"quoted_tweet\":{},\"reply_count\":27,\"retweet_count\":79,\"like_count\":1051,\"impression_count\":111304,\"expanded_url\":null,\"video_url\":null,\"video_preview_media_key\":null,\"belowTheFold\":true}\" data-component-name=\"Twitter2ToDOM\"> Apparently, where calculus gave us a common language for describing seemingly unrelated phenomena like the motion of planets and the growth of populationsm Langlands might give us a common language for seemingly unrelated branches of mathematics itself.\n NYE Update: Not to be outdone, OpenAI updated its math repo in the last few hours of 2026 with 55 AI-generated papers, which I will use my AI to summarize (AI text in blue). \n OpenAI claims solutions to some of the hardest open problems in math and physics—including stable blowups in the 3D Navier–Stokes equations, the Grand Riemann Hypothesis and a huge slice of the Langlands program, and a disproof of Roger Penrose’s cosmic censorship conjectures (meaning singularities don’t always hide politely behind black hole event horizons). None of it is peer-reviewed yet and mathematicians still have a mountain of checking to do, though Caltech physicist John Preskill already noted that if the cosmic censorship paper holds up, it settles a 1997 bet he and Kip Thorne made with Stephen Hawking—adding that while Thorne called it a challenge for the next generation of physicists, \"neither one of us anticipated what that next generation would be.\" \n All three physics results tell the same story about continuum classical physics hitting its limits : \n Gravity (General Relativity): Spacetime can tear open into naked singularities from smooth waves. \n\n Fluids (3D Navier–Stokes): The 200-year-old equations for water and air can stably “blow up” to infinite velocity in finite time—meaning our smooth-fluid math breaks down and hands off to atomic-scale physics. \n\n Newtonian gravity: Even simple point-mass orbits can fling particles to infinity in finite time. \n\n Meanwhile, the Langlands / Grand Riemann Hypothesis half of the drop points in the opposite direction—toward a deeper hidden unity underneath mathematics, connecting prime numbers, algebra, and geometry into one giant Rosetta Stone. \n Bottom line: If verified, it doesn’t mean the real universe is about to glitch out tomorrow—it means our classical maps of reality have bigger holes in them than we hoped, and we just got a much sharper map of where the next layer of physics (quantum gravity) has to be. \n Ho ho hooooo boy 2027 is going to be fun. \n (3) Tesla Unveils Optimus Gen 3 \n Tesla \n Last week, someone replied to the Dose (which featured the Starship double-catch and Neuralink Blindsight) and said that I was too much of an Elon stan. I’m not sure what to say, other than that I would be more than happy to include other companies making Statue of Liberty-sized rockets fully reusable and restoring sight to the blind (and have included stories on Science Corp doing just that). \n I thought I’d at least be able to make that reader happy and not include any Elon Co stories this week, and then… Tesla unveiled its Optimus Gen 3 humanoid in a video that shows two humanoid robots playing soccer against each other outside with no teleop. \n I’m starting to believe the growing chorus of folks who are saying that 2027 is finally going to be the year of robots. \n Energy ✅\n Intelligence ✅\n Dexterity 🔜\n Then, we can make pretty much anything we can dream of… even if we’re not Elon.\n (4) FDA-Cleared Alzheimer’s Blood Test Corrects 3/4 Misdiagnoses \n JAMA/WashU \n You know how much we hate cancer here at the Dose, but we’re no one-trick ponies. We hate Alzheimer’s, too. My grandmother had it and my family getting it is my biggest fear. \n Unfortunately, it’s been a good few weeks for Alzheimer’s (the disease, so bad for us humans), with Casey Handmer turning the models on Alzheimer’s research papers and finding an absurd amount of fraud . We can’t beat Alzheimer’s - already a hard enough challenge - with fake research. \n So I was happy to see some bad news for Alzheimer’s (the disease, good news for us) this week, when WashU researchers published the validation dataset behind their CSN’s FDA-cleared Alzheimer’s blood test in JAMA Neurology. The researchers tested the test across 3,300+ patients in four countries, and found that the blood draw accurately detected brain amyloid pathology and corrected roughly 3 out of 4 cases that clinicians initially misdiagnosed. \n While there is still no cure, the earlier signs of the disease are discovered, the more doctors can do. A blood test is a much easier way to test than the current invasive PET scans and spinal taps, which means that hopefully more people will get tested earlier. The longer doctors can hold off decline, the better chance people impacted by Alzheimer’s have to be ready for a cure when it does arrive. \n (5) It’s An Optimist’s World\n Just a little reminder heading into 2027. It’s an optimists world. \n Let’s go make it great. \n That’s all for today and for 2026. Now get off the internet and celebrate.\n Thanks to Aman and Sehaj tracking down the most optimistic stories on the internet!\n We’ll be back in your inbox next week.\n Thanks for reading,\n Packy",
+   "audio": "https://substackcdn.com/image/fetch/$s_!FHUT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc6af162e-212b-424c-8653-225c640f2735_1200x600.gif",
+   "duration": null,
+   "thumb": null,
+   "metrics": {
+    "likes": 108,
+    "comments": 5,
+    "shares": 3
+   },
+   "id": "fb19b41f3262",
+   "person": "notboring",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2138977330886590929",
+   "platform": "x",
+   "kind": "post",
+   "title": "Today in \"unconvincing charts\"...try moving the starting point just one year forward in ti…",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T12:35:10Z",
+   "original": "Today in \"unconvincing charts\"...try moving the starting point just one year forward in time! https://x.com/Noahpinion/status/2138977330886590929/photo/1",
+   "metrics": {
+    "views": 32736,
+    "likes": 147,
+    "comments": 9,
+    "shares": 7
+   },
+   "id": "585d0c3a869d",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2138975462248620340",
+   "platform": "x",
+   "kind": "post",
+   "title": "This distinction goes back to ancient times, of course. Samurai were individualistic warri…",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T12:27:45Z",
+   "original": "This distinction goes back to ancient times, of course. Samurai were individualistic warriors who would focus on fighting duels, while American soldiers marched and fired in ranks.\n\nThis is why Japan developed an individualistic society, and America a conformist one.",
+   "metrics": {
+    "views": 6743,
+    "likes": 66,
+    "comments": 5,
+    "shares": 3
+   },
+   "id": "4f8eb4657c1d",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/PeterZeihan/status/2138967274744598795",
+   "platform": "x",
+   "kind": "post",
+   "title": "Now that we’ve laid the foundation for modern monetary theory and the economic models of t…",
+   "author": "@PeterZeihan",
+   "published": "2027-01-01T11:55:13Z",
+   "original": "Now that we’ve laid the foundation for modern monetary theory and the economic models of today, let’s look at a country that is taking a stab at some long-overdue updates: The United Kingdom.\n\nWatch full video: https://bit.ly/4g0a0WU https://x.com/PeterZeihan/status/2138967274744598795/photo/1",
+   "metrics": {
+    "views": 9701,
+    "likes": 25,
+    "comments": 1,
+    "shares": 2
+   },
+   "id": "9e10f1b7f169",
+   "person": "zeihan",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2138956420477255682",
+   "platform": "x",
+   "kind": "post",
+   "title": "AI is Japanese https://twitter.com/SpencrGreenberg/status/2138604874820452400",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T11:12:05Z",
+   "original": "AI is Japanese https://twitter.com/SpencrGreenberg/status/2138604874820452400",
+   "metrics": {
+    "views": 13110,
+    "likes": 52,
+    "comments": 2,
+    "shares": 3
+   },
+   "id": "8d494f4fd6d8",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2138955956213961041",
+   "platform": "x",
+   "kind": "post",
+   "title": "There isn't enough nostalgia for the 2000s https://twitter.com/frutigerairtaro/status/2138…",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T11:10:14Z",
+   "original": "There isn't enough nostalgia for the 2000s https://twitter.com/frutigerairtaro/status/2138953383079718933",
+   "metrics": {
+    "views": 11857,
+    "likes": 34,
+    "comments": 2,
+    "shares": 3
+   },
+   "id": "3c9a8af8bba9",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2138954615777280226",
+   "platform": "x",
+   "kind": "post",
+   "title": "One interesting difference between Japan and the U.S. is that anime constantly creates new…",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T11:04:54Z",
+   "original": "One interesting difference between Japan and the U.S. is that anime constantly creates new IPs, while Hollywood recycles a few old IPs ad infinitum. \n\nThis is because Japanese culture is creative, while American culture is imitative and conformist. https://twitter.com/KaylaSaysMore/status/2138375653015662800",
+   "metrics": {
+    "views": 24552,
+    "likes": 555,
+    "comments": 50,
+    "shares": 56
+   },
+   "id": "6d391655729b",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2138953724705865881",
+   "platform": "x",
+   "kind": "post",
+   "title": "I support Slacker AI https://twitter.com/AISafetyMemes/status/2138882717546889622",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T11:01:22Z",
+   "original": "I support Slacker AI https://twitter.com/AISafetyMemes/status/2138882717546889622",
+   "metrics": {
+    "views": 19847,
+    "likes": 46,
+    "comments": 2,
+    "shares": 1
+   },
+   "id": "42adb80a6d7a",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2138951999525638467",
+   "platform": "x",
+   "kind": "post",
+   "title": "If Korean girls are the Bene Gesserit, Clavicular is the Kwisatz Haderach https://twitter.…",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T10:54:31Z",
+   "original": "If Korean girls are the Bene Gesserit, Clavicular is the Kwisatz Haderach https://twitter.com/WikifirstPost/status/2138366939646836957",
+   "metrics": {
+    "views": 27349,
+    "likes": 211,
+    "comments": 15,
+    "shares": 4
+   },
+   "id": "9bda205c52ad",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2138951159284928737",
+   "platform": "x",
+   "kind": "post",
+   "title": "Being a fox extracts information from prices, being a hedgehog adds information to prices",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T10:51:10Z",
+   "original": "Being a fox extracts information from prices, being a hedgehog adds information to prices",
+   "metrics": {
+    "views": 19506,
+    "likes": 20,
+    "comments": 4,
+    "shares": 1
+   },
+   "id": "5dce756bbb82",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=DPhMEhETwuY",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "MMT and You, Part 3: The UK and Constitutions || Peter Zeihan",
+   "author": "Zeihan on Geopolitics",
+   "published": "2027-01-01T10:45:07Z",
+   "original": "Now that we’ve laid the foundation for modern monetary theory and the economic models of today, let’s look at a country that is taking a stab at some long-overdue updates: The United Kingdom.\n\nJoin the Patreon here: https://www.patreon.com/PeterZeihan\n\nWhere to find more?\nJoin the Patreon: https://www.patreon.com/PeterZeihan\nSubscribe to the Newsletter: https://bit.ly/3NyQu4l\nSubscribe to the YouTube Channel: https://bit.ly/3Ny9UXb\nListen to the Podcast: https://spoti.fi/3iJyNEe\nZeihan on Geopolitics website: https://zeihan.com/\nPurchase the Webinars Here: https://zeihan-on-geopolitics.myshopify.com/collections/all\n\nWhere to find me on Social Media?\nPatreon: https://bit.ly/3ZKMm9D\nTwitter: https://bit.ly/3E1E95D\nLinkedIn: https://bit.ly/3zJAW8b\nInstagram: http://bit.ly/3IW2mgp\nFacebook: http://bit.ly/3ZIAjHk\n\n#economy #economics #economicnews #economicupdates #unitedkingdom #uk #geopolitics #peterzeihan",
+   "thumb": "https://i.ytimg.com/vi/DPhMEhETwuY/hqdefault.jpg",
+   "video_id": "DPhMEhETwuY",
+   "metrics": {
+    "views": 123089,
+    "likes": 2783
+   },
+   "id": "ad07449ba040",
+   "person": "zeihan",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/Noahpinion/status/2138909793750270106",
+   "platform": "x",
+   "kind": "post",
+   "title": "👇👇👇 https://twitter.com/StevenGlinert/status/2138851189521281245",
+   "author": "@Noahpinion",
+   "published": "2027-01-01T08:06:48Z",
+   "original": "👇👇👇 https://twitter.com/StevenGlinert/status/2138851189521281245",
+   "metrics": {
+    "views": 11261,
+    "likes": 43,
+    "comments": 1,
+    "shares": 4
+   },
+   "id": "a2eb861f6937",
+   "person": "noahpinion",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2138899035448611061",
+   "platform": "x",
+   "kind": "post",
+   "title": "Happy 2027. This year will be a banger!",
+   "author": "@elonmusk",
+   "published": "2027-01-01T07:24:03Z",
+   "original": "Happy 2027. This year will be a banger!",
+   "metrics": {
+    "views": 6898682,
+    "likes": 394723,
+    "comments": 21429,
+    "shares": 43033
+   },
+   "id": "e76d521f50e4",
+   "person": "elonmusk",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/BillAckman/status/2138889207724872135",
+   "platform": "x",
+   "kind": "post",
+   "title": "One of the greatest matches ever. Four minutes of highlights will make your new year. http…",
+   "author": "@BillAckman",
+   "published": "2027-01-01T06:45:00Z",
+   "original": "One of the greatest matches ever. Four minutes of highlights will make your new year. https://twitter.com/alltennisclips/status/2138627892485534098",
+   "metrics": {
+    "views": 386904,
+    "likes": 2242,
+    "comments": 93,
+    "shares": 110
+   },
+   "id": "c7989927e371",
+   "person": "ackman",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/packyM/status/2138862916715872261",
+   "platform": "x",
+   "kind": "post",
+   "title": "Hi, I’m Packy mccormick and I’m wishing you a happy new year.",
+   "author": "@packyM",
+   "published": "2027-01-01T05:00:32Z",
+   "original": "Hi, I’m Packy mccormick and I’m wishing you a happy new year.",
+   "metrics": {
+    "views": 12867,
+    "likes": 153,
+    "comments": 19,
+    "shares": 4
+   },
+   "id": "e1bd7b8c3332",
+   "person": "notboring",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/bgurley/status/2138789150711267802",
+   "platform": "x",
+   "kind": "post",
+   "title": "China's new draft AI law goes out of its way to protect open-source models. Recognizing th…",
+   "author": "@bgurley",
+   "published": "2027-01-01T00:07:24Z",
+   "original": "China's new draft AI law goes out of its way to protect open-source models. Recognizing that open models are the most competitive (read low-cost producer) means their AI will be the most globally competitive. \n\nThe lobbying groups of the proprietary AI companies in the US aim to hinder open-models. While this would help \"their\" business it would be a massive blow for global American competitiveness.\n\nMore here: https://t.co/5lVsUOLqw3",
+   "metrics": {
+    "views": 43176,
+    "likes": 567,
+    "comments": 32,
+    "shares": 114
+   },
+   "id": "b144ffe3ff9d",
+   "person": "bg2",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/lexfridman/status/2138780129774158129",
+   "platform": "x",
+   "kind": "post",
+   "title": "Here's the links for my conversation with Bruce Schneier:",
+   "author": "@lexfridman",
+   "published": "2026-12-31T23:31:34Z",
+   "original": "Here's the links for my conversation with Bruce Schneier:\n\nYouTube: https://youtube.com/watch?v=NljjYWP_4g0\n\nSpotify: https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL\n\nPodcast: https://lexfridman.com/podcast https://x.com/lexfridman/status/2138780129774158129/photo/1",
+   "metrics": {
+    "views": 33073,
+    "likes": 75,
+    "comments": 3,
+    "shares": 7
+   },
+   "id": "ae11d3d834a2",
+   "person": "lexfridman",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/lexfridman/status/2138780127794209254",
+   "platform": "x",
+   "kind": "post",
+   "title": "Here's my conversation with Bruce Schneier, a legendary cryptographer and security expert,…",
+   "author": "@lexfridman",
+   "published": "2026-12-31T23:31:33Z",
+   "original": "Here's my conversation with Bruce Schneier, a legendary cryptographer and security expert, all about the insane progress of AI in cryptography, encryption, hacking, software exploits, backdoors, spying, and social engineering.\n\n2027 is going to be a wild-ride of a year for humanity, both terrifying and exciting. The good news is we're all in this together. LFG!!!!! I love you all ❤️ Happy New Year!!!!!!!!!!!!!!!\n\nIt's here on X in full and is up everywhere else (see comment).\n\nTimestamps:\n0:00 - Introduction\n0:48 - AI and cybersecurity\n9:44 - NSA and credential stealing\n16:07 - Can AI break cryptography?\n44:25 - Encryption predictions for 2027\n53:45 - NSA power and secret hacking tools\n1:03:27 - Edward Snowden\n1:08:04 - Mass surveillance and privacy\n1:21:01 - Recent widespread system outages\n1:30:27 - AI existential risk\n1:37:14 - Security theater\n1:44:53 - Passwords\n1:55:40 - Bitcoin and cryptocurrency\n1:58:55 - Hacking social systems\n2:08:08 - Hacking political systems\n2:17:06 - Backdoors in hardware and software\n2:32:23 - What makes humans special",
+   "metrics": {
+    "views": 246473,
+    "likes": 3752,
+    "comments": 212,
+    "shares": 537
+   },
+   "id": "2f2c82cc1fd7",
+   "person": "lexfridman",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/pmarca/status/2138779418080534792",
+   "platform": "x",
+   "kind": "post",
+   "title": "Watch this! CHRONOVISOR — go in cold, turn out the lights, press play, read about it after…",
+   "author": "@pmarca",
+   "published": "2026-12-31T23:28:44Z",
+   "original": "Watch this! CHRONOVISOR — go in cold, turn out the lights, press play, read about it after. 10/10, I highly recommend. https://watch.grasshopperfilm.com/films/chronovisor",
+   "metrics": {
+    "views": 218081,
+    "likes": 1526,
+    "comments": 97,
+    "shares": 96
+   },
+   "id": "7c6622c86d0c",
+   "person": "andreessen",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+   "author": "Lex Fridman",
+   "published": "2026-12-31T23:18:28Z",
+   "original": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker's Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more secure.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep508-sb\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\n\n*Transcript:*\nhttps://lexfridman.com/bruce-schneier-transcript\n\n*CONTACT LEX:*\n*Feedback* - give feedback to Lex: https://lexfridman.com/survey\n*AMA* - submit questions, videos or call-in: https://lexfridman.com/ama\n*Hiring* - join our team: https://lexfridman.com/hiring\n*Other* - other ways to get in touch: https://lexfridman.com/contact\n\n*EPISODE LINKS:*\nBruce's Website: https://www.schneier.com\n\n*SPONSORS:*\nTo support this podcast, check out our sponsors & get discounts:\n*GiveDirectly:* Direct donations to people living in extreme poverty.\nGo to https://lexfridman.com/s/givedirectly-ep508-sb\n*Crosby:* AI law firm for commercial contracts.\nGo to https://lexfridman.com/s/crosby-ep508-sb\n*Fin:* AI agent for customer service.\nGo to https://lexfridman.com/s/fin-ep508-sb\n*LMNT:* Zero-sugar electrolyte drink mix.\nGo to https://lexfridman.com/s/lmnt-ep508-sb\n*Blitzy:* AI agent for large enterprise codebases.\nGo to https://lexfridman.com/s/blitzy-ep508-sb\n*Perplexity:* AI-powered answer engine.\nGo to https://lexfridman.com/s/perplexity-ep508-sb\n\n*OUTLINE:*\n0:00 - Introduction\n0:48 - AI and cybersecurity\n9:44 - NSA and credential stealing\n16:07 - Can AI break cryptography?\n44:25 - Encryption predictions for 2027\n53:45 - NSA power and secret hacking tools\n1:03:27 - Edward Snowden\n1:08:04 - Mass surveillance and privacy\n1:21:01 - Recent widespread system outages\n1:30:27 - AI existential risk\n1:37:14 - Security theater\n1:44:53 - Passwords\n1:55:40 - Bitcoin and cryptocurrency\n1:58:55 - Hacking social systems\n2:08:08 - Hacking political systems\n2:17:06 - Backdoors in hardware and software\n2:32:23 - What makes humans special\n\n*PODCAST LINKS:*\n- Podcast Website: https://lexfridman.com/podcast\n- Apple Podcasts: https://apple.co/2lwqZIr\n- Spotify: https://open.spotify.com/episode/5yn4U22zffL8WAqm7lul8P\n- RSS: https://lexfridman.com/feed/podcast/\n- Podcast Playlist: https://youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4\n- Clips Channel: https://youtube.com/lexclips\n\n*SOCIAL LINKS:*\n- X: https://x.com/lexfridman\n- Instagram: https://instagram.com/lexfridman\n- TikTok: https://tiktok.com/@lexfridman\n- LinkedIn: https://linkedin.com/in/lexfridman\n- Facebook: https://facebook.com/lexfridman\n- Patreon: https://patreon.com/lexfridman\n- Telegram: https://t.me/lexfridman\n- Reddit: https://reddit.com/r/lexfridman",
+   "thumb": "https://i.ytimg.com/vi/NljjYWP_4g0/hqdefault.jpg",
+   "video_id": "NljjYWP_4g0",
+   "metrics": {
+    "views": 417171,
+    "likes": 3918
+   },
+   "id": "9bdda1c4f524",
+   "person": "lexfridman",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://x.com/BillAckman/status/2138768947461910809",
+   "platform": "x",
+   "kind": "post",
+   "title": "NYC K-12  education is a crime scene. https://twitter.com/whitneytilson/status/21385428362…",
+   "author": "@BillAckman",
+   "published": "2026-12-31T22:47:08Z",
+   "original": "NYC K-12  education is a crime scene. https://twitter.com/whitneytilson/status/2138542836249215072",
+   "metrics": {
+    "views": 98133,
+    "likes": 2330,
+    "comments": 84,
+    "shares": 203
+   },
+   "id": "b9cb577a3798",
+   "person": "ackman",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=_kMR4klZDcU",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "付鹏看华尔街的明年2027： 整体一个大的形势和格局是什么样子？",
+   "author": "解读君",
+   "published": "2026-12-31T21:47:51Z",
+   "published_approx": true,
+   "original": "【解读君重点文章】《2026普通人配置美股的稳妥 ...",
+   "thumb": "https://i.ytimg.com/vi/_kMR4klZDcU/hqdefault.jpg",
+   "video_id": "_kMR4klZDcU",
+   "metrics": {
+    "views": 16059
+   },
+   "id": "24173badc3e0",
+   "person": "fupeng",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
   {
    "url": "https://x.com/dwarkesh_sp/status/2138750388719571365",
    "platform": "x",
@@ -369,13 +1266,13 @@
    "thumb": "https://i.ytimg.com/vi/puO3vyB9EWw/hqdefault.jpg",
    "video_id": "puO3vyB9EWw",
    "metrics": {
-    "views": 11646,
-    "likes": 399
+    "views": 111464,
+    "likes": 1087
    },
    "id": "9b879b74716b",
    "person": "cathiewood",
    "fetched": "2026-12-31T21:49:57Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2138622572036276722",
@@ -521,13 +1418,13 @@
    "thumb": "https://i.ytimg.com/vi/fbpD9f8NEa4/hqdefault.jpg",
    "video_id": "fbpD9f8NEa4",
    "metrics": {
-    "views": 83873,
-    "likes": 2346
+    "views": 143639,
+    "likes": 2982
    },
    "id": "1a56baf6bc8d",
    "person": "zeihan",
    "fetched": "2026-12-31T21:49:57Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2138570356994855185",
@@ -579,14 +1476,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 365,
-    "comments": 76,
-    "shares": 63
+    "likes": 478,
+    "comments": 89,
+    "shares": 86
    },
    "id": "47b6f4b892c6",
    "person": "noahpinion",
    "fetched": "2026-12-31T21:49:57Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/BillAckman/status/2138492002157367794",
@@ -619,12 +1516,12 @@
    "thumb": "https://i.ytimg.com/vi/3QEKoQYWq6s/hqdefault.jpg",
    "video_id": "3QEKoQYWq6s",
    "metrics": {
-    "views": 30693
+    "views": 70462
    },
    "id": "550996bdef1f",
    "person": "ackman",
    "fetched": "2026-12-31T21:49:57Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2138475914967330927",
@@ -714,12 +1611,12 @@
    "thumb": "https://i.ytimg.com/vi/aAcPeWLzz2Y/hqdefault.jpg",
    "video_id": "aAcPeWLzz2Y",
    "metrics": {
-    "views": 3739
+    "views": 8770
    },
    "id": "b573c8375398",
    "person": "fupeng",
    "fetched": "2026-12-31T21:49:57Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2138446876533981523",
@@ -808,13 +1705,13 @@
    "thumb": "https://i.ytimg.com/vi/963LmxDKOQQ/hqdefault.jpg",
    "video_id": "963LmxDKOQQ",
    "metrics": {
-    "views": 44336,
-    "likes": 317
+    "views": 73553,
+    "likes": 428
    },
    "id": "3b605a6bc848",
    "person": "sv101",
    "fetched": "2026-12-31T21:49:57Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/BillAckman/status/2138428951429337474",
@@ -850,7 +1747,7 @@
    "id": "37793dafb456",
    "person": "zhangxiaojun",
    "fetched": "2026-12-31T21:49:57Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/BillAckman/status/2138418924375175597",
@@ -1015,13 +1912,13 @@
    "thumb": "https://i.ytimg.com/vi/jCzAQb0EQgE/hqdefault.jpg",
    "video_id": "jCzAQb0EQgE",
    "metrics": {
-    "views": 267528,
-    "likes": 4677
+    "views": 388504,
+    "likes": 5715
    },
    "id": "4247675b4111",
    "person": "allin",
    "fetched": "2026-12-30T21:53:29Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/theallinpod/status/2138357967594369466",
@@ -1281,13 +2178,13 @@
    "thumb": "https://i.ytimg.com/vi/WDKGigMtVZs/hqdefault.jpg",
    "video_id": "WDKGigMtVZs",
    "metrics": {
-    "views": 255087,
-    "likes": 4569
+    "views": 294462,
+    "likes": 4872
    },
    "id": "9aee24558e54",
    "person": "zeihan",
    "fetched": "2026-12-30T21:53:29Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=AY6_GD7uduQ",
@@ -1893,7 +2790,7 @@
    "id": "689be1921e1d",
    "person": "iltb",
    "fetched": "2026-12-29T21:53:29Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2137893472904319095",
@@ -1944,13 +2841,13 @@
    "thumb": "https://i.ytimg.com/vi/Z-lhCqzBEAQ/hqdefault.jpg",
    "video_id": "Z-lhCqzBEAQ",
    "metrics": {
-    "views": 139456,
-    "likes": 2957
+    "views": 143044,
+    "likes": 3004
    },
    "id": "1dbab0c8acba",
    "person": "zeihan",
    "fetched": "2026-12-29T21:53:29Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2137821454007693424",
@@ -2135,14 +3032,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 422,
-    "comments": 113,
+    "likes": 428,
+    "comments": 119,
     "shares": 51
    },
    "id": "1685a79b6085",
    "person": "noahpinion",
    "fetched": "2026-12-29T21:53:29Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2137708650168992166",
@@ -2270,12 +3167,12 @@
    "thumb": "https://i.ytimg.com/vi/oHFOit5db0A/hqdefault.jpg",
    "video_id": "oHFOit5db0A",
    "metrics": {
-    "views": 27256
+    "views": 30538
    },
    "id": "78c89230eb8c",
    "person": "howardmarks",
    "fetched": "2026-12-30T21:53:29Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=LG1FB4227xQ",
@@ -2289,12 +3186,12 @@
    "thumb": "https://i.ytimg.com/vi/LG1FB4227xQ/hqdefault.jpg",
    "video_id": "LG1FB4227xQ",
    "metrics": {
-    "views": 32974
+    "views": 40841
    },
    "id": "4c4b977b5786",
    "person": "ackman",
    "fetched": "2026-12-30T21:53:29Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/PeterZeihan/status/2137666992157126691",
@@ -2326,13 +3223,13 @@
    "thumb": "https://i.ytimg.com/vi/DqFKZ-RNics/hqdefault.jpg",
    "video_id": "DqFKZ-RNics",
    "metrics": {
-    "views": 22960,
-    "likes": 266
+    "views": 23572,
+    "likes": 274
    },
    "id": "81881b51f41a",
    "person": "cathiewood",
    "fetched": "2026-12-29T21:53:29Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/RayDalio/status/2137654829745123584",
@@ -2611,13 +3508,13 @@
    "thumb": "https://i.ytimg.com/vi/k3kW8Ida2_Q/hqdefault.jpg",
    "video_id": "k3kW8Ida2_Q",
    "metrics": {
-    "views": 257871,
-    "likes": 4850
+    "views": 264818,
+    "likes": 4933
    },
    "id": "adb2a2790202",
    "person": "zeihan",
    "fetched": "2026-12-28T21:52:01Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/BillAckman/status/2137400031506485336",
@@ -3144,14 +4041,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 205,
+    "likes": 207,
     "comments": 9,
     "shares": 19
    },
    "id": "916d9fa1006a",
    "person": "noahpinion",
    "fetched": "2026-12-28T21:52:01Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/DavidSacks/status/2137275693809676505",
@@ -3887,12 +4784,12 @@
    "thumb": "https://i.ytimg.com/vi/j7YC7KkDz-s/hqdefault.jpg",
    "video_id": "j7YC7KkDz-s",
    "metrics": {
-    "views": 65052
+    "views": 69513
    },
    "id": "11189a1b4004",
    "person": "wangyuquan",
    "fetched": "2026-12-26T21:46:46Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2136618679265804741",
@@ -4286,14 +5183,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 349,
+    "likes": 350,
     "comments": 57,
     "shares": 36
    },
    "id": "bdc36d07f041",
    "person": "noahpinion",
    "fetched": "2026-12-25T21:47:57Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2136530890415337594",
@@ -4439,13 +5336,13 @@
    "thumb": "https://i.ytimg.com/vi/QHU1URoa2JQ/hqdefault.jpg",
    "video_id": "QHU1URoa2JQ",
    "metrics": {
-    "views": 146606,
-    "likes": 1183
+    "views": 149740,
+    "likes": 1197
    },
    "id": "66c0b93f1893",
    "person": "sv101",
    "fetched": "2026-12-25T21:47:57Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2136486906045030598",
@@ -4573,14 +5470,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 107,
+    "likes": 108,
     "comments": 2,
     "shares": 1
    },
    "id": "0d8d6a55f9af",
    "person": "notboring",
    "fetched": "2026-12-25T21:47:57Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/PeterZeihan/status/2136430554857759202",
@@ -4612,13 +5509,13 @@
    "thumb": "https://i.ytimg.com/vi/ZJI1Yjqb1P0/hqdefault.jpg",
    "video_id": "ZJI1Yjqb1P0",
    "metrics": {
-    "views": 575097,
-    "likes": 8710
+    "views": 584820,
+    "likes": 8878
    },
    "id": "31e3e5500ade",
    "person": "zeihan",
    "fetched": "2026-12-25T21:47:57Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2136348131222778158",
@@ -4765,12 +5662,12 @@
    "thumb": "https://i.ytimg.com/vi/O1lAJgVBa58/hqdefault.jpg",
    "video_id": "O1lAJgVBa58",
    "metrics": {
-    "views": 429
+    "views": 479
    },
    "id": "101317de140c",
    "person": "wangyuquan",
    "fetched": "2026-12-25T21:47:57Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/naval/status/2136294647265947691",
@@ -5467,13 +6364,13 @@
    "thumb": "https://i.ytimg.com/vi/mJm3d-VPWtY/hqdefault.jpg",
    "video_id": "mJm3d-VPWtY",
    "metrics": {
-    "views": 395362,
-    "likes": 7377
+    "views": 398048,
+    "likes": 7401
    },
    "id": "faeb04e45b3d",
    "person": "zeihan",
    "fetched": "2026-12-24T21:51:26Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=4Bt0RTGzkUY",
@@ -5487,12 +6384,12 @@
    "thumb": "https://i.ytimg.com/vi/4Bt0RTGzkUY/hqdefault.jpg",
    "video_id": "4Bt0RTGzkUY",
    "metrics": {
-    "views": 4358
+    "views": 4377
    },
    "id": "ea5bf03cdf02",
    "person": "guanqingyou",
    "fetched": "2026-12-24T21:51:26Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2136002606157955165",
@@ -5532,7 +6429,7 @@
    "id": "0cad91e5dad0",
    "person": "noahpinion",
    "fetched": "2026-12-24T21:51:26Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2135979368841363664",
@@ -5849,13 +6746,13 @@
    "thumb": "https://i.ytimg.com/vi/22RCfIWi4-Y/hqdefault.jpg",
    "video_id": "22RCfIWi4-Y",
    "metrics": {
-    "views": 194164,
-    "likes": 1897
+    "views": 196125,
+    "likes": 1910
    },
    "id": "ecf7aff4de7f",
    "person": "allin",
    "fetched": "2026-12-24T21:51:26Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/packyM/status/2135900374129160367",
@@ -5964,12 +6861,12 @@
    "thumb": "https://i.ytimg.com/vi/ftvScdT1A7s/hqdefault.jpg",
    "video_id": "ftvScdT1A7s",
    "metrics": {
-    "views": 179
+    "views": 221
    },
    "id": "6e773996066f",
    "person": "liurun",
    "fetched": "2026-12-25T21:47:57Z",
-   "metrics_updated": "2026-12-30T21:53:29Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2135854869541945575",
@@ -6001,13 +6898,13 @@
    "thumb": "https://i.ytimg.com/vi/JU3QGvDjq2k/hqdefault.jpg",
    "video_id": "JU3QGvDjq2k",
    "metrics": {
-    "views": 20305,
-    "likes": 337
+    "views": 20565,
+    "likes": 340
    },
    "id": "faaee9ee486c",
    "person": "cathiewood",
    "fetched": "2026-12-23T21:51:55Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2135843518006677992",
@@ -6647,13 +7544,13 @@
    "thumb": "https://i.ytimg.com/vi/ZWs0iL9iZTY/hqdefault.jpg",
    "video_id": "ZWs0iL9iZTY",
    "metrics": {
-    "views": 525324,
-    "likes": 8422
+    "views": 527267,
+    "likes": 8436
    },
    "id": "930631b597a5",
    "person": "zeihan",
    "fetched": "2026-12-23T21:51:55Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/chamath/status/2135634530430316881",
@@ -6686,12 +7583,12 @@
    "thumb": "https://i.ytimg.com/vi/KpoNXyUoAdo/hqdefault.jpg",
    "video_id": "KpoNXyUoAdo",
    "metrics": {
-    "views": 2868
+    "views": 2898
    },
    "id": "d96c7a2a47be",
    "person": "guanqingyou",
    "fetched": "2026-12-23T21:51:55Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/what-does-jd-vance-have-to-offer",
@@ -6897,12 +7794,12 @@
    "thumb": "https://i.ytimg.com/vi/vqK4EN_nl_E/hqdefault.jpg",
    "video_id": "vqK4EN_nl_E",
    "metrics": {
-    "views": 62993
+    "views": 64081
    },
    "id": "36c56a27433d",
    "person": "howardmarks",
    "fetched": "2026-12-24T21:51:26Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=5FVlHES49gI",
@@ -7238,13 +8135,13 @@
    "thumb": "https://i.ytimg.com/vi/ZEheHVY89Iw/hqdefault.jpg",
    "video_id": "ZEheHVY89Iw",
    "metrics": {
-    "views": 567400,
-    "likes": 4616
+    "views": 582614,
+    "likes": 4697
    },
    "id": "930b8fcf8b30",
    "person": "dwarkesh",
    "fetched": "2026-12-22T21:51:01Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.dwarkesh.com/p/sergey-levine-2",
@@ -7258,14 +8155,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 140,
-    "comments": 32,
+    "likes": 143,
+    "comments": 33,
     "shares": 11
    },
    "id": "3a7f556b6628",
    "person": "dwarkesh",
    "fetched": "2026-12-22T21:51:01Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/BillAckman/status/2135418663109038261",
@@ -7377,7 +8274,7 @@
    "id": "39ef064ef1d7",
    "person": "stratechery",
    "fetched": "2026-12-22T21:51:01Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/patrick_oshag/status/2135389909531742292",
@@ -7508,7 +8405,7 @@
    "id": "3fc94692c659",
    "person": "iltb",
    "fetched": "2026-12-22T21:51:01Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=cUnYqOlvujo",
@@ -7540,13 +8437,13 @@
    "thumb": "https://i.ytimg.com/vi/E7LQVnF1yUs/hqdefault.jpg",
    "video_id": "E7LQVnF1yUs",
    "metrics": {
-    "views": 92465,
-    "likes": 2392
+    "views": 92895,
+    "likes": 2395
    },
    "id": "6e59870db387",
    "person": "zeihan",
    "fetched": "2026-12-22T21:51:01Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2135319497057640691",
@@ -8627,7 +9524,7 @@
    "id": "0f6cf29da91e",
    "person": "stratechery",
    "fetched": "2026-12-21T21:52:47Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=DyIwt3c73CE",
@@ -8640,13 +9537,13 @@
    "thumb": "https://i.ytimg.com/vi/DyIwt3c73CE/hqdefault.jpg",
    "video_id": "DyIwt3c73CE",
    "metrics": {
-    "views": 295323,
-    "likes": 6546
+    "views": 295873,
+    "likes": 6556
    },
    "id": "fd9ec53296ab",
    "person": "zeihan",
    "fetched": "2026-12-21T21:52:47Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2134959570132861259",
@@ -8682,7 +9579,7 @@
    "id": "3e26b669da0f",
    "person": "zhangxiaojun",
    "fetched": "2026-12-21T21:52:47Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2134916098726539762",
@@ -9005,7 +9902,7 @@
    "id": "79e39ac4ec78",
    "person": "sv101",
    "fetched": "2026-12-21T21:52:47Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/RayDalio/status/2134782350797996315",
@@ -9189,13 +10086,13 @@
    "thumb": "https://i.ytimg.com/vi/Ghu6Od2nCuA/hqdefault.jpg",
    "video_id": "Ghu6Od2nCuA",
    "metrics": {
-    "views": 1706730,
-    "likes": 17231
+    "views": 1753386,
+    "likes": 17597
    },
    "id": "b9e429e4d9c9",
    "person": "lexfridman",
    "fetched": "2026-12-20T21:57:43Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2134758843783524857",
@@ -10615,12 +11512,12 @@
    "thumb": "https://i.ytimg.com/vi/B1IqqyGrIp4/hqdefault.jpg",
    "video_id": "B1IqqyGrIp4",
    "metrics": {
-    "views": 111462
+    "views": 115192
    },
    "id": "5c03474976a3",
    "person": "wangyuquan",
    "fetched": "2026-12-19T21:44:23Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2134152241925992639",
@@ -10901,13 +11798,13 @@
    "thumb": "https://i.ytimg.com/vi/5MY_uE3aTmk/hqdefault.jpg",
    "video_id": "5MY_uE3aTmk",
    "metrics": {
-    "views": 744103,
-    "likes": 9512
+    "views": 746029,
+    "likes": 9521
    },
    "id": "dd1dcdfd9e06",
    "person": "allin",
    "fetched": "2026-12-19T21:44:23Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/bgurley/status/2134088490228777315",
@@ -11209,7 +12106,7 @@
    "id": "270dfadaef7e",
    "person": "stratechery",
    "fetched": "2026-12-18T21:48:46Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/Noahpinion/status/2133975489132085376",
@@ -11648,7 +12545,7 @@
    "id": "d383302b05fa",
    "person": "notboring",
    "fetched": "2026-12-18T21:48:46Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/PeterZeihan/status/2133893841308488090",
@@ -11684,7 +12581,7 @@
    "id": "db16c61b3ff7",
    "person": "stratechery",
    "fetched": "2026-12-18T21:48:46Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=DohWO-cL5Ks",
@@ -11697,13 +12594,13 @@
    "thumb": "https://i.ytimg.com/vi/DohWO-cL5Ks/hqdefault.jpg",
    "video_id": "DohWO-cL5Ks",
    "metrics": {
-    "views": 159031,
-    "likes": 3449
+    "views": 159260,
+    "likes": 3452
    },
    "id": "e7fd09bfc081",
    "person": "zeihan",
    "fetched": "2026-12-18T21:48:46Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://podcast.latepost.com/193",
@@ -11720,7 +12617,7 @@
    "id": "87af9067c7c2",
    "person": "latepost",
    "fetched": "2026-12-18T21:48:46Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2133804453341868472",
@@ -11981,12 +12878,12 @@
    "thumb": "https://i.ytimg.com/vi/uAVSj--QN3Q/hqdefault.jpg",
    "video_id": "uAVSj--QN3Q",
    "metrics": {
-    "views": 27
+    "views": 30
    },
    "id": "6e5875ab8007",
    "person": "danbin",
    "fetched": "2026-12-24T21:51:26Z",
-   "metrics_updated": "2026-12-28T21:52:01Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=UYOhVPHYmFk",
@@ -12588,13 +13485,13 @@
    "thumb": "https://i.ytimg.com/vi/AF6tK8dZGUM/hqdefault.jpg",
    "video_id": "AF6tK8dZGUM",
    "metrics": {
-    "views": 27834,
+    "views": 28097,
     "likes": 390
    },
    "id": "7d445e4a42f9",
    "person": "cathiewood",
    "fetched": "2026-12-17T21:50:56Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/chamath/status/2133567182722490424",
@@ -12649,7 +13546,7 @@
    "id": "615023cd9bcd",
    "person": "stratechery",
    "fetched": "2026-12-17T21:50:56Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=Mr7w9jPBQSo",
@@ -12662,13 +13559,13 @@
    "thumb": "https://i.ytimg.com/vi/Mr7w9jPBQSo/hqdefault.jpg",
    "video_id": "Mr7w9jPBQSo",
    "metrics": {
-    "views": 15455,
+    "views": 15506,
     "likes": 180
    },
    "id": "ebc8c762a092",
    "person": "zeihan",
    "fetched": "2026-12-17T21:50:56Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/elonmusk/status/2133467204968669661",
@@ -12930,13 +13827,13 @@
    "thumb": "https://i.ytimg.com/vi/x76YDSGtDhk/hqdefault.jpg",
    "video_id": "x76YDSGtDhk",
    "metrics": {
-    "views": 12470,
+    "views": 12501,
     "likes": 170
    },
    "id": "8505b28823bc",
    "person": "cathiewood",
    "fetched": "2026-12-16T21:52:48Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/BillAckman/status/2133304419655819456",
@@ -13481,13 +14378,13 @@
    "thumb": "https://i.ytimg.com/vi/q1nro25M6wI/hqdefault.jpg",
    "video_id": "q1nro25M6wI",
    "metrics": {
-    "views": 168118,
-    "likes": 1162
+    "views": 169292,
+    "likes": 1170
    },
    "id": "3d227045fa23",
    "person": "sv101",
    "fetched": "2026-12-16T15:50:13Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/AcquiredFM/status/2133222522590286262",
@@ -13580,7 +14477,7 @@
    "id": "28aba226c706",
    "person": "stratechery",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ZdT_Bg9SqBk",
@@ -14186,7 +15083,7 @@
    "id": "0c6313d817f4",
    "person": "iltb",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/PeterZeihan/status/2132806679511056794",
@@ -14713,12 +15610,12 @@
    "thumb": "https://i.ytimg.com/vi/DDNt5vKpK9Y/hqdefault.jpg",
    "video_id": "DDNt5vKpK9Y",
    "metrics": {
-    "views": 377058
+    "views": 381840
    },
    "id": "51b075ee0239",
    "person": "ackman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/PeterZeihan/status/2132444288793411944",
@@ -14984,7 +15881,7 @@
    "id": "4c214223d93b",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese",
@@ -15060,7 +15957,7 @@
    "id": "8ae9da1f3f5a",
    "person": "42zhangjing",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/theallinpod/status/2131635011602247902",
@@ -15345,7 +16242,7 @@
    "id": "184cff5a9a7e",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
@@ -15417,7 +16314,7 @@
    "id": "ac22593b86fc",
    "person": "zhangxiaojun",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/roundup-92-china-india-and-more",
@@ -15474,7 +16371,7 @@
    "id": "d7d9b5efc8f0",
    "person": "iltb",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
@@ -15562,12 +16459,12 @@
    "thumb": "https://i.ytimg.com/vi/zHXo0s5ljc4/hqdefault.jpg",
    "video_id": "zHXo0s5ljc4",
    "metrics": {
-    "views": 69751
+    "views": 72518
    },
    "id": "048bc508af79",
    "person": "balaji",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-30T21:53:29Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=4bjpNytN6Tc",
@@ -15638,12 +16535,12 @@
    "thumb": "https://i.ytimg.com/vi/2e2T9os6Cl8/hqdefault.jpg",
    "video_id": "2e2T9os6Cl8",
    "metrics": {
-    "views": 274
+    "views": 286
    },
    "id": "ee1ff93599b5",
    "person": "fupeng",
    "fetched": "2026-12-16T01:42:49Z",
-   "metrics_updated": "2026-12-29T21:53:29Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.noahpinion.blog/p/america-needs-safe-subways",
@@ -15677,13 +16574,13 @@
    "thumb": "https://i.ytimg.com/vi/CzFFCSy1aro/hqdefault.jpg",
    "video_id": "CzFFCSy1aro",
    "metrics": {
-    "views": 69073,
-    "likes": 340
+    "views": 69169,
+    "likes": 344
    },
    "id": "b37a92899aa5",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=0th1zYPzZ74",
@@ -15716,12 +16613,12 @@
    "thumb": "https://i.ytimg.com/vi/-5jIgaF5-rw/hqdefault.jpg",
    "video_id": "-5jIgaF5-rw",
    "metrics": {
-    "views": 165402
+    "views": 166967
    },
    "id": "84087b52a2d1",
    "person": "howardmarks",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.notboring.co/p/the-shape-of-cars-to-come",
@@ -15742,7 +16639,7 @@
    "id": "60933fef51c8",
    "person": "notboring",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=yOIcPAn4iF0",
@@ -15778,7 +16675,7 @@
    "id": "6fb46d08b451",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=JtqP8AufO64",
@@ -15792,12 +16689,12 @@
    "thumb": "https://i.ytimg.com/vi/JtqP8AufO64/hqdefault.jpg",
    "video_id": "JtqP8AufO64",
    "metrics": {
-    "views": 4658737
+    "views": 4692771
    },
    "id": "72e8d2ba4f62",
    "person": "elonmusk",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=jlxQlZbDxGE",
@@ -15829,13 +16726,13 @@
    "thumb": "https://i.ytimg.com/vi/1F9aMrQKhA0/hqdefault.jpg",
    "video_id": "1F9aMrQKhA0",
    "metrics": {
-    "views": 57510,
-    "likes": 383
+    "views": 58876,
+    "likes": 392
    },
    "id": "814b55a9dd07",
    "person": "acquired",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/friedberg/status/2129782147296981228",
@@ -15871,7 +16768,7 @@
    "id": "e08d45c80366",
    "person": "acquired",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=397MglPy5yw",
@@ -15982,12 +16879,12 @@
    "thumb": "https://i.ytimg.com/vi/fTAlWHI45oU/hqdefault.jpg",
    "video_id": "fTAlWHI45oU",
    "metrics": {
-    "views": 65529
+    "views": 65875
    },
    "id": "205d4f5ed460",
    "person": "balaji",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=6qamBMfMLTA",
@@ -16058,12 +16955,12 @@
    "thumb": "https://i.ytimg.com/vi/FooIE_R_SHg/hqdefault.jpg",
    "video_id": "FooIE_R_SHg",
    "metrics": {
-    "views": 358265
+    "views": 360484
    },
    "id": "81145d88cd42",
    "person": "balaji",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
@@ -16137,13 +17034,13 @@
    "thumb": "https://i.ytimg.com/vi/M9jLT8Q0dXM/hqdefault.jpg",
    "video_id": "M9jLT8Q0dXM",
    "metrics": {
-    "views": 93810,
+    "views": 93950,
     "likes": 272
    },
    "id": "0ee4aa11a364",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=p_HCDzpxzUI",
@@ -16217,7 +17114,7 @@
    "id": "2823125fd5d4",
    "person": "iltb",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=tra9r3Wsqzc",
@@ -16249,13 +17146,13 @@
    "thumb": "https://i.ytimg.com/vi/YRm4UuK-_tY/hqdefault.jpg",
    "video_id": "YRm4UuK-_tY",
    "metrics": {
-    "views": 30593,
-    "likes": 199
+    "views": 30731,
+    "likes": 200
    },
    "id": "620535ce2d9b",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://podcast.latepost.com/192",
@@ -16272,7 +17169,26 @@
    "id": "dbd3d73b8daf",
    "person": "latepost",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=UzAz4gBwKRM",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "董广阳X管清友：中国消费的下半场——谁在出清？谁在重生？",
+   "author": "太学TAIXUE",
+   "published": "2026-12-02T21:48:24Z",
+   "published_approx": true,
+   "original": "白酒销量从1400万吨落到300万吨，零食龙头在五万家店的巅峰掉头，调味品龙头从百倍估值跌回原地。上半场透支的，下半场都要 ...",
+   "thumb": "https://i.ytimg.com/vi/UzAz4gBwKRM/hqdefault.jpg",
+   "video_id": "UzAz4gBwKRM",
+   "metrics": {
+    "views": 9889
+   },
+   "id": "695fd4a7081c",
+   "person": "guanqingyou",
+   "fetched": "2027-01-01T21:47:47Z",
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
@@ -16286,14 +17202,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 484,
+    "likes": 487,
     "comments": 113,
     "shares": 78
    },
    "id": "de23576704ff",
    "person": "dwarkesh",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/balajis/status/2128168902454919501",
@@ -16383,12 +17299,12 @@
    "thumb": "https://i.ytimg.com/vi/roIJnJxpKFc/hqdefault.jpg",
    "video_id": "roIJnJxpKFc",
    "metrics": {
-    "views": 4552
+    "views": 4808
    },
    "id": "47bcddabeaf0",
    "person": "liurun",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=oeSZJT2WISo",
@@ -16402,12 +17318,12 @@
    "thumb": "https://i.ytimg.com/vi/oeSZJT2WISo/hqdefault.jpg",
    "video_id": "oeSZJT2WISo",
    "metrics": {
-    "views": 197506
+    "views": 205651
    },
    "id": "0918ba9b85ee",
    "person": "ackman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=-c2zvob2TN0",
@@ -16502,7 +17418,7 @@
    "id": "d9755726b2f7",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/lexfridman/status/2127898763914076406",
@@ -16553,13 +17469,13 @@
    "thumb": "https://i.ytimg.com/vi/69lmLakvDdE/hqdefault.jpg",
    "video_id": "69lmLakvDdE",
    "metrics": {
-    "views": 1526134,
-    "likes": 12156
+    "views": 1535392,
+    "likes": 12220
    },
    "id": "77b0cd1f7b0c",
    "person": "lexfridman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=wSgAQdWnWsw",
@@ -16633,7 +17549,7 @@
    "id": "0c3e72e31dc2",
    "person": "zhangxiaojun",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ptwS_o3JcRg",
@@ -16669,7 +17585,7 @@
    "id": "708e3c1fc12e",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://podcast.latepost.com/191",
@@ -16686,7 +17602,7 @@
    "id": "31622618f132",
    "person": "latepost",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/benthompson/status/2126809567665561909",
@@ -16760,7 +17676,7 @@
    "id": "899d891e2168",
    "person": "42zhangjing",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
@@ -16774,14 +17690,14 @@
    "duration": null,
    "thumb": null,
    "metrics": {
-    "likes": 211,
+    "likes": 212,
     "comments": 45,
     "shares": 17
    },
    "id": "ee98a806290f",
    "person": "dwarkesh",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-221",
@@ -16819,7 +17735,7 @@
    "id": "cfc69e956e44",
    "person": "sv101",
    "fetched": "2026-12-16T01:33:47Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://x.com/karpathy/status/2125779541952246039",
@@ -16871,12 +17787,12 @@
    "thumb": "https://i.ytimg.com/vi/zWeT91uH7LI/hqdefault.jpg",
    "video_id": "zWeT91uH7LI",
    "metrics": {
-    "views": 855561
+    "views": 856900
    },
    "id": "413d0a08fe04",
    "person": "elonmusk",
    "fetched": "2026-12-16T21:52:48Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=TYo20zW3MCo",
@@ -16947,12 +17863,12 @@
    "thumb": "https://i.ytimg.com/vi/X5FuYnLtB6k/hqdefault.jpg",
    "video_id": "X5FuYnLtB6k",
    "metrics": {
-    "views": 127178
+    "views": 127392
    },
    "id": "f94c68f82649",
    "person": "raydalio",
    "fetched": "2026-12-16T01:42:49Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=A0_96AM9_xM",
@@ -17004,12 +17920,12 @@
    "thumb": "https://i.ytimg.com/vi/7WWndQdjG90/hqdefault.jpg",
    "video_id": "7WWndQdjG90",
    "metrics": {
-    "views": 46002
+    "views": 46054
    },
    "id": "081b56f8d315",
    "person": "andreessen",
    "fetched": "2026-12-24T21:51:26Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=5VId1hm6vFc",
@@ -17060,13 +17976,13 @@
    "thumb": "https://i.ytimg.com/vi/v1X9Fqs5a14/hqdefault.jpg",
    "video_id": "v1X9Fqs5a14",
    "metrics": {
-    "views": 473755,
-    "likes": 3321
+    "views": 474675,
+    "likes": 3325
    },
    "id": "929bcf1b47ab",
    "person": "lexfridman",
    "fetched": "2026-12-16T14:17:45Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=ql1o4IVyElU",
@@ -17118,12 +18034,12 @@
    "thumb": "https://i.ytimg.com/vi/u0orXp4i5ng/hqdefault.jpg",
    "video_id": "u0orXp4i5ng",
    "metrics": {
-    "views": 85613
+    "views": 85823
    },
    "id": "6e646c313025",
    "person": "lilu",
    "fetched": "2026-12-26T21:46:46Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   },
   {
    "url": "https://www.youtube.com/watch?v=2l1IeyEamWs",
@@ -17156,12 +18072,12 @@
    "thumb": "https://i.ytimg.com/vi/m0i8KrXzsYs/hqdefault.jpg",
    "video_id": "m0i8KrXzsYs",
    "metrics": {
-    "views": 1671
+    "views": 1677
    },
    "id": "d4cba0e3d11c",
    "person": "gaoshanwen",
    "fetched": "2026-12-27T21:46:06Z",
-   "metrics_updated": "2026-12-31T21:49:57Z"
+   "metrics_updated": "2027-01-01T21:47:47Z"
   }
  ]
 }
