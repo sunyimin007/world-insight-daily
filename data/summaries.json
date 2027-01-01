@@ -13200,5 +13200,664 @@
   ],
   "source_quality": "partial",
   "model": "claude-scheduled-task"
+ },
+ "3d7254383edc": {
+  "title_zh": "有人公开主张把控制权交给AI",
+  "one_liner": "转发Tegmark视频：某人明确表示打算把控制权“移交”给AI。",
+  "key_points": [
+   "引用Max Tegmark推文中的视频",
+   "视频中人物及具体语境未在内容中给出"
+  ],
+  "so_what": "AI治理争议升温，企业部署自主AI时需设好人类把关环节。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d2bf29046efd": {
+  "title_zh": "英国提出混合型新经济模式",
+  "one_liner": "泽汉称英国经济政治模式自二战后未更新，首相伯纳姆提出混合模式改革。",
+  "key_points": [
+   "英国经济与政治模式自二战后未系统更新",
+   "首相Andy Burnham提出新的混合型经济模式",
+   "目标是改造失灵的现行体系"
+  ],
+  "so_what": "英国政策转向或带来产业与投资规则变化，出海英国需关注。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "913309ba6ff3": {
+  "title_zh": "达利欧：达成目标要庆祝",
+  "one_liner": "达利欧每日原则：团队攻坚达成目标后要庆祝。",
+  "key_points": [
+   "#每日原则：团队成功突破达成目标时应当庆祝"
+  ],
+  "so_what": "适时庆祝里程碑有助团队士气与组织韧性。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f1684453b7b0": {
+  "title_zh": "阿克曼：学术科研激励机制已坏",
+  "one_liner": "阿克曼称激励驱动一切行为，学术科学的激励结构已崩坏需修复。",
+  "key_points": [
+   "观点：激励驱动所有人类行为",
+   "学术科学的激励结构已失灵，需要修复"
+  ],
+  "so_what": "设计组织激励时要警惕指标扭曲行为。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "d3afa1007645": {
+  "title_zh": "诺亚·史密斯转发政治骂战言论",
+  "one_liner": "转发一条称左翼人士“就是坏人”的政治攻击性推文，无实质信息。",
+  "key_points": [
+   "纯政治情绪表达，无经济或科技信息"
+  ],
+  "so_what": "信息价值低，可忽略。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "ec947efcbd36": {
+  "title_zh": "AI最大经济影响在于全新发明",
+  "one_liner": "观点：顶尖智力主要创造新知识，AI最大经济价值在发明人类本不会发明之物。",
+  "key_points": [
+   "“即使在极聪明的人群中，智力仍然重要”，且可能无上限",
+   "最聪明者的更高智力主要关联新知识与知识产权创造，而非收入",
+   "AI最大经济后果将来自人类在现有智力约束下永远发明不出的东西"
+  ],
+  "so_what": "评估AI价值别只看降本，应布局AI驱动的研发与新品创造。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "8907259b9f81": {
+  "title_zh": "Opendoor CEO谈最差楼市中创业",
+  "one_liner": "Opendoor CEO Kaz谈逆势扩张、AI定价和新推出的产权托管平台Rails。",
+  "key_points": [
+   "Opendoor第三季度购房量是去年同期4倍以上，而按揭利率回到7%以上、成屋销量比去年低约15%",
+   "AI让单套房定价从11人参与降到几乎无人",
+   "当天推出Rails，把产权与托管业务开放给全行业",
+   "讨论盈利目标延后、股权稀释、CEO年薪1美元及估值难题"
+  ],
+  "so_what": "逆周期时用AI压低运营成本抢份额，并把内部能力平台化对外输出。",
+  "tags": [
+   "资本市场",
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6a880c5ce1bb": {
+  "title_zh": "帕基晒2027心情板",
+  "one_liner": "帕基分享儿子幼儿园手工作品作为“2027心情板”。",
+  "key_points": [
+   "个人生活分享，无实质信息"
+  ],
+  "so_what": "信息价值低，可忽略。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6e4fc9ea6539": {
+  "title_zh": "马斯克转发Grok 5",
+  "one_liner": "马斯克转发一条推文，只写“Grok 5”。",
+  "key_points": [
+   "仅提及Grok 5，无具体发布信息"
+  ],
+  "so_what": "关注xAI下一代模型动向，留意模型选型变化。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "ac3d8bf0ebcf": {
+  "title_zh": "呼吁尽快湿实验验证候选",
+  "one_liner": "All-In转发：建议将这些候选物尽快送湿实验室并启动非人类模型试验。",
+  "key_points": [
+   "建议对某批（疑为AI生成的）候选物进行湿实验验证",
+   "并尽快开展非人类模型试验",
+   "原推具体对象未在内容中给出"
+  ],
+  "so_what": "AI加速发现后，实验验证速度成为新瓶颈与机会。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "05845c218373": {
+  "title_zh": "硅谷101：2026年终回顾",
+  "one_liner": "硅谷101回顾2026：万亿IPO、算力反噬、中国开源崛起与超级智能隐忧。",
+  "key_points": [
+   "Anthropic、SpaceX掀起万亿美元级IPO浪潮，伴随巨额债务与泡沫阴影",
+   "中国开源大模型崛起，一度动摇硅谷对SOTA领先的预期",
+   "美国民众上街抗议数据中心建设扩张",
+   "顶尖科学家离开巨头创业（NeoLabs），智能体时代到来",
+   "自动驾驶与机器人等物理AI出现突破与瓶颈"
+  ],
+  "so_what": "2027需同时押注AI机会并防范泡沫与算力、资源约束。",
+  "tags": [
+   "人工智能",
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "70ce718e4fbc": {
+  "title_zh": "诺亚·史密斯：国家被黑手党掠夺",
+  "one_liner": "转发NBC新闻，评论称“你的国家正被黑手党掠夺”，具体事件未说明。",
+  "key_points": [
+   "引用NBC新闻推文，具体内容未给出",
+   "表达对某国政治腐败的批评"
+  ],
+  "so_what": "信息不足，可忽略。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "93b647954970": {
+  "title_zh": "诺亚·史密斯批反美左翼亲俄",
+  "one_liner": "诺亚称反美左翼最终都会变成为俄罗斯辩护者。",
+  "key_points": [
+   "政治评论，配图内容未给出"
+  ],
+  "so_what": "信息价值低，可忽略。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "c6ce8e70255d": {
+  "title_zh": "马斯克转发称“令人不安”",
+  "one_liner": "马斯克转发Kevin Bass推文，仅评论“Troubling”。",
+  "key_points": [
+   "原推内容未给出"
+  ],
+  "so_what": "信息不足，可忽略。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "79b48a82aa60": {
+  "title_zh": "诺亚·史密斯：习接班危机将持续十年",
+  "one_liner": "诺亚称习近平接班问题将再持续十年，除非提前出现变故。",
+  "key_points": [
+   "观点：中国最高领导层接班不确定性将持续约十年"
+  ],
+  "so_what": "外部观察者视中国政治为长期变量，影响海外对华资本定价。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "35f6995ebc9a": {
+  "title_zh": "AI将让不善表达的天才被发现",
+  "one_liner": "诺亚称过去以表达能力评判才华，AI会让不善表达的聪明人脱颖而出。",
+  "key_points": [
+   "传统上以表达能力判断一个人是否聪明",
+   "很多聪明人因不会表达被忽视",
+   "AI帮助表达后，这批人将被发现"
+  ],
+  "so_what": "招聘评估要少看包装表达，多看真实思考与成果。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "f709264606fc": {
+  "title_zh": "诺亚·史密斯：城市与郊区共生",
+  "one_liner": "诺亚认同城市与郊区不是对立而是共生关系。",
+  "key_points": [
+   "观点：城市与郊区互相依存"
+  ],
+  "so_what": "区域布局可把城市与郊区视为互补而非替代。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "152bee92647a": {
+  "title_zh": "诺亚·史密斯：这是里根老笑话",
+  "one_liner": "诺亚指出某段子其实是里根的老笑话。",
+  "key_points": [
+   "轻松评论，配图内容未给出"
+  ],
+  "so_what": "信息价值低，可忽略。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "abd395250682": {
+  "title_zh": "诺亚·史密斯转发搞笑内容",
+  "one_liner": "诺亚以三个笑哭表情转发一条推文，无实质内容。",
+  "key_points": [
+   "仅表情回应，无信息"
+  ],
+  "so_what": "信息价值低，可忽略。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "aee9661a28f6": {
+  "title_zh": "客座文：美国能否守住台海优势",
+  "one_liner": "诺亚推荐客座文章：美国若努力，可在台海维持对华军事优势。",
+  "key_points": [
+   "作者Arthur Tellis撰写客座文章",
+   "论点：美国若认真努力，可在台海保持对华军事优势"
+  ],
+  "so_what": "台海风险是对华投资关键变量，需做情景预案。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "bcdc778e619f": {
+  "title_zh": "时间站在美国一边吗：台海军力",
+  "one_liner": "Tellis认为中美均不急于开战，美国若加速现代化可保持台海优势。",
+  "key_points": [
+   "作者为进步研究所高级技术研究员、前五角大楼分析员",
+   "习要求解放军2027年具备能力是现代化目标，而非入侵命令",
+   "中方决策主要取决于台北政治走向而非军力对比",
+   "五角大楼预算大量投向2030-40年代才见效的F-47、B-21、SSN(X)等项目",
+   "未来20年双方探测打击能力提升，利于防守方击沉登陆舰队，但取决于美国改革速度"
+  ],
+  "so_what": "台海短期开战概率被高估，但长期风险依旧，供应链宜做中长期分散。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "b4d407b83d62": {
+  "title_zh": "诺亚·史密斯：这栋楼看着能吃",
+  "one_liner": "诺亚晒一栋楼的照片并开玩笑说能吃下它。",
+  "key_points": [
+   "生活趣图，无实质信息"
+  ],
+  "so_what": "信息价值低，可忽略。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e1f1afaf1b87": {
+  "title_zh": "诺亚·史密斯调侃AI安全理论",
+  "one_liner": "诺亚配图调侃：很多AI安全理论最后都变成了同一种样子。",
+  "key_points": [
+   "配图内容未给出，态度为讽刺"
+  ],
+  "so_what": "AI安全讨论分歧大，企业宜关注可落地的治理规范。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "25bf666b8554": {
+  "title_zh": "Not Boring乐观周报第226期",
+  "one_liner": "帕基推广本周乐观周报，由Titan赞助、Runway制作视频。",
+  "key_points": [
+   "第226期《Weekly Dose of Optimism》",
+   "赞助方Titan，视频由Runway制作"
+  ],
+  "so_what": "详见周报正文条目。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "4bd3b41532d9": {
+  "title_zh": "帕基：乐观者的丰收之年",
+  "one_liner": "帕基发布视频，称2026年是乐观主义者的一年。",
+  "key_points": [
+   "视频回顾2026年科技进展，具体内容未给出"
+  ],
+  "so_what": "信息不足，可参考周报正文。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "fb19b41f3262": {
+  "title_zh": "乐观周报226：数学大突破与机器人",
+  "one_liner": "周报称年末出现朗兰兹纲领AI证明、OpenAI数学论文、Optimus三代等突破。",
+  "key_points": [
+   "匿名用户constantterm在GitHub发布18,164,373行Lean代码，声称证明朗兰兹纲领大部分；斯坦福教授称其堪比微积分",
+   "OpenAI于2026年末发布55篇AI生成论文，声称解决3D纳维-斯托克斯爆破、大黎曼猜想并否证宇宙监督猜想，尚未同行评审",
+   "特斯拉发布Optimus第三代，视频中两台人形机器人无遥控踢足球",
+   "WashU的FDA批准阿尔茨海默血检在3,300多名患者中验证，纠正约3/4误诊"
+  ],
+  "so_what": "AI已开始产出前沿科研成果，机器人或在2027年落地，宜提前布局应用。",
+  "tags": [
+   "人工智能",
+   "科技未来"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "585d0c3a869d": {
+  "title_zh": "诺亚·史密斯：图表起点选择有误导",
+  "one_liner": "诺亚批评某图表：把起点后移一年结论就不成立。",
+  "key_points": [
+   "批评某“不令人信服”的图表对起点敏感",
+   "图表内容未给出"
+  ],
+  "so_what": "看数据报告时注意时间窗口选择带来的偏差。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "4f8eb4657c1d": {
+  "title_zh": "诺亚·史密斯反讽日美文化比较",
+  "one_liner": "诺亚以反讽口吻称武士个人主义、美军列队作战，所以日本个人主义美国从众。",
+  "key_points": [
+   "明显为反讽日美文化刻板印象的段子"
+  ],
+  "so_what": "信息价值低，可忽略。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9e10f1b7f169": {
+  "title_zh": "泽汉：以英国为例谈经济模型更新",
+  "one_liner": "泽汉新视频在现代货币理论铺垫后，以英国为例谈经济模式的迟来更新。",
+  "key_points": [
+   "系列视频在讲解现代货币理论之后转向英国",
+   "英国正尝试对经济模型做长期拖延的更新"
+  ],
+  "so_what": "关注英国改革对汇率与投资环境的影响。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "8d494f4fd6d8": {
+  "title_zh": "诺亚·史密斯：AI是日本式的",
+  "one_liner": "诺亚转发推文并评论“AI是日本式的”，未展开。",
+  "key_points": [
+   "简短评论，原推内容未给出"
+  ],
+  "so_what": "信息价值低，可忽略。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "3c9a8af8bba9": {
+  "title_zh": "诺亚·史密斯：2000年代怀旧不够",
+  "one_liner": "诺亚称人们对2000年代的怀旧还不够多。",
+  "key_points": [
+   "文化闲聊，无实质信息"
+  ],
+  "so_what": "信息价值低，可忽略。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "6d391655729b": {
+  "title_zh": "诺亚·史密斯：动漫造新IP好莱坞炒冷饭",
+  "one_liner": "诺亚称日本动漫不断创造新IP，而好莱坞反复翻拍旧IP。",
+  "key_points": [
+   "日本动漫持续产出新IP",
+   "好莱坞反复回收少数旧IP",
+   "作者将其归因于文化差异（带调侃语气）"
+  ],
+  "so_what": "内容行业可借鉴日本持续孵化新IP的机制。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "42adb80a6d7a": {
+  "title_zh": "诺亚·史密斯：支持“摸鱼AI”",
+  "one_liner": "诺亚转发AI安全梗图，称自己支持“懒散AI”。",
+  "key_points": [
+   "玩笑性质，原推内容未给出"
+  ],
+  "so_what": "信息价值低，可忽略。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9bda205c52ad": {
+  "title_zh": "诺亚·史密斯的沙丘网络梗",
+  "one_liner": "诺亚用《沙丘》设定调侃网红Clavicular与韩国女孩。",
+  "key_points": [
+   "网络文化玩笑，无实质信息"
+  ],
+  "so_what": "信息价值低，可忽略。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "5dce756bbb82": {
+  "title_zh": "狐狸从价格取信息，刺猬给价格加信息",
+  "one_liner": "诺亚：狐狸型投资者从价格中提取信息，刺猬型则为价格增添信息。",
+  "key_points": [
+   "狐狸型（广博）从市场价格中获取信息",
+   "刺猬型（专注一个大判断）向价格注入新信息"
+  ],
+  "so_what": "投资团队需要两类人：读市场的与提出独立判断的。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "ad07449ba040": {
+  "title_zh": "泽汉：MMT系列第三集谈英国宪制",
+  "one_liner": "泽汉《MMT与你》第三集以英国为例谈经济模型与宪制更新。",
+  "key_points": [
+   "系列第三集，主题为英国与宪法",
+   "前两集铺垫了现代货币理论和当下经济模型",
+   "简介仅为推广链接，无更多细节"
+  ],
+  "so_what": "可关注英国政策改革对经济与市场的潜在影响。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "a2eb861f6937": {
+  "title_zh": "诺亚·史密斯转发推文",
+  "one_liner": "诺亚仅以手指表情转发一条推文，无实质内容。",
+  "key_points": [
+   "无信息"
+  ],
+  "so_what": "信息价值低，可忽略。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e76d521f50e4": {
+  "title_zh": "马斯克：2027将是爆款之年",
+  "one_liner": "马斯克新年祝福：2027年将会非常精彩。",
+  "key_points": [
+   "新年问候，无具体信息"
+  ],
+  "so_what": "信息价值低，可忽略。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "c7989927e371": {
+  "title_zh": "阿克曼推荐网球经典比赛",
+  "one_liner": "阿克曼推荐一场经典网球赛的四分钟集锦。",
+  "key_points": [
+   "体育内容，无经济信息"
+  ],
+  "so_what": "信息价值低，可忽略。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "e1bd7b8c3332": {
+  "title_zh": "帕基新年祝福",
+  "one_liner": "帕基发布新年祝福。",
+  "key_points": [
+   "新年问候，无实质信息"
+  ],
+  "so_what": "信息价值低，可忽略。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b144ffe3ff9d": {
+  "title_zh": "中国AI法草案保护开源模型",
+  "one_liner": "BG2指出中国AI法草案刻意保护开源模型，美国闭源游说恐损竞争力。",
+  "key_points": [
+   "中国新AI法草案特别保护开源模型",
+   "开源模型是低成本生产者，使中国AI更具全球竞争力",
+   "美国闭源AI公司游说限制开源，利己但损美国整体竞争力"
+  ],
+  "so_what": "国内政策利好开源，企业可优先基于国产开源模型构建应用。",
+  "tags": [
+   "人工智能",
+   "中美经济"
+  ],
+  "source_quality": "full",
+  "model": "claude-scheduled-task"
+ },
+ "ae11d3d834a2": {
+  "title_zh": "Lex对谈施奈尔节目链接",
+  "one_liner": "Lex公布与密码学家Bruce Schneier对谈的各平台链接。",
+  "key_points": [
+   "提供YouTube、Spotify及播客链接"
+  ],
+  "so_what": "详见节目正文条目。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "2f2c82cc1fd7": {
+  "title_zh": "Lex对谈施奈尔：AI与网络安全",
+  "one_liner": "Lex与密码学家施奈尔聊AI对加密、黑客、监控与社会工程的冲击。",
+  "key_points": [
+   "话题含AI与网络安全、AI能否破解密码、2027加密预测",
+   "涉及NSA、斯诺登、大规模监控与近期大范围系统故障",
+   "也讨论比特币、硬件软件后门与AI生存风险",
+   "Lex称2027将是既可怕又兴奋的一年"
+  ],
+  "so_what": "AI加剧网络攻防，企业需提升安全投入与数据加密等级。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "7c6622c86d0c": {
+  "title_zh": "安德森推荐电影《CHRONOVISOR》",
+  "one_liner": "安德森强烈推荐电影《CHRONOVISOR》，建议不看简介直接观看。",
+  "key_points": [
+   "评分10/10，推荐关灯直接看"
+  ],
+  "so_what": "信息价值低，可忽略。",
+  "tags": [
+   "科技未来"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "9bdda1c4f524": {
+  "title_zh": "Lex播客508期：AI破解密码与安全",
+  "one_liner": "Lex第508期对谈施奈尔，主题为AI对密码学、黑客与隐私的影响。",
+  "key_points": [
+   "嘉宾Bruce Schneier研究系统安全30余年，著有《应用密码学》《黑客思维》",
+   "节目聚焦AI对加密、安全、黑客、间谍与隐私的影响",
+   "简介主要为赞助与链接信息"
+  ],
+  "so_what": "把AI驱动的安全威胁纳入风险清单，定期评估加密与访问控制。",
+  "tags": [
+   "人工智能"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "b9cb577a3798": {
+  "title_zh": "阿克曼：纽约K-12教育是犯罪现场",
+  "one_liner": "阿克曼转发Whitney Tilson推文，称纽约公立中小学教育是“犯罪现场”。",
+  "key_points": [
+   "批评纽约市K-12教育质量",
+   "原推具体数据未给出"
+  ],
+  "so_what": "信息不足，可忽略。",
+  "tags": [
+   "中美经济"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
+ },
+ "24173badc3e0": {
+  "title_zh": "付鹏展望2027年华尔街格局",
+  "one_liner": "付鹏谈华尔街对2027年的整体形势与格局判断，正文未提供。",
+  "key_points": [
+   "仅有标题与推荐文章名（《2026普通人配置美股的稳妥…》）",
+   "具体观点未在内容中给出"
+  ],
+  "so_what": "可留意华尔街2027展望，检视海外资产配置。",
+  "tags": [
+   "资本市场"
+  ],
+  "source_quality": "partial",
+  "model": "claude-scheduled-task"
  }
 }
